@@ -16,6 +16,7 @@ Everything comes around the semi-stack and the entities. The entities may be num
 - `Null`, e.g. `NULL`
 - `Function`, e.g. `fun{ -1 * }` etc.
 - `Exception`, e.g. `EXC` (as of now just basic ones, _to be improved_)
+
 **Planned for the future**
 - `Array`
 - `Object`
