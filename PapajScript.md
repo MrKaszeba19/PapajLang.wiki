@@ -1,5 +1,5 @@
 # PapajScript
-**PapajScript** (PS) is an interpreted language being used in RPN Calculator. It has been developed while working on RPN Calculator by [Paul Lipkowski](https://github.com/RooiGevaar19). That RPN Calculator became later a interpreter of PS. The PS's code aims to be compact and easily appendable.  
+**PapajScript** (PS) is an interpreted language being used in [RPN Calculator](RPN Calculator). It has been developed while working on RPN Calculator by [Paul Lipkowski](https://github.com/RooiGevaar19). That RPN Calculator became later a interpreter of PS. The PS's code aims to be compact and easily appendable.  
 
 ## History
 PapajScript got its name on September 3, 2018. Prior to that day, this language had no name. Overall this language was firstly introduced in  The name change was made after claryfing the main look of the language. The version 0.4.1 (Zain) is the first release of RPN Calculator that uses the name of PapajScript as the name of the language it interpretes. 2 people gave an inspiration to name this language that way – [Popeye the Sailor](https://en.wikipedia.org/wiki/Popeye) (*Papaj* in Polish) and [John Paul II](https://en.wikipedia.org/wiki/Pope_John_Paul_II) (*Papaj* is a kind of Polish internet slang about particularly that Pope).
