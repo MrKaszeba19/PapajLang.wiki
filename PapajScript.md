@@ -1,4 +1,3 @@
-# PapajScript
 **PapajScript** (PS) is an interpreted language being used in [RPN Calculator](RPN-Calculator). It has been developed while working on RPN Calculator by [Paul Lipkowski](https://github.com/RooiGevaar19). That RPN Calculator became later a interpreter of PS. The PS's code aims to be compact and easily appendable.  
 
 ## History
