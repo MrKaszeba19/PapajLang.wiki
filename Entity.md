@@ -1,4 +1,4 @@
-*Entity* – a single computable element in [PapajScript](PapajScript). 
+**Entity** – a single computable element in [PapajScript](PapajScript). 
 
 ### Entity types
 **Current data types:**
