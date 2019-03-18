@@ -1,4 +1,3 @@
-# RPN Calculator
 **RPN Calculator** (Reverse Polish Notation Calculator) is a computational program and interpreter of [PapajScript](PapajScript).
 ## History
 The first ever piece of code was written in early 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in late 2015. However, the first standalone RPN Calculator was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed.
