@@ -8,7 +8,7 @@
 - `Null`, e.g. `NULL`
 - `Function`, e.g. `fun{ -1 * }` etc.
 - `Exception`, e.g. `EXC` (as of now just basic ones, _to be improved_)
+- `Array`, e.g. `[]`
 
 **Planned for the future**
-- `Array`
 - `Object`
