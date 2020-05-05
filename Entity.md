@@ -12,3 +12,4 @@
 
 **Planned for the future**
 - `Object`
+- `File`
