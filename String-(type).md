@@ -1,4 +1,10 @@
 **String** is an [entity](entity) type used in [PapajScript](PapajScript). It stores text strings.
 
 ## History
-String is the second entity type introduced in PS. Its debut was on April 26, 2018 along with release of the 0.4.0 version.
+String is the second entity type introduced in PS. Its debut was on April 26, 2018 along with release of the 0.4.0 version.  The 0.4.2 version was the last version that meant all alphanumerical input as strings, unless it was not a pre-built function. Starting from version 0.4.3, the unknown input triggers an exception, unless quoted.
+
+## Features
+- All strings are quoted – `"This"` is String, `this` is not.
+- Since May 5, 2020 all functions operating on strings are wrapped to a [String](String-(package)) package.
+- The strings may be run as they were PS script. (See `String.run` in [String](String-(package)) package)
+- Using `sort` on a set of strings sorts them by their size – the `strsort` is planned to be released in version 0.4.3.
