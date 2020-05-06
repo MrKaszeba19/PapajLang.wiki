@@ -8,3 +8,8 @@ String is the second entity type introduced in PS. Its debut was on April 26, 20
 - Since May 5, 2020 all functions operating on strings are wrapped to a [String](String-(package)) package.
 - The strings may be run as they were PS script. (See `String.run` in [String](String-(package)) package)
 - Using `sort` on a set of strings sorts them by their size – the `strsort` is planned to be released in version 0.4.3.
+
+## Examples
+- `"Hello world!"`
+- `"Shalom!"`
+- `"h"`
