@@ -2,7 +2,7 @@
 
 ## List of String functions
 
-**Note**: If you do not want to type `String.` every time, just type `@use(String)` before.
+**Note**: If you do not want to type `String.` every time, just type `@use(String)` before. However, if you want to stop using the package, type `@unuse(String)`.
 
 Package Function | Syntax | Purpose
 ---------------- | ------ | -------
@@ -13,10 +13,13 @@ String.concat | STR1 STR2 function | Concatenates two strings
 String.crush | STR1 STR2 function | Splits a string S1 to single chars
 String.crushBy | STR1 NUM1 function | Splits a string S1 to the parts of the same length of N1 (except for the last part, if len(S1) is not divisible by N1)
 String.dechar | STR1 STR2 function | Removes all chars of S2 from a string S1
+String.despace | STR1 function | Eliminates space chars
 String.insert | STR1 STR2 NUM1 function | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right
 String.left | STR1 NUM1 function | Extracts a substring from a string S1 of the first N1 letters
+String.length | STR1 function | Gets string length
 String.nthOccur | STR1 STR2 NUM1 function | Returns an index of the N1-th occurence of a substring S2 in a string S1
 String.occurs | STR1 STR2 function | Returns a count of occurences of a substring S2 in a string S1
+String.onespace | STR1 function | Eliminates combo space chars (e.g. "2   3" -> "2 3")
 String.pad | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is centered
 String.padLeft | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is right-justified
 String.padRight | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is left-justified
@@ -26,22 +29,14 @@ String.remove | STR1 STR2 function | Removes the first occurence a substring S2 
 String.remove | STR1 NUM1 NUM2 function | Removes a substring from a string S1, starting in N1 and being N2 chars long
 String.replace | STR1 STR2 NUM1 function | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced
 String.right | STR1 NUM1 function | Extracts a substring from a string S1 of the last N1 letters
-String.strPos | STR1 STR2 function | Returns an index of the first occurence of a substring S2 in a string S1
+String.run | STR1 function | Runs a string like it was a PS script
+String.split | STR1 function | Splits a string according to space chars
 String.splitBy | STR1 STR2 function | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char)
+String.strPos | STR1 STR2 function | Returns an index of the first occurence of a substring S2 in a string S1
 String.substring | STR1 NUM1 NUM2 function | Extracts a substring from a string S1, starting in N1 and being N2 chars long
+String.system | STR1 function | Execute a command being included in S1
+String.trim | STR1 function | Eliminates whitespace on the both left and right sides
+String.trimLeft | STR1 function | Eliminates whitespace on the left side
+String.trimRight | STR1 function | Eliminates whitespace on the right side
+String.value | STR1 function | Converts to a number (if possible)
 
-
-- string1 operand
-
-Programme Operand | Purpose
------------------ | -------
-String.value | Converts to a number (if possible)
-String.length | Gets string length
-String.trimLeft | Eliminates whitespace on the left side
-String.trimRight | Eliminates whitespace on the right side
-String.trim | Eliminates whitespace on the both left and right sides
-String.despace | Eliminates space chars
-String.onespace | Eliminates combo space chars (e.g. "2   3" -> "2 3")
-String.split | Splits a string according to space chars
-String.run | Runs a string like it was a PS script
-String.system | Execute a command being included in S1
