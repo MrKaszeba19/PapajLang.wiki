@@ -4,6 +4,7 @@
 **Current data types:**
 - `Number`, e.g. `5, 2, -10, 20.5` etc.
 - `String`, e.g. `"Hello world!", "Shalom!", "h"` etc.  
+More explanation [here](String-(type)).  
 See the functions for strings in the [String](String-(package)) package.
 - `Boolean`, e.g. `TRUE, FALSE`
 - `Null`, e.g. `NULL`
