@@ -23,8 +23,9 @@ String.onespace | STR1 function | Eliminates combo space chars (e.g. "2   3" -> 
 String.pad | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is centered
 String.padLeft | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is right-justified
 String.padRight | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is left-justified
-String.position | STR1 STR2 function | Returns the position of the first occurence of a substring S2 in a string S1
+String.positionFirst | STR1 STR2 function | Returns the position of the first occurence of a substring S2 in a string S1
 String.positionFrom | STR1 STR2 NUM1 function | Returns the position of the next occurence of a substring S2 in a string S1, starting from N1 position
+String.positionLast | STR1 STR2 function | Returns the position of the last occurence of a substring S2 in a string S1
 String.remove | STR1 STR2 function | Removes the first occurence a substring S2 from a string S1
 String.remove | STR1 NUM1 NUM2 function | Removes a substring from a string S1, starting in N1 and being N2 chars long
 String.replace | STR1 STR2 NUM1 function | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced
