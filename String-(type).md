@@ -1,0 +1,1 @@
+**String** is an entity type used in [PapajScript](PapajScript)
