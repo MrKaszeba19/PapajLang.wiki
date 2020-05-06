@@ -3,7 +3,8 @@
 ### Entity types
 **Current data types:**
 - `Number`, e.g. `5, 2, -10, 20.5` etc.
-- `String`, e.g. `"Hello world!", "Shalom!", "h"` etc.
+- `String`, e.g. `"Hello world!", "Shalom!", "h"` etc.  
+See the functions for strings in the [String](String-(package)) package.
 - `Boolean`, e.g. `TRUE, FALSE`
 - `Null`, e.g. `NULL`
 - `Function`, e.g. `fun{ -1 * }` etc.
