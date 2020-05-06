@@ -4,47 +4,32 @@
 
 **Note**: If you do not want to type `String.` every time, just type `@use(String)` before.
 
-Programme Operand | Syntax | Purpose
------------------ | ------ | -------
-String.bind | string1 string2 operand | Concatenates two strings with a delimiter of a space char
-String.bindBy | string1 string2 string3 operand | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter
-String.crush | string1 string2 operand | Splits a string S1 to single chars
-String.concat | string1 string2 operand | Concatenates two strings
-String.dechar | string1 string2 operand | Removes all chars of S2 from a string S1
-String.occurs | string1 string2 operand | Returns a count of occurences of a substring S2 in a string S1
-String.position | string1 string2 operand | Returns the position of the first occurence of a substring S2 in a string S1
-String.strPos | string1 string2 operand | Returns an index of the first occurence of a substring S2 in a string S1
-String.splitBy | string1 string2 operand | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char)
-String.remove | string1 string2 operand | Removes the first occurence a substring S2 from a string S1
+Package Function | Syntax | Purpose
+---------------- | ------ | -------
+String.between | STR1 NUM1 NUM2 function | Extracts a substring from a string S1 positioned between N1 and N2
+String.bind | STR1 STR2 function | Concatenates two strings with a delimiter of a space char
+String.bindBy | STR1 STR2 STR3 function | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter
+String.concat | STR1 STR2 function | Concatenates two strings
+String.crush | STR1 STR2 function | Splits a string S1 to single chars
+String.crushBy | STR1 NUM1 function | Splits a string S1 to the parts of the same length of N1 (except for the last part, if len(S1) is not divisible by N1)
+String.dechar | STR1 STR2 function | Removes all chars of S2 from a string S1
+String.insert | STR1 STR2 NUM1 function | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right
+String.left | STR1 NUM1 function | Extracts a substring from a string S1 of the first N1 letters
+String.nthOccur | STR1 STR2 NUM1 function | Returns an index of the N1-th occurence of a substring S2 in a string S1
+String.occurs | STR1 STR2 function | Returns a count of occurences of a substring S2 in a string S1
+String.pad | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is centered
+String.padLeft | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is right-justified
+String.padRight | STR1 NUM1 function | Fills a S1 string with spaces to reach the length of N1, and the string is left-justified
+String.position | STR1 STR2 function | Returns the position of the first occurence of a substring S2 in a string S1
+String.positionFrom | STR1 STR2 NUM1 function | Returns the position of the next occurence of a substring S2 in a string S1, starting from N1 position
+String.remove | STR1 STR2 function | Removes the first occurence a substring S2 from a string S1
+String.remove | STR1 NUM1 NUM2 function | Removes a substring from a string S1, starting in N1 and being N2 chars long
+String.replace | STR1 STR2 NUM1 function | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced
+String.right | STR1 NUM1 function | Extracts a substring from a string S1 of the last N1 letters
+String.strPos | STR1 STR2 function | Returns an index of the first occurence of a substring S2 in a string S1
+String.splitBy | STR1 STR2 function | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char)
+String.substring | STR1 NUM1 NUM2 function | Extracts a substring from a string S1, starting in N1 and being N2 chars long
 
-
-- string1 number1 operand
-
-Programme Operand | Purpose
------------------ | -------
-String.crushBy | Splits a string S1 to the parts of the same length of N1 (except for the last part, if len(S1) is not divisible by N1)
-String.left | Extracts a substring from a string S1 of the first N1 letters
-String.right | Extracts a substring from a string S1 of the last N1 letters
-String.pad | Fills a S1 string with spaces to reach the length of N1, and the string is centered
-String.padLeft | Fills a S1 string with spaces to reach the length of N1, and the string is right-justified
-String.padRight | Fills a S1 string with spaces to reach the length of N1, and the string is left-justified
-
-- string1 number1 number2 operand
-
-Programme Operand | Purpose
------------------ | -------
-String.between | Extracts a substring from a string S1 positioned between N1 and N2
-String.remove | Removes a substring from a string S1, starting in N1 and being N2 chars long
-String.substring | Extracts a substring from a string S1, starting in N1 and being N2 chars long
-
-- string1 string2 number1 operand
-
-Programme Operand | Purpose
------------------ | -------
-String.nthOccur | Returns an index of the N1-th occurence of a substring S2 in a string S1
-String.positionFrom | Returns the position of the next occurence of a substring S2 in a string S1, starting from N1 position
-String.insert | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right
-String.replace | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced
 
 - string1 operand
 
