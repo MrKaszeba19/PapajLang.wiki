@@ -1,26 +1,22 @@
 **String** is a package of functions for [PapajScript](PapajScript). This package contains functions that work with text strings. It was released on May 5, 2020. 
 
+## List of String functions
+
 **Note**: If you do not want to type `String.` every time, just type `@use(String)` before.
 
-- string1 string2 operand
+Programme Operand | Syntax | Purpose
+----------------- | ------ | -------
+String.bind | string1 string2 operand | Concatenates two strings with a delimiter of a space char
+String.bindBy | string1 string2 string3 operand | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter
+String.crush | string1 string2 operand | Splits a string S1 to single chars
+String.concat | string1 string2 operand | Concatenates two strings
+String.dechar | string1 string2 operand | Removes all chars of S2 from a string S1
+String.occurs | string1 string2 operand | Returns a count of occurences of a substring S2 in a string S1
+String.position | string1 string2 operand | Returns the position of the first occurence of a substring S2 in a string S1
+String.strPos | string1 string2 operand | Returns an index of the first occurence of a substring S2 in a string S1
+String.splitBy | string1 string2 operand | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char)
+String.remove | string1 string2 operand | Removes the first occurence a substring S2 from a string S1
 
-Programme Operand | Purpose
------------------ | -------
-String.bind | Concatenates two strings with a delimiter of a space char
-String.crush | Splits a string S1 to single chars
-String.concat | Concatenates two strings
-String.dechar | Removes all chars of S2 from a string S1
-String.occurs | Returns a count of occurences of a substring S2 in a string S1
-String.position | Returns the position of the first occurence of a substring S2 in a string S1
-String.strPos | Returns an index of the first occurence of a substring S2 in a string S1
-String.splitBy | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char)
-String.remove | Removes the first occurence a substring S2 from a string S1
-
-- string1 string2 string3 operand
-
-Programme Operand | Purpose
------------------ | -------
-String.bindBy | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter
 
 - string1 number1 operand
 
