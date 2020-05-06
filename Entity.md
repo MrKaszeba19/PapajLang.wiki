@@ -5,7 +5,8 @@ The first entities, Number and String, were introduced on April 26, 2018.
 
 ## Entity types
 **Current data types:**
-- `Number`, e.g. `5, 2, -10, 20.5` etc.
+- `Number`, e.g. `5, 2, -10, 20.5` etc.  
+More explanation [here](Number). 
 - `String`, e.g. `"Hello world!", "Shalom!", "h"` etc.  
 More explanation [here](String-(type)).  
 See the functions for strings in the [String](String-(package)) package.
