@@ -6,7 +6,6 @@
 
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
-String.between | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1 positioned between N1 and N2
 Math.PI | (no args) Math.PI | Number | π (pi) number, π ≈ 3.1415926535897
 Math.EU | (no args) Math.EU | Number | Euler's number, e ≈ 2.7182818284590
 Math.FI | (no args) Math.FI | Number | Golden ratio, φ ≈ 1.6180339887498
