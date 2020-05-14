@@ -14,6 +14,7 @@ String.crush | STR1 STR2 function | set of String | Splits a string S1 to single
 String.crushBy | STR1 NUM1 function | set of String | Splits a string S1 to the parts of the same length of N1 (except for the last part, if len(S1) is not divisible by N1)
 String.dechar | STR1 STR2 function | String | Removes all chars of S2 from a string S1
 String.despace | STR1 function | String | Eliminates space chars
+String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right
 String.left | STR1 NUM1 function | String | Extracts a substring from a string S1 of the first N1 letters
 String.length | STR1 function | Number | Gets string length
