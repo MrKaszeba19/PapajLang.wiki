@@ -45,7 +45,7 @@ String.value | STR1 function | Number/String | Converts to a number (if possible
 * – except for anything the script returns
 
 ## Examples
-- `"Hello\tworld!\n" String.toC` returns a string `Hello        world!` with a tab between words and begins a new line. 
+- `"Hello\tworld!\n" String.inC` returns a string `Hello        world!` with a tab between words and begins a new line. 
 - `"  abc def   " String.trim` returns `"abc def"`.
 - `"ls" String.system` executes `ls` (assuming RPN uses `bash`) 
 
