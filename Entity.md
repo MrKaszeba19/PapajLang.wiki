@@ -15,6 +15,8 @@ See the functions for strings in the [String](String-(package)) package.
 - `Function`, e.g. `fun{ -1 * }` etc.
 - `Exception`, e.g. `EXC` (as of now just basic ones, _to be improved_)
 - `Array`, e.g. `[]`
+More explanation [here](Array-(type)).  
+See the functions for arrays in the [Array](Array-(package)) package.
 
 **Planned for the future**
 - `Object`
