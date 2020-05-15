@@ -1,6 +1,6 @@
 **RPN Calculator** (Reverse Polish Notation Calculator) is a computational program and interpreter of [PapajScript](PapajScript).
 ## History
-The first ever piece of code was written in early 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in late 2015. However, the first standalone RPN Calculator was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed.
+The first ever piece of code was written in early 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in late 2015. However, the first standalone RPN Calculator was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed. The PapajStudio, i.e. application designed for running and editing scripts, is planned to be released alongside the version 0.5.0 of RPN Calculator.
 
 ### Releases history
 
@@ -14,7 +14,7 @@ Version | Version Name | Date of Release | Improvements
 0.4.0 | Vav | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more*
 0.4.1 | Zain | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, REPL, variables, more string functions
 0.4.2 | Chet | 05/16/2019 | postfix calls, further code reconstruction
-0.4.3 | Tet | very soon | Hebrew language for GUI, syntax changes, Arrays, Packages and more
+0.4.3 | Tet | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more
 0.5.0 | Yod | soon | Array mapping and reducing, more packages, file management, objects and more
 X.X.X | Leviathan | one eternity later | Development Edition, may be sometimes pretty unstable
 
@@ -24,5 +24,5 @@ X.X.X | Leviathan | one eternity later | Development Edition, may be sometimes p
 - If you need help, you can type `rpn help`.
 - If you want to run an PS script file, then execute `rpn run FILENAME`. If you want to include some input parameters that would be laid on the stack when script begins, 
 then provide them after the FILENAME delimited by space, e.g. `rpn run FILENAME param1 param2 param3`. 
-All these params are treated as PS expressions. For example `rpn run script.rpn 2 3 4` executes script.rpn with input parameters of `2 3 4` being laid on the stack.
+All these params are treated as PS expressions. For example `rpn run script.ppsc 2 3 4` executes script.rpn with input parameters of `2 3 4` being laid on the stack.
 - If you want to run a REPL of PapajScript, then execute `rpn repl`.
