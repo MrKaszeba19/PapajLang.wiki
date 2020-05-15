@@ -1,6 +1,6 @@
 **Array** is a package of functions for [PapajScript](PapajScript). This package contains functions that manipulate [arrays](Array-(type)). It was released on May 15, 2020. 
 
-## List of Math functions
+## List of Array functions
 
 **Note**: 
 - If you do not want to type `Array.` every time, just type `@use(Array)` before. However, if you want to stop using the package, type `@unuse(Array)`.
