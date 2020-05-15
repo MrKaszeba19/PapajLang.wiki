@@ -4,7 +4,7 @@
 The first entities, Number and String, were introduced on April 26, 2018. 
 
 ## Entity types
-**Current data types:**
+**Current usable entity types:**
 - `Number`, e.g. `5, 2, -10, 20.5` etc.  
 More explanation [here](Number). 
 - `String`, e.g. `"Hello world!", "Shalom!", "h"` etc.  
@@ -16,8 +16,24 @@ See the functions for strings in the [String](String-(package)) package.
 - `Exception`, e.g. `EXC` (as of now just basic ones, _to be improved_)
 - `Array`, e.g. `[]`
 More explanation [here](Array-(type)).  
-See the functions for arrays in the [Array](Array-(package)) package.
+See the functions for arrays in the [Array](Array-(package)) package.  
 
-**Planned for the future**
+Planned for the future
 - `Object`
 - `File`
+
+**Current unusable data types:**
+- `Unknown`
+
+## Type casting
+
+Syntax: `X command`
+ 
+Programme Operand | Purpose
+----------------- | -------
+toString | convert to a string
+toNumber | convert to a number
+toBoolean | convert to a logical value `true` or `false`
+toArray | build an array from N elements of the stack
+toException | build an exception (if X is a string, then it creates an unraised exception with this string message)
+raiseException | same as above, but it raises exception too
