@@ -48,6 +48,6 @@ Math.funcNorm | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wi
 Math.randomNorm | NUM1 NUM2 function | Number | Generate a random number using normal distribution (μ = NUM1, σ = NUM2)
 Math.genNorm | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using normal distribution (μ = NUM2, σ = NUM3)
 Math.distBinom | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of binomial distribution (n = NUM2, p = NUM3)
-Math.funcBinom | NUM1 NUM2 NUM3 function | Number | Returns a [PMF](https://en.wikipedia.org/wiki/Probability_mass_function) of binomial distribution (n = NUM2, p = NUM3)
+Math.funcBinom | NUM1 NUM2 NUM3 function | Number | Returns a [PMF] (i.e. P(X = NUM1))(https://en.wikipedia.org/wiki/Probability_mass_function) of binomial distribution (n = NUM2, p = NUM3)
 Math.randomBinom | NUM1 NUM2 function | Number | Generate a random number using binomial distribution (n = NUM1, p = NUM2)
 Math.genBinom | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using binomial distribution (n = NUM2, p = NUM3)
