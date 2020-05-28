@@ -7,6 +7,12 @@ PapajScript got its name on September 3, 2018. Prior to that day, this language 
 Its structure is based mostly on [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) (with a handful of exceptions), which uses a stack of [entities](Entity) when computing values. Therefore all the operations are being done on the stack. The PS's semi-stack, which is a part of PapajScript Environment, is an extended version of a classic stack, as we can get an indirect access to the entities not being on the top of the semi-stack and we can programme it like this semi-stack can simulate the behavior of a queue. The entities are put on the stack and may be used from the semi-stack, however we can also store them in the named variables.  
 Everything comes around the semi-stack and the entities. The entities may be numbers, text strings, logical expressions, functions or exceptions.  
 
+## Packages of functions
+- [Vanilla](Vanilla) – **the main PS package**
+- [Array](Array-(package))
+- [Math](Math)
+- [String](String-(package))
+
 ## Future
 The future enhancements of the language include an introduction of objects and better file management. The even further perspective would be a slight improvement of syntax, creation of a IDE and also an interpreter for different environments (e.g. JVM). The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version 0.5.0 of RPN Calculator.
 
