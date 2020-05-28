@@ -12,7 +12,8 @@ Package Function | Output type | Purpose
 ---------------- | ----------- | -------
 TRUE | Boolean | A logical value of TRUE
 FALSE | Boolean | A logical value of FALSE
-[] | Array | A logical value of TRUE
+NULL | Null | Null
+[] | Array | An empty array
 EXC | Exception | An empty exception
 
 ### Type casting
