@@ -2,10 +2,6 @@
 
 ## List of Vanilla functions
 
-**Note**: 
-- If you do not want to type `Array.` every time, just type `@use(Array)` before. However, if you want to stop using the package, type `@unuse(Array)`.
-- The arrays are indexed starting from 0, i.e. 0th element of Array means the "real-life" first one.
-
 ### Constants
 
 Package Function | Output type | Purpose
@@ -28,6 +24,7 @@ toException | ENT1 function | Exception | build an exception (if X is a string, 
 raiseException | ENT1 function | Exception | same as above, but it raises exception too
 
 ### Mathematical functions
+
 | Package Function | Syntax | Output type | Purpose |
 | ---------------- | ------ | ----------- | ------- |
 | + | NUM1 NUM2 function | Number | add 
@@ -39,6 +36,16 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 | root | NUM1 NUM2 function | Number | root
 | div | NUM1 NUM2 function | Number | integer division (`-5 3 div` returns `-1`)
 | mod | NUM1 NUM2 function | Number | modulo (`-5 3 mod` returns `-2`)
+| ++ | NUM1 function | Number | increment
+| inc | NUM1 function | Number | increment
+| -- | NUM1 function | Number | decrement
+| dec | NUM1 function | Number | decrement
+| sqrt | NUM1 function | Number | suqare root
+| trunc | NUM1 function | Number | truncate
+| makeChar | NUM1 function | String | assuming N1 is an ASCII code, it returns a char from the ASCII table
+| getAscii | STR1 function | Number | Return an ASCII code number of a char S1 (it must be a single char)
+| random | NUM1 function | Number | Return a random integer from a range [0; N1-1]
+| rand | (no args) function | Number | Return a random real from a range [0; 1)
 
 ## Examples
 - `2 3 +` gives 5
