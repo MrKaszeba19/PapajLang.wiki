@@ -43,7 +43,7 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 | sqrt | NUM1 function | Number | suqare root
 | trunc | NUM1 function | Number | truncate
 | random | NUM1 function | Number | Return a random integer from a range [0; N1-1]
-| rand | (no args) function | Number | Return a random real from a range [0; 1)
+| rand | (*no args*) function | Number | Return a random real from a range [0; 1)
 
 ### Other
 
