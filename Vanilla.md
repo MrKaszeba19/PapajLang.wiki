@@ -28,17 +28,17 @@ toException | ENT1 function | Exception | build an exception (if X is a string, 
 raiseException | ENT1 function | Exception | same as above, but it raises exception too
 
 ### Mathematical functions
-Package Function | Syntax | Output type | Purpose
----------------- | ------ | ----------- | -------
-+ | NUM1 NUM2 function | Number | add 
-- | NUM1 NUM2 function | Number | substract
-* | NUM1 NUM2 function | Number | multiply
-/ | NUM1 NUM2 function | Number | divide
-^ | NUM1 NUM2 function | Number | power
-pow | NUM1 NUM2 function | Number | power
-root | NUM1 NUM2 function | Number | root
-div | NUM1 NUM2 function | Number | integer division (`-5 3 div` returns `-1`)
-mod | NUM1 NUM2 function | Number | modulo (`-5 3 mod` returns `-2`)
+| Package Function | Syntax | Output type | Purpose |
+| ---------------- | ------ | ----------- | ------- |
+| + | NUM1 NUM2 function | Number | add 
+| - | NUM1 NUM2 function | Number | substract
+| * | NUM1 NUM2 function | Number | multiply
+| / | NUM1 NUM2 function | Number | divide
+| ^ | NUM1 NUM2 function | Number | power
+| pow | NUM1 NUM2 function | Number | power
+| root | NUM1 NUM2 function | Number | root
+| div | NUM1 NUM2 function | Number | integer division (`-5 3 div` returns `-1`)
+| mod | NUM1 NUM2 function | Number | modulo (`-5 3 mod` returns `-2`)
 
 ## Examples
 - `2 3 +` gives 5
