@@ -18,7 +18,7 @@ The future enhancements of the language include an introduction of objects and b
 
 ## Links
 - [Entities](Entity)
-- [Basic functions](Vanilla).
-- [Examples of code](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/rpn_console/scripts).
+- [Basic functions](Vanilla)
+- [Examples of PS code](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/rpn_console/scripts)
 
 
