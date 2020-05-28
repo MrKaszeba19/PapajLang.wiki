@@ -8,12 +8,12 @@
 
 ### Constants
 
-Package Function | Syntax | Output type | Purpose
----------------- | ------ | ----------- | -------
-TRUE | (no args) function | Boolean | A logical value of TRUE
-FALSE | (no args) function | Boolean | A logical value of FALSE
-[] | (no args) function | Array | A logical value of TRUE
-EXC | (no args) function | Exception | An empty exception
+Package Function | Output type | Purpose
+---------------- | ----------- | -------
+TRUE | Boolean | A logical value of TRUE
+FALSE | Boolean | A logical value of FALSE
+[] | Array | A logical value of TRUE
+EXC | Exception | An empty exception
 
 ### Type casting
 
@@ -25,4 +25,7 @@ toBoolean | ENT1 function | Boolean | convert to a logical value (TRUE or FALSE)
 toArray | ENT1 function | Array | build an array from N elements of the stack
 toException | ENT1 function | Exception | build an exception (if X is a string, then it creates an unraised exception with this string message)
 raiseException | ENT1 function | Exception | same as above, but it raises exception too
+
+### Examples
+
 
