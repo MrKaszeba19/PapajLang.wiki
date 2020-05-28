@@ -14,7 +14,7 @@ See the functions for strings in the [String](String-(package)) package.
 - `Null`, e.g. `NULL`
 - `Function`, e.g. `fun{ -1 * }` etc.
 - `Exception`, e.g. `EXC` (as of now just basic ones, _to be improved_)
-- `Array`, e.g. `[]`
+- `Array`, e.g. `[]`, `[ 2 1 3 7 ]`, `[ 10 times rand ]`
 More explanation [here](Array-(type)).  
 See the functions for arrays in the [Array](Array-(package)) package.  
 
