@@ -45,6 +45,15 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 | random | NUM1 function | Number | Return a random integer from a range [0; N1-1]
 | rand | (*no args*) function | Number | Return a random real from a range [0; 1)
 
+### Conditionals and loops
+Package Function | Syntax | Output type | Purpose
+---------------- | ------ | ----------- | -------
+callIf | BOO1 FUN1 function | none | Calls a function FUN1 whether FOO1 = `TRUE`
+callUnless | BOO1 FUN1 function | none | Calls a function FUN1 whether BOO1 = `FALSE`
+times | NUM1 function | none | Do the next thing N1 times
+
+###
+
 ### Other
 
 | Package Function | Syntax | Output type | Purpose |
@@ -54,5 +63,6 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 
 ## Examples
 - `2 3 +` gives 5
+- `10 times rand` gives 10 random numbers of a range [0,1)
 
 
