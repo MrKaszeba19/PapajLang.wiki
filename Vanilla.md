@@ -19,6 +19,7 @@ EXC | Exception | An empty exception
 
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
+type | ENT1 function | String | | Check the type of the value being on the top of the stack
 toString | ENT1 function | String | convert to a string
 toNumber | ENT1 function | Number | convert to a number
 toBoolean | ENT1 function | Boolean | convert to a logical value (TRUE or FALSE)
@@ -55,6 +56,17 @@ callIf | BOO1 FUN1 function | none | Calls a function FUN1 whether FOO1 = `TRUE`
 callUnless | BOO1 FUN1 function | none | Calls a function FUN1 whether BOO1 = `FALSE`
 times | NUM1 function | none | Do the next thing N1 times
 
+#### The old-style conditional
+**Syntax:** `B1 ? if I1 else I2`
+The question mark checks if an expression B1 is true or its numerical value is equal to 0.
+The `if` launches the next instruction only when the recent ?-check was successful.
+The `else` launches the next instruction only when the recent ?-check was unsuccesful.
+
+*This style of conditionals is not made in a RPN philosophy, but it remains as an alternative. You can use the RPN-like functions of callIf and callUnless instead*
+
+#### The C-like conditional
+**Syntax**: `if (BOO1) I1 else I2`
+
 ### Stack aggregating functions
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
@@ -87,10 +99,33 @@ clear | (*no args*) function | none | Clear entire stack
 ### Stack generating functions
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
-seq | NUM1 NUM2 NUM3 | set of Number | generate an arithmetical sequence from NUM1 to NUM3 by step of NUM2 and put it on the stack
-gseq | NUM1 NUM2 NUM3 | set of Number | generate a geometrical sequence from NUM1 to NUM3 by quotient of NUM2 and put it on the stack
-seql | NUM1 NUM2 NUM3 | set of Number | generate an arithmetical sequence of NUM3 numbers, starting with NUM1 and having step of NUM2, and put it on the stack
-gseql | NUM1 NUM2 NUM3 | set of Number | generate a geometrical sequence of NUM3 numbers, starting with NUM1 and having quotient of NUM2, and put it on the stack
+seq | NUM1 NUM2 NUM3 function | set of Number | generate an arithmetical sequence from NUM1 to NUM3 by step of NUM2 and put it on the stack
+gseq | NUM1 NUM2 NUM3 function | set of Number | generate a geometrical sequence from NUM1 to NUM3 by quotient of NUM2 and put it on the stack
+seql | NUM1 NUM2 NUM3 function | set of Number | generate an arithmetical sequence of NUM3 numbers, starting with NUM1 and having step of NUM2, and put it on the stack
+gseql | NUM1 NUM2 NUM3 function | set of Number | generate a geometrical sequence of NUM3 numbers, starting with NUM1 and having quotient of NUM2, and put it on the stack
+
+### Input and output functions
+Package Function | Syntax | Output type | Purpose
+---------------- | ------ | ----------- | -------
+scan | (*no args*) function | Entity | Scan 1 value from an input (e.g. standard input) and add it on the top of the stack of values
+scannum | (*no args*) function | Number | Scan 1 numerical value from input
+scanstr | (*no args*) function | String | Scan 1 string value from input
+print | ENT1 function | none | Print a value being on the top of the stack
+println | ENT1 function | none | Same as above and end the line.
+rprint | ENT1 function | none | Print a value being on the top of the stack and remove it from this stack.
+rprintln | ENT1 function | none | Same as above and end the line. (not recommended unless you turned off @autoclear)
+status | (*no args*) function | none | Print the stack.
+statusln | (*no args*) function | none | Same as above and end the line.
+statusfull | (*no args*) function | none | Print the stack in a more "beautiful" and detailed way.
+newln | (*no args*) function | none | Start a new line
+
+### Variables
+
+- `abc xyz vset` or `abc >xyz` – Move an "abc" to a var "xyz". If the variable does not exist, then create it with this value.
+- `xyz vget` or `$xyz` – Put either the var "xyz" or NULL on the stack, depending if the variable exists or not.
+- `xyz vexists` or `?xyz` – Return true or false, depending if var "xyz" exists.
+- `xyz vdestroy` or `~xyz` – Destroy a variable "xyz" if exists.
+- `xyz vcall` or `@@xyz` – If the var is a function, then call it directly.
 
 ### Other
 
@@ -119,6 +154,14 @@ gseql | NUM1 NUM2 NUM3 | set of Number | generate a geometrical sequence of NUM3
 - `5 4 3 2 1  2 mcopy` results in a stack of "5 4 3 2 1 1 2"
 - `5 4 3 2 1  2 all sort` results in a stack of "1 2 2 3 4 5"
 - `5 4 3 1 7 2  3 rev` results in a stack of "5 4 3 2 7 1"
+- `scan toNumber 2 mod ? if { "This number is even." println } else { "This number is odd." println }`
+- `scan toNumber 5 > ? if { "This number is greater than 5" println }`
+- `scan toNumber 5 <= ? else { "This number is greater than 5" println }`
+- `scan toNumber 10 mod ? if 1 else 0`
+- `scan scan +` scans 2 values and adds them
+- `scan 3 random +` scans a value, generates a random number from a range [0..3] and adds the numbers
+- `"Hello world!" type` puts "string" on the top of the stack
+- `"Hello world!" println` prints "Hello world!"
 
 **Protips:**
 - `size copy` (or `all copy`) replicates the stack (e.g. `1 2 3 4 size copy` results in "1 2 3 4 1 2 3 4"), and `size 2 / keep` halves the stack and lets the new one stay, e.g. after you don't need a replication anymore. If you want to keep the "old stack", just use `reverse size 2 / keep reverse` - assuming the sizes of "old stack" and the "new stack" are the same.
