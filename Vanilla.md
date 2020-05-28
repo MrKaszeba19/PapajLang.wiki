@@ -127,6 +127,52 @@ newln | (*no args*) function | none | Start a new line
 - `xyz vdestroy` or `~xyz` – Destroy a variable "xyz" if exists.
 - `xyz vcall` or `@@xyz` – If the var is a function, then call it directly.
 
+### Parsing directives
+
+| Operand              | Purpose                                                                                                 |
+|:-------------------- | ------------------------------------------------------------------------------------------------------- |
+| @silent(BOOL)        | Don't print the final stack output (when BOOL=TRUE). BOOL=false by default.                             |
+| @silent              | The same as @silent(TRUE)                                                                               |
+| @real                | Output is a decimal (set by default)                                                                    |
+| @milli               | Output is a decimal with fixed precision of 3 digits                                                    |
+| @float               | Output is a decimal with fixed precision of 6 digits                                                    |
+| @double              | Output is a decimal with fixed precision of 15 digits                                                   |
+| @int                 | Output is rounded to an integer value.                                                                  |
+| @decimal             | Output is a decimal number with thousands separator                                                     |
+| @scientific          | Output is in a scientific notation (e.g. 2,137 -> 2.137E+03)                                            |
+| @scientific1         | Output is in a scientific notation (fixed precision of 15 digits, e.g. 2,137 -> 2.1370000000000000E+03) |
+| @money               | Output is a decimal with fixed precision of 2 digits                                                    |
+| @amoney              | Output is a decimal with thousands separator and a fixed precision of 2 digits                          |
+| @autoclear(BOOL)     | Stack is wisely cleared after every operation (BOOL=true by default)                                    |
+| @sorttype(STYPE)     | Set a type of sorting a stack                                                                           |
+| @casesensitive(BOOL) | Whether it does matter if you type a command like THIS, or this, or tHiS                                |
+| @useshell(SHELL)     | Specify what shell do you want to use                                                                   |
+| @use(PACKAGE)        | Use a package                                                                                           |
+| @unuse(PACKAGE)      | Stop using a package                                                                                    |
+| //                   | One-line comment (only parsing text files)                                                              |
+
+*BOOL* – available values are `TRUE` or `FALSE` (or also `true`/`false`, for compatibility with older scripts)
+
+*STYPE* – available values:
+- `BUBBLESORT` or `BSORT` or `0` - bubblesort
+- `QUICKSORT` or `QSORT` or `1` - quicksort (*set by default*)
+- `MERGESORT` or `MSORT` or `2` - mergesort
+- `RANDOMSORT` or `RSORT` or `3` or `BOGOSORT` - random sort/bogosort (_for devils and masochists only, use at **your own** risk_)
+
+*SHELL* – available values:
+- `BASH` - use /bin/bash shell (*set by default on UNIX systems*)
+- `CMD` - use cmd.exe shell (*set by default on Windows systems*)
+- `PWSH` or `POWERSHELL` - use PowerShell
+- `SH` - use /bin/sh shell
+- `ZSH` - use /bin/zsh shell
+
+*PACKAGE* – available packages:
+- `String` with string functions
+- `Math` with mathematical functions
+- `Array` with array functions 
+- `File` with file I/O functions (*coming soon*) 
+- `System` with system functions (*coming soon*)
+
 ### Other
 
 | Package Function | Syntax | Output type | Purpose |
@@ -166,5 +212,12 @@ newln | (*no args*) function | none | Start a new line
 **Protips:**
 - `size copy` (or `all copy`) replicates the stack (e.g. `1 2 3 4 size copy` results in "1 2 3 4 1 2 3 4"), and `size 2 / keep` halves the stack and lets the new one stay, e.g. after you don't need a replication anymore. If you want to keep the "old stack", just use `reverse size 2 / keep reverse` - assuming the sizes of "old stack" and the "new stack" are the same.
 - `size mcopy` creates a mirrored stack (e.g. `1 2 3 4 size mcopy` results in "1 2 3 4 4 3 2 1")
+- `@int 14.89` prints a stack with "15"
+- `@int 14.89 trunc` prints stack with "14"
+- `@silent @int 14.89 trunc` doesn't print the stack
+- `2 3 +` prints a stack with "5"
+- `@autoclear(TRUE) 2 3 +` prints a stack with "5" - as 2 and 3 were removed automatically after usage
+- `@autoclear(FALSE) 2 3 +` prints a stack with "2 3 5"
+- `@use(String)` allows using String commands with their shorter forms, e.g. `concat` instead of `String.concat`.
 
 
