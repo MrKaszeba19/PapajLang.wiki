@@ -17,3 +17,4 @@ Array.pushAt | ARR1 NUM1 ENT1 function | none | add E1 to A1 array as the N1-th 
 Array.popAt | ARR1 NUM1 function | Entity | remove and return the N1-th element of A1 array 
 Array.shift | ARR1 function | Entity | remove and return the first element of A1 array
 Array.length | ARR1 function | Number | Returns a length of A1 array
+Array.toJSString | ARR1 function | String | Returns an array string in a JS style (note: it works for other types too)
