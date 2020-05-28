@@ -2,6 +2,9 @@
 
 ## List of Vanilla functions
 
+**Note:**
+- The vanilla functions do not require attaching them by `@use(Vanilla)` and they cannot be unattached. Moreover, they don't require the prefix `Vanilla.` – just type `toString` instead of `Vanilla.toString`.
+
 ### Constants
 
 Package Function | Output type | Purpose
