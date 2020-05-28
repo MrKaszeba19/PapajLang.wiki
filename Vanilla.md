@@ -42,10 +42,15 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 | dec | NUM1 function | Number | decrement
 | sqrt | NUM1 function | Number | suqare root
 | trunc | NUM1 function | Number | truncate
-| makeChar | NUM1 function | String | assuming N1 is an ASCII code, it returns a char from the ASCII table
-| getAscii | STR1 function | Number | Return an ASCII code number of a char S1 (it must be a single char)
 | random | NUM1 function | Number | Return a random integer from a range [0; N1-1]
 | rand | (no args) function | Number | Return a random real from a range [0; 1)
+
+### Other
+
+| Package Function | Syntax | Output type | Purpose |
+| ---------------- | ------ | ----------- | ------- |
+| makeChar | NUM1 function | String | assuming N1 is an ASCII code, it returns a char from the ASCII table
+| getAscii | STR1 function | Number | Return an ASCII code number of a char S1 (it must be a single char)
 
 ## Examples
 - `2 3 +` gives 5
