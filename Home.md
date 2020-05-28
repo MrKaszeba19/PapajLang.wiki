@@ -2,4 +2,6 @@
 
 Welcome to the Home Page of **RPN Calculator**, the computational engine and interpreter of [PapajScript](PapajScript) language.
 
+You can find the examples of PapajScript code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/rpn_console/scripts).
+
 *This page is in construction. :)*
