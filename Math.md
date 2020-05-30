@@ -29,6 +29,16 @@ Math.arcsin | NUM1 function | Number | arcsine
 Math.arccos | NUM1 function | Number | arccosine
 Math.arctan | NUM1 function | Number | arctangent
 Math.arccot | NUM1 function | Number | arccotangent
+Math.sinh | NUM1 function | Number | hyperbolic sine
+Math.cosh | NUM1 function | Number | hyperbolic cosine
+Math.tanh | NUM1 function | Number | hyperbolic tangent
+Math.coth | NUM1 function | Number | hyperbolic cotangent
+Math.sech | NUM1 function | Number | hyperbolic secant
+Math.csch | NUM1 function | Number | hyperbolic cosecant
+Math.arcsinh | NUM1 function | Number | hyperbolic arcsine
+Math.arccosh | NUM1 function | Number | hyperbolic arccosine
+Math.arctanh | NUM1 function | Number | hyperbolic arctangent
+Math.arccoth | NUM1 function | Number | hyperbolic arccotangent
 Math.ln | NUM1 function | Number | natural logarithm
 Math.fibonacci | NUM1 function | Number | Fibonacci number
 Math.round | NUM1 function | Number | round
