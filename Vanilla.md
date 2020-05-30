@@ -71,6 +71,8 @@ The `else` launches the next instruction only when the recent ?-check was unsucc
 #### The C-like conditional
 **Syntax**: `if (BOO1) I1 else I2`
 
+*Planned to be released along with RPN Calculator 0.5.0*
+
 ### Stack aggregating functions
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
@@ -131,6 +133,12 @@ not | BOO1 function | Boolean | negation
 or | BOO1 BOO2 function | Boolean | alternative
 and | BOO1 BOO2 function | Boolean | conjunction
 xor | BOO1 BOO2 function | Boolean |  exclusive disjunction
+> | ENT1 ENT2 function | Boolean | check if E1 is greater than E2
+< | ENT1 ENT2 function | Boolean | check if E1 is less than E2
+<= | ENT1 ENT2 function | Boolean | check if E1 is less than or equal to E2
+>= | ENT1 ENT2 function | Boolean | check if E1 is greater than or equal to E2
+= | ENT1 ENT2 function | Boolean | check if E1 is equal to E2
+!= | ENT1 ENT2 function | Boolean | check if E1 is not equal to E2
 
 ### Variables
 
@@ -222,6 +230,7 @@ xor | BOO1 BOO2 function | Boolean |  exclusive disjunction
 - `scan 3 random +` scans a value, generates a random number from a range [0..3] and adds the numbers
 - `"Hello world!" type` puts "string" on the top of the stack
 - `"Hello world!" println` prints "Hello world!"
+- `21 37 >` returns `FALSE`, as 21 > 37 is not a true statement.
 
 **Protips:**
 - `size copy` (or `all copy`) replicates the stack (e.g. `1 2 3 4 size copy` results in "1 2 3 4 1 2 3 4"), and `size 2 / keep` halves the stack and lets the new one stay, e.g. after you don't need a replication anymore. If you want to keep the "old stack", just use `reverse size 2 / keep reverse` - assuming the sizes of "old stack" and the "new stack" are the same.
