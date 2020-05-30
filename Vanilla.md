@@ -127,18 +127,18 @@ statusfull | (*no args*) function | none | Print the stack in a more "beautiful"
 newln | (*no args*) function | none | Start a new line
 
 ### Logical operations
-Package Function | Syntax | Output type | Purpose
----------------- | ------ | ----------- | -------
-not | BOO1 function | Boolean | negation
-or | BOO1 BOO2 function | Boolean | alternative
-and | BOO1 BOO2 function | Boolean | conjunction
-xor | BOO1 BOO2 function | Boolean |  exclusive disjunction
-> | ENT1 ENT2 function | Boolean | check if E1 is greater than E2
-< | ENT1 ENT2 function | Boolean | check if E1 is less than E2
-<= | ENT1 ENT2 function | Boolean | check if E1 is less than or equal to E2
->= | ENT1 ENT2 function | Boolean | check if E1 is greater than or equal to E2
-= | ENT1 ENT2 function | Boolean | check if E1 is equal to E2
-!= | ENT1 ENT2 function | Boolean | check if E1 is not equal to E2
+| Package Function | Syntax | Output type | Purpose |
+| ---------------- | ------ | ----------- | ------- |
+| not | BOO1 function | Boolean | negation
+| or | BOO1 BOO2 function | Boolean | alternative
+| and | BOO1 BOO2 function | Boolean | conjunction
+| xor | BOO1 BOO2 function | Boolean |  exclusive disjunction
+| > | ENT1 ENT2 function | Boolean | check if E1 is greater than E2
+| < | ENT1 ENT2 function | Boolean | check if E1 is less than E2
+| <= | ENT1 ENT2 function | Boolean | check if E1 is less than or equal to E2
+| >= | ENT1 ENT2 function | Boolean | check if E1 is greater than or equal to E2
+| = | ENT1 ENT2 function | Boolean | check if E1 is equal to E2
+| != | ENT1 ENT2 function | Boolean | check if E1 is not equal to E2
 
 ### Variables
 
