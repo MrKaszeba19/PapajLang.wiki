@@ -10,7 +10,8 @@ More explanation [here](Number).
 - `String`, e.g. `"Hello world!", "Shalom!", "h"` etc.  
 More explanation [here](String-(type)).  
 See the functions for strings in the [String](String-(package)) package.
-- `Boolean`, e.g. `TRUE, FALSE`
+- `Boolean`, e.g. `TRUE, FALSE`  
+See the logical functions [here](Vanilla#logical-operations).
 - `Null`, e.g. `NULL`
 - `Function`, e.g. `fun{ -1 * }` etc.
 - `Exception`, e.g. `EXC` (as of now just basic ones, _to be improved_)
