@@ -14,6 +14,10 @@ FALSE | Boolean | A logical value of FALSE
 NULL | Null | Null
 [] | Array | An empty array
 EXC | Exception | An empty exception
+INF | Number | Positive Infinity
+-INF | Number | Negative Infinity
++INF | Number | Positive Infinity
+NaN | Number | Not a Number (yep, it sounds weird)
 
 ### Type casting
 
@@ -153,6 +157,7 @@ xor | BOO1 BOO2 function | Boolean |  exclusive disjunction
 | @money               | Output is a decimal with fixed precision of 2 digits                                                    |
 | @amoney              | Output is a decimal with thousands separator and a fixed precision of 2 digits                          |
 | @autoclear(BOOL)     | Stack is wisely cleared after every operation (BOOL=true by default)                                    |
+| @infmode(BOOL)       | Allow infinity, NaN and division by zero                                                                |
 | @sorttype(STYPE)     | Set a type of sorting a stack                                                                           |
 | @casesensitive(BOOL) | Whether it does matter if you type a command like THIS, or this, or tHiS                                |
 | @useshell(SHELL)     | Specify what shell do you want to use                                                                   |
