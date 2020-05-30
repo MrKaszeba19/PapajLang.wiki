@@ -28,4 +28,4 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 - If you want to run a REPL of PapajScript, then execute `rpn repl`.
 
 ## Articles for releases
-- [Tet](Tet)
+- [Tet](Tet) (v.0.4.3)
