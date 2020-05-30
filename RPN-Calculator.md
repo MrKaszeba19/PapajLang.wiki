@@ -1,6 +1,6 @@
 **RPN Calculator** (Reverse Polish Notation Calculator) is a computational program and interpreter of [PapajScript](PapajScript).
 ## History
-The first ever piece of code was written in early 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in late 2015. However, the first standalone RPN Calculator was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed. Since August 2018 (v.0.4.1), the console interpreter has its REPL. The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version 0.5.0 of RPN Calculator.
+The first ever piece of code was written in early 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in late 2015. However, the first standalone RPN Calculator was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed. Since August 2018 (v.0.4.1), the console interpreter has its REPL. The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version [0.5.0](Yod) of RPN Calculator.
 
 ### Releases history
 
@@ -15,7 +15,7 @@ Version | Version Name | Date of Release | Improvements
 0.4.1 | Zain | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, REPL, variables, more string functions
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more
-0.5.0 | Yod | soon | Array mapping and reducing, more packages, file management, objects and more
+0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, file management, objects and more
 X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable
 
 ## How to use the RPN Calculator console application
@@ -30,4 +30,5 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 ## Articles for releases
 - [Chet](Chet) (v.0.4.2)
 - [Tet](Tet) (v.0.4.3)
+- [Yod](Yod) (v.0.5.0)
 - [Leviathan](Leviathan)
