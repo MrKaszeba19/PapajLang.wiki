@@ -71,7 +71,7 @@ The `else` launches the next instruction only when the recent ?-check was unsucc
 #### The C-like conditional
 **Syntax**: `if (BOO1) I1 else I2`
 
-*Planned to be released along with RPN Calculator 0.5.0*
+*Planned to be released along with RPN Calculator [0.5.0](Yod)*
 
 ### Stack aggregating functions
 Package Function | Syntax | Output type | Purpose
