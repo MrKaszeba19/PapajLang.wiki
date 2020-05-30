@@ -13,7 +13,7 @@ Version | Version Name | Date of Release | Improvements
 0.3.1 | Hey | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI
 0.4.0 | Vav | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more*
 0.4.1 | Zain | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, REPL, variables, more string functions
-0.4.2 | Chet | 05/16/2019 | postfix calls, further code reconstruction
+0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more
 0.5.0 | Yod | soon | Array mapping and reducing, more packages, file management, objects and more
 X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable
@@ -28,5 +28,6 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 - If you want to run a REPL of PapajScript, then execute `rpn repl`.
 
 ## Articles for releases
+- [Chet](Chet) (v.0.4.2)
 - [Tet](Tet) (v.0.4.3)
 - [Leviathan](Leviathan)
