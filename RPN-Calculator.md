@@ -26,3 +26,6 @@ X.X.X | Leviathan | one eternity later | Development Edition, may be sometimes p
 then provide them after the FILENAME delimited by space, e.g. `rpn run FILENAME param1 param2 param3`. 
 All these params are treated as PS expressions. For example `rpn run script.ppsc 2 3 4` executes script.rpn with input parameters of `2 3 4` being laid on the stack.
 - If you want to run a REPL of PapajScript, then execute `rpn repl`.
+
+## Articles for releases
+- [Tet](Tet)
