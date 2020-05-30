@@ -14,7 +14,7 @@ Everything comes around the semi-stack and the entities. The entities may be num
 - [String](String-(package))
 
 ## Future
-The future enhancements of the language include an introduction of objects and better file management. The even further perspective would be a slight improvement of syntax, creation of a IDE and also an interpreter for different environments (e.g. JVM). The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version 0.5.0 of RPN Calculator.
+The future enhancements of the language include an introduction of objects and better file management. The even further perspective would be a slight improvement of syntax, creation of a IDE and also an interpreter for different environments (e.g. JVM). The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version [0.5.0](Yod) of RPN Calculator.
 
 ## Links
 - [Entities](Entity)
