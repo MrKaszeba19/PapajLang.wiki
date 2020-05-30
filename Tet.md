@@ -8,3 +8,4 @@
 - [String](String-(package)) package with functions: inC, between, bind, bindBy, concat, crush, crushBy, dechar, despace, insert, left, nthPosition, occurs, onespace, pad, padLeft, padRight, position, positionFrom, remove, replace, right, run, split, splitBy, substring, system, trim, trimLeft, trimRight
 - [Array](Array-(package)) package with functions: crush, getAt, setAt, push, pop, pushAt, popAt, shift, length
 - strsort
+- An input without quote chars is not treated as a [String](String-(type)) anymore
