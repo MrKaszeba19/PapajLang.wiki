@@ -76,6 +76,7 @@ count | N1 function | Number | amount of the last N1 values of the stack (stack'
 size | N1 function | Number | as above, but don't clear the stack
 all | N1 function | Number | as above
 avg | N1 function | Number | mean of the last N1 values of the stack
+mean | N1 function | Number | mean of the last N1 values of the stack
 max | N1 function | Number | maximum value of the last N1 values of the stack
 min | N1 function | Number | minimum value of the last N1 values of the stack
 median | N1 function | Number | median of the last N1 values of the stack
@@ -118,6 +119,14 @@ status | (*no args*) function | none | Print the stack.
 statusln | (*no args*) function | none | Same as above and end the line.
 statusfull | (*no args*) function | none | Print the stack in a more "beautiful" and detailed way.
 newln | (*no args*) function | none | Start a new line
+
+### Logical operations
+Package Function | Syntax | Output type | Purpose
+---------------- | ------ | ----------- | -------
+not | BOO1 function | Boolean | negation
+or | BOO1 BOO2 function | Boolean | alternative
+and | BOO1 BOO2 function | Boolean | conjunction
+xor | BOO1 BOO2 function | Boolean |  exclusive disjunction
 
 ### Variables
 
