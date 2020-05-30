@@ -1,1 +1,10 @@
-**Tet** (v0.4.3) is the version of [RPN Calculator](RPN-Calculator).
+**Tet** (v.0.4.3) is the version of [RPN Calculator](RPN-Calculator). It was released on May 15, 2020. The changes included Hebrew language for GUI, syntax changes, introduction of arrays and packages.
+
+## List of changes
+- startSound, stopSound, delay (for Windows only)
+- Array type
+- toArray
+- [Math](Math) package with functions: PI, EU, FI, EM, choose, gcd, lcm, log, lbin, exp, abs, !, factorial, sin, cos, tan, cot, sec, csc, arcsin, arccos, arctan, arccot, ln, fibonacci, round, floor, ceiling, isPrime, isEven, isOdd, isInteger, Gamma, distNormStd, distNorm
+- [String](String-(package)) package with functions: inC, between, bind, bindBy, concat, crush, crushBy, dechar, despace, insert, left, nthPosition, occurs, onespace, pad, padLeft, padRight, position, positionFrom, remove, replace, right, run, split, splitBy, substring, system, trim, trimLeft, trimRight
+- [Array](Array-(package)) package with functions: crush, getAt, setAt, push, pop, pushAt, popAt, shift, length
+- strsort
