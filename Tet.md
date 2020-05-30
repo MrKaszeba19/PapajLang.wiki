@@ -1,4 +1,4 @@
-**Tet** (v.0.4.3) is the version of [RPN Calculator](RPN-Calculator). It was released on May 15, 2020. The changes included Hebrew language for GUI, syntax changes, introduction of arrays and packages.
+**Tet** (v.0.4.3) is the version of [RPN Calculator](RPN-Calculator). It was released on May 15, 2020. The changes included Hebrew language for GUI, syntax changes, introduction of arrays and packages. It was named after the ninth letter of Hebrew alphabet – tet (ט).
 
 ## List of changes
 - startSound, stopSound, delay (for Windows only)
