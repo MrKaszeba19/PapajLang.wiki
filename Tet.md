@@ -9,6 +9,7 @@
 - [Array](Array-(package)) package with functions: crush, getAt, setAt, push, pop, pushAt, popAt, shift, length
 - strsort
 - An input without quote chars is not treated as a [String](String-(type)) anymore
+- Rename the example script files extensions from `.rpn` to `.ppsc`
 
 ## Code
 
