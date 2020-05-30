@@ -1,4 +1,4 @@
-**Chet** (v.0.4.2) is the version of [RPN Calculator](RPN-Calculator). It was released on May 16, 2019. The changes included postfix calls, PapajScript Environment and severe code reconstruction. It was named after the eighth letter of Hebrew alphabet – chet (ח).
+**Chet** (v.0.4.2) is a version of [RPN Calculator](RPN-Calculator). It was released on May 16, 2019. The changes included postfix calls, PapajScript Environment and severe code reconstruction. It is named after the eighth letter of Hebrew alphabet – chet (ח).
 
 ## List of changes
 - ord & tochar
