@@ -4,19 +4,19 @@ The first ever piece of code was written in early 2014 in C++ as a part of a pro
 
 ### Releases history
 
-Version | Version Name | Date of Release | Improvements
-------- | ------------ |:---------------:| ------------
-0.1.0 | Aleph | 11/24/2017 | Basic version
-0.2.0 | Bet | 11/27/2017 | Improved computing power of integer values
-0.2.1 | Gimel | 12/10/2017 | Unary operands
-0.3.0 | Dalet | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, stack operations
-0.3.1 | Hey | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI
-0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more*
-0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, REPL, variables, more string functions
-0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction
-0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more
-0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, file management, objects and more
-X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable
+Version | Version Name | Date of Release | Improvements | Lines of code
+------- | ------------ |:---------------:| ------------ | -------------
+0.1.0 | Aleph | 11/24/2017 | Basic version | 287
+0.2.0 | Bet | 11/27/2017 | Improved computing power of integer values | 317
+0.2.1 | Gimel | 12/10/2017 | Unary operands | 460
+0.3.0 | Dalet | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, stack operations | 582
+0.3.1 | Hey | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | 880
+0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more* | 2526
+0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, REPL, variables, more string functions | 3532
+0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | 3943
+0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more | 4811
+0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, file management, objects and more | TBA
+X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable | we'll never know it
 
 ## How to use the RPN Calculator console application
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn "2 3 + 4 *"`). More info about expressions in `rpn expression` and `rpn functions`.
