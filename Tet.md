@@ -11,6 +11,12 @@
 - An input without quote chars is not treated as a [String](String-(type)) anymore
 - Rename the example script files extensions from `.rpn` to `.ppsc`
 
+## Details and features
+- Lines of code: 4811
+- Number of functions: 265
+- Maximum number of instructions: no limit
+- Works on: Windows, Linux
+
 ## Code
 
 You can find the code of this version [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v043).
