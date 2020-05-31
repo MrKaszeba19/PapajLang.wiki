@@ -14,7 +14,7 @@
 ## Details and features
 - Language: FreePascal
 - Lines of code: 4,811
-- Number of functions: 234
+- Number of functions: 234 + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: 8
 - Number of packages: 4
