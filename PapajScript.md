@@ -9,8 +9,8 @@ PapajScript got its name on September 3, 2018. Prior to that day, this language 
 Its structure is based mostly on [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) (with a handful of exceptions), which uses a stack of [entities](Entity) when computing values. Therefore all the operations are being done on the stack. The PS's semi-stack, which is a part of PapajScript Environment, is an extended version of a classic stack, as we can get an indirect access to the entities not being on the top of the semi-stack and we can programme it like this semi-stack can simulate the behavior of a queue. The entities are put on the stack and may be used from the semi-stack, however we can also store them in the named variables.  
 Everything comes around the semi-stack and the entities. The entities may be numbers, text strings, logical expressions, functions or exceptions.  
 
-![John Paul II](http://www.swjakub.pl/images/stories/jargrafika/inne/JPII.jpg =x128)
-![Popeye the Sailor](https://i.ytimg.com/vi/mlg2VJj837U/maxresdefault.jpg =x128)
+<img src="http://www.swjakub.pl/images/stories/jargrafika/inne/JPII.jpg" alt="drawing" width="128"/> 
+<img src="https://i.ytimg.com/vi/mlg2VJj837U/maxresdefault.jpg alt="drawing" width="128"/> 
 
 ## Packages of functions
 - [Vanilla](Vanilla) – **the main PS package**
