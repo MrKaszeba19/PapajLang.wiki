@@ -16,7 +16,7 @@ Version | Version Name | Date of Release | Improvements | Lines of code
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | 3943
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more | 4811
 0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, file management, objects and more | TBA
-X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable | we'll never know it
+X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable | who cares
 
 ## How to use the RPN Calculator console application
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn "2 3 + 4 *"`). More info about expressions in `rpn expression` and `rpn functions`.
