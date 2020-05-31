@@ -39,6 +39,8 @@ Math.arcsinh | NUM1 function | Number | hyperbolic arcsine
 Math.arccosh | NUM1 function | Number | hyperbolic arccosine
 Math.arctanh | NUM1 function | Number | hyperbolic arctangent
 Math.arccoth | NUM1 function | Number | hyperbolic arccotangent
+Math.toDegrees | NUM1 function | Number | convert radians to degrees
+Math.toRadians | NUM1 function | Number | convert degrees to radians
 Math.ln | NUM1 function | Number | natural logarithm
 Math.fibonacci | NUM1 function | Number | Fibonacci number
 Math.round | NUM1 function | Number | round
@@ -69,3 +71,7 @@ Math.distExp | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wikipedi
 Math.funcExp | NUM1 NUM2 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of exponential distribution (λ = NUM2)
 Math.randomExp | NUM1 function | Number | Generate a random number using exponential distribution (λ = NUM1)
 Math.genExp | NUM1 NUM2 function | set of Number | Generate N1 random numbers using exponential distribution (λ = NUM2)
+Math.distPoisson | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of Poisson distribution (λ = NUM2)
+Math.funcPoisson | NUM1 NUM2 function | Number | Returns a [PMF](https://en.wikipedia.org/wiki/Probability_mass_function) (i.e. P(X = NUM1)) of Poisson distribution (λ = NUM2)
+Math.randomPoisson | NUM1 function | Number | Generate a random number using Poisson distribution (λ = NUM1)
+Math.genPoisson | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Poisson distribution (λ = NUM2)
