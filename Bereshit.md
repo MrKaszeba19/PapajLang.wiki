@@ -5,5 +5,6 @@ The calculator was a project for Computer Science lessons in a high school. The 
 - Lines of code: 148
 - Number of functions: 4
 - Maximum number of instructions: 64
+- Works on: Windows, Linux (maybe)
 
 You can check the Bereshit's code [here](https://github.com/RooiGevaar19/Duperele/blob/master/Cpp/OldRPN/Unit1.cpp).
