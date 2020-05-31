@@ -1,7 +1,7 @@
 **Entity** – a single computable element in [PapajScript](PapajScript). 
 
 ## History
-The first entities, Number and String, were introduced on April 26, 2018. 
+The first entities, Number and String, were introduced on April 26, 2018 with the release of the RPN [0.4.0](Vav).
 
 ## Entity types
 **Current usable entity types:**
