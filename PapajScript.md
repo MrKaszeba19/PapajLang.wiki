@@ -10,7 +10,7 @@ Its structure is based mostly on [Reverse Polish Notation](https://en.wikipedia.
 Everything comes around the semi-stack and the entities. The entities may be numbers, text strings, logical expressions, functions or exceptions.  
 
 <img src="http://www.swjakub.pl/images/stories/jargrafika/inne/JPII.jpg" alt="drawing" width="128"/> 
-<img src="https://i.ytimg.com/vi/mlg2VJj837U/maxresdefault.jpg alt="drawing" width="128"/> 
+<img src="https://i.ytimg.com/vi/mlg2VJj837U/maxresdefault.jpg" alt="drawing" width="128"/> 
 
 ## Packages of functions
 - [Vanilla](Vanilla) – **the main PS package**
