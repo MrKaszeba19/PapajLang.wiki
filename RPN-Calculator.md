@@ -7,7 +7,7 @@ The first ever piece of code was written in late March 2014 in C++ as a part of 
 Version | Version Name | Date of Release | Improvements | Lines of code
 ------- | ------------ |:---------------:| ------------ | -------------
 0.0.1 | Bereshit | 04/04/2014 | First working RPN calculator (written in C++) | 148
-0.1.0 | Aleph | 11/24/2017 | Basic version rewritten in FreePascal and slightly improved | 287
+0.1.0 | Aleph | 11/24/2017 | Basic version – the first standalone FreePascal-written program | 287
 0.2.0 | Bet | 11/27/2017 | Improved computing power of integer values | 317 (+30)
 0.2.1 | Gimel | 12/10/2017 | Unary operands | 460 (+143)
 0.3.0 | Dalet | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, stack operations | 582 (+122)
