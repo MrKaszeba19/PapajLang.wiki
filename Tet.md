@@ -15,6 +15,7 @@
 - Lines of code: 4811
 - Number of functions: 265
 - Maximum number of instructions: no limit
+- Number of entity types: 8
 - Works on: Windows, Linux
 
 ## Code
