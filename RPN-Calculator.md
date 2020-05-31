@@ -11,7 +11,7 @@ Version | Version Name | Date of Release | Improvements
 0.2.1 | Gimel | 12/10/2017 | Unary operands
 0.3.0 | Dalet | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, stack operations
 0.3.1 | Hey | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI
-0.4.0 | Vav | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more*
+0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more*
 0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, REPL, variables, more string functions
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more
@@ -28,6 +28,7 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 - If you want to run a REPL of PapajScript, then execute `rpn repl`.
 
 ## Articles for releases
+- [Vav](Vav) (v.0.4.0)
 - [Zain](Zain) (v.0.4.1)
 - [Chet](Chet) (v.0.4.2)
 - [Tet](Tet) (v.0.4.3)
