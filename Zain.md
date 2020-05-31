@@ -1,1 +1,1 @@
-**Zain** (v.0.4.1) is a version of [RPN Calculator](RPN-Calculator). It was released on November 8, 2018. The changes included . It is named after the seventh letter of Hebrew alphabet – zayin (ז).
+**Zain** (v.0.4.1) is a version of [RPN Calculator](RPN-Calculator). It was released on November 8, 2018. The changes included code reconstruction and optimization, RPN logo, creating own functions, REPL, variables and more string functions. It is named after the seventh letter of Hebrew alphabet – zayin (ז).
