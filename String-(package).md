@@ -6,8 +6,8 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 **Note**: If you do not want to type `String.` every time, just type `@use(String)` before. However, if you want to stop using the package, type `@unuse(String)`.
 
-Package Function | Syntax | Output type | Purpose
----------------- | ------ | ----------- | -------
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
 String.between | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1 positioned between N1 and N2 | [0.4.3](Tet)
 String.bind | STR1 STR2 function | String | Concatenates two strings with a delimiter of a space char | [0.4.3](Tet)
 String.bindBy | STR1 STR2 STR3 function | String | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter | [0.4.3](Tet)
