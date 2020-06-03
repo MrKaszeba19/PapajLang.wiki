@@ -15,8 +15,8 @@ Console.runCommand | STR1 function | String | Run a console command provided in 
 
 ## List of Console functions for Windows users
 
-Package Function | Syntax | Output type | Purpose
----------------- | ------ | ----------- | -------
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
 Console.whereX | (*no args*) function | Number | Get the X coords of the console cursor | [0.5.0](Yod)
 Console.whereY | (*no args*) function | Number | Get the Y coords of the console cursor | [0.5.0](Yod)
 Console.delay | NUM1 function | none | Delay the program for NUM1 milliseconds | [0.5.0](Yod)
@@ -25,8 +25,8 @@ Console.stopSound | (*no args*) function | none | Stop playing a sound | [0.5.0]
 
 ## List of Console functions for non-Windows users
 
-Package Function | Syntax | Output type | Purpose
----------------- | ------ | ----------- | -------
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
 Console.textBackgroundANSI | NUM1 function | none | Set the background color (using ANSI color order) | [0.5.0](Yod)
 Console.textColorANSI | NUM1 function | none | Set the foreground color (using ANSI color order) | [0.5.0](Yod)
 Console.textBackgroundRGB | NUM1 NUM2 NUM3 function | none | Set the background color (using RGB palette) | [0.5.0](Yod)
