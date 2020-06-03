@@ -1,4 +1,6 @@
-**Array** is a package of functions for [PapajScript](PapajScript). This package contains functions that manipulate [arrays](Array-(type)). It was released on May 15, 2020 along with the version [0.4.3](Tet). 
+**Array** is a package of functions for [PapajScript](PapajScript). This package contains functions that manipulate [arrays](Array-(type)). It was released on May 15, 2020 along with the version [0.4.3](Tet).
+
+The earliest known stable [RPN Calculator](RPN-Calculator) version to work with String – [0.4.3](Tet). 
 
 ## List of Array functions
 
