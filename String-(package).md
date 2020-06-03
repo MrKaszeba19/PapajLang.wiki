@@ -1,5 +1,7 @@
 **String** is a package of functions for [PapajScript](PapajScript). This package contains functions that work with text strings. It was released on May 5, 2020. 
 
+The earliest known stable [RPN Calculator](RPN-Calculator) version to work with String – [0.4.3](Tet).
+
 ## List of String functions
 
 **Note**: If you do not want to type `String.` every time, just type `@use(String)` before. However, if you want to stop using the package, type `@unuse(String)`.
