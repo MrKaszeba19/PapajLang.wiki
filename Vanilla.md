@@ -58,13 +58,14 @@ Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
 callIf | BOO1 FUN1 function | none | Calls a function FUN1 whether FOO1 = `TRUE`
 callUnless | BOO1 FUN1 function | none | Calls a function FUN1 whether BOO1 = `FALSE`
+callTimes | FUN1 NUM1 function | none | Calls a function FUN1 NUM1 times
 times | NUM1 function | none | Do the next thing N1 times
 
 #### The old-style conditional
-**Syntax:** `B1 ? if I1 else I2`
+**Syntax:** `B1 ? if: I1 else: I2`
 The question mark checks if an expression B1 is true or its numerical value is equal to 0.
-The `if` launches the next instruction only when the recent ?-check was successful.
-The `else` launches the next instruction only when the recent ?-check was unsuccesful.
+The `if:` launches the next instruction only when the recent ?-check was successful.
+The `else:` launches the next instruction only when the recent ?-check was unsuccesful.
 
 *This style of conditionals is not made in a RPN philosophy, but it remains as an alternative. You can use the RPN-like functions of callIf and callUnless instead*
 
@@ -222,10 +223,10 @@ newln | (*no args*) function | none | Start a new line
 - `5 4 3 2 1  2 mcopy` results in a stack of "5 4 3 2 1 1 2"
 - `5 4 3 2 1  2 all sort` results in a stack of "1 2 2 3 4 5"
 - `5 4 3 1 7 2  3 rev` results in a stack of "5 4 3 2 7 1"
-- `scan toNumber 2 mod ? if { "This number is even." println } else { "This number is odd." println }`
-- `scan toNumber 5 > ? if { "This number is greater than 5" println }`
-- `scan toNumber 5 <= ? else { "This number is greater than 5" println }`
-- `scan toNumber 10 mod ? if 1 else 0`
+- `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
+- `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
+- `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
+- `scan toNumber 10 mod ? if: 1 else: 0`
 - `scan scan +` scans 2 values and adds them
 - `scan 3 random +` scans a value, generates a random number from a range [0..3] and adds the numbers
 - `"Hello world!" type` puts "string" on the top of the stack
