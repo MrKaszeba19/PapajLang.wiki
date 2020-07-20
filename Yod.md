@@ -16,6 +16,8 @@
     * `if` → `if:`
     * `else` → `else:`
     * `unless` → `unless:` 
+- new C-like conditionals and loops
+    * `if () {} else {}`
 
 ## Deatils and features
 - Language: FreePascal
