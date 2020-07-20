@@ -69,10 +69,10 @@ The `else:` launches the next instruction only when the recent ?-check was unsuc
 
 *This style of conditionals is not made in a RPN philosophy, but it remains as an alternative. You can use the RPN-like functions of callIf and callUnless instead*
 
-#### The C-like conditional
-**Syntax**: `if (BOO1) I1 else I2`
-
-*Planned to be released along with RPN Calculator [0.5.0](Yod)*
+#### The C-like syntax of conditionals and loops
+- `if (B1) I1 else I2`
+- `for (S1) I1` *planned*
+- `while (B1) I1` *planned*
 
 ### Stack aggregating functions
 Package Function | Syntax | Output type | Purpose
@@ -226,7 +226,10 @@ newln | (*no args*) function | none | Start a new line
 - `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
 - `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
 - `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
-- `scan toNumber 10 mod ? if: 1 else: 0`
+- `if ( scan toNumber 2 mod ) { "This number is even." println } else { "This number is odd." println }`
+- `if ( scan toNumber 5 > ) { "This number is greater than 5" println }`
+- `if ( scan toNumber 5 <= not ) { "This number is greater than 5" println }`
+- `if ( scan toNumber 10 mod ) 1 else 0`
 - `scan scan +` scans 2 values and adds them
 - `scan 3 random +` scans a value, generates a random number from a range [0..3] and adds the numbers
 - `"Hello world!" type` puts "string" on the top of the stack
