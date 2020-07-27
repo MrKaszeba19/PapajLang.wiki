@@ -149,6 +149,10 @@ newln | (*no args*) function | none | Start a new line
 - `xyz vdestroy` or `~xyz` – Destroy a variable "xyz" if exists.
 - `xyz vcall` or `@@xyz` – If the var is a function, then call it directly.
 
+**Note: ** Calling `xyz` without any prefix or command does the following:
+- if `xyz` is a function, then call it (act like `@@xyz`)
+- otherwise (if `xyz` is not a function) put the variable on the stack (act like `$xyz`)
+
 ### Parsing directives
 
 | Operand              | Purpose                                                                                                 |
