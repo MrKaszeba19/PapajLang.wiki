@@ -149,7 +149,7 @@ newln | (*no args*) function | none | Start a new line
 - `xyz vdestroy` or `~xyz` – Destroy a variable "xyz" if exists.
 - `xyz vcall` or `@@xyz` – If the var is a function, then call it directly.
 
-**Note: ** Calling `xyz` without any prefix or command does the following:
+**Note:** Calling `xyz` without any prefix or command does the following:
 - if `xyz` is a function, then call it (act like `@@xyz`)
 - otherwise (if `xyz` is not a function) put the variable on the stack (act like `$xyz`)
 
@@ -239,6 +239,11 @@ newln | (*no args*) function | none | Start a new line
 - `"Hello world!" type` puts "string" on the top of the stack
 - `"Hello world!" println` prints "Hello world!"
 - `21 37 >` returns `FALSE`, as 21 > 37 is not a true statement.
+- `5 ++ >x $x` puts `6` as the value of `x` variable
+- `5 ++ >x x` puts `6` as the value of `x` variable
+- `fun{ 3 + } >x  5 @@x` puts `8` as the returned value of `x` function
+- `fun{ 3 + } >x  5 $x` puts `5` and `x` function
+- `fun{ 3 + } >x  5 x` puts `8` as the returned value of `x` function
 
 **Protips:**
 - `size copy` (or `all copy`) replicates the stack (e.g. `1 2 3 4 size copy` results in "1 2 3 4 1 2 3 4"), and `size 2 / keep` halves the stack and lets the new one stay, e.g. after you don't need a replication anymore. If you want to keep the "old stack", just use `reverse size 2 / keep reverse` - assuming the sizes of "old stack" and the "new stack" are the same.
