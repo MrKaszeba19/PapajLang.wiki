@@ -16,4 +16,5 @@ The `fun{ }` syntax remained unchanged until August 2, 2020. Starting from versi
 ## Examples
 - `fun{ 2 2 + }` executed puts `2 2 +` (i.e. `4`) on the stack
 - `fun { 2 ^ ++ } >test` is a function stored in a variable `test`. Executed gets a value from the stack, squares it and increments. E.g. `5 test` returns `26` and puts it on the stack. 
-- `fun{ 3.785 / } >toGallons` converts liters to US gallons (it gets a value from the stack, divides by 3.785 and puts the result on the stack)
+- `function{ 3.785 / } >toGallons` converts liters to US gallons (it gets a value from the stack, divides by 3.785 and puts the result on the stack)
+- `function { -1 * } >invert` makes a positive number negative and vice versa.
