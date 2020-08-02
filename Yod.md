@@ -16,6 +16,8 @@
     * `if` → `if:`
     * `else` → `else:`
     * `unless` → `unless:` 
+- new syntax:
+    * `function{ }`
 - new C-like conditionals and loops
     * `if () {} else {}`
 
