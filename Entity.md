@@ -21,6 +21,7 @@ More explanation [here](Array-(type)).
 See the functions for arrays in the [Array](Array-(package)) package.  
 
 Planned for the future
+- `Expression`
 - `Object`
 - `File`
 
