@@ -28,6 +28,6 @@
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: 8 (projected 9-11)
 - Number of packages: 5 (as of May 31, 2020)
-- Works on: 
+- Tested on: 
     * systems: Windows (tested from 2000 to 10), Linux (tested on Ubuntu and Debian)
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
