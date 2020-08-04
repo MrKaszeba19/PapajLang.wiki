@@ -1,6 +1,6 @@
 **RPN Calculator** (Reverse Polish Notation Calculator) is a computational program and interpreter of [PapajScript](PapajScript).
 ## History
-The [first ever piece of code](Bereshit) was written in late March 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in April 18, 2016, as a part of the file manager. However, the [first standalone RPN Calculator](Aleph) was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed. Since November 2018 ([v.0.4.1](Zain)), the console interpreter has its REPL. The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version [0.5.0](Yod) of RPN Calculator.
+The [first ever piece of code](Bereshit) was written in late March 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in April 18, 2016, as a part of the file manager. However, the [first standalone RPN Calculator](Aleph) was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed. Since November 2018 ([v.0.4.1](Zain)), the console interpreter has its [REPL](RPN-REPL). The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version [0.5.0](Yod) of RPN Calculator.
 
 ### Releases history
 
@@ -13,7 +13,7 @@ Version | Version Name | Date of Release | Improvements | Lines of code
 0.3.0 | Dalet | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, stack operations | 582 (+122)
 0.3.1 | Hey | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | 880 (+298)
 0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more* | 2526 (+1646)
-0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, REPL, variables, more string functions | 3532 (+1006)
+0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, [REPL](RPN-REPL), variables, more string functions | 3532 (+1006)
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | 3943 (+411)
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more | 4811 (+868)
 0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, file management, objects and more | TBA
