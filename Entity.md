@@ -18,7 +18,8 @@ More explanation [here](Function).
 - `Exception`, e.g. `EXC` (as of now just basic ones, _to be improved_)
 - `Array`, e.g. `[]`, `[ 2 1 3 7 ]`, `[ 10 times rand ]`  
 More explanation [here](Array-(type)).  
-See the functions for arrays in the [Array](Array-(package)) package.  
+See the functions for arrays in the [Array](Array-(package)) package.
+
 **Quasi-types:**
 - `Expression`, e.g. `( x 0 > )`
 - `InstructionBlock`, e.g. `{ x 2 ^ 2 / }`
