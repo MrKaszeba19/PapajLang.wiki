@@ -3,3 +3,6 @@
 
 **Packages of [RPN Calculator](RPN-Calculator):**
 *[Vanilla](Vanilla)*, [Array](Array-(package)), [Console](Console), [Math](Math), [String](String-(package))
+
+**[Entities](Entity) of [RPN Calculator](RPN-Calculator):**
+[Array](Array-(type)), [Function](Function), [Number](Number), [String](String-(type))  
