@@ -11,4 +11,4 @@
 
 ## Code
 
-You can check the Aleph's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v031). 
+You can check the Hey's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v031). 
