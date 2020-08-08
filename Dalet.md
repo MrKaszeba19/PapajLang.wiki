@@ -1,4 +1,4 @@
-**Hey** (v.0.3.1) is a version of [RPN Calculator](RPN-Calculator). It was released on December 10, 2017. The changes included . It is named after the fourth letter of Hebrew alphabet – dalet (ד).
+**Hey** (v.0.3.0) is a version of [RPN Calculator](RPN-Calculator). It was released on December 10, 2017. The changes included . It is named after the fourth letter of Hebrew alphabet – dalet (ד).
 
 ## Details and features
 - Language: FreePascal
@@ -11,4 +11,4 @@
 
 ## Code
 
-You can check the Hey's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v031). 
+You can check the Dalet's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v030). 
