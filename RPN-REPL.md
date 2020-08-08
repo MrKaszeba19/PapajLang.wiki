@@ -9,18 +9,19 @@ Since November 2018 (version [v.0.4.1](Zain)) [RPN Calculator](RPN-Calculator) h
 
 ## Help
 
-- End each line with \ to make multiline commands.
-- Type \reset to reset the REPL.
-- Type \help to display help.
-- Type \q or \quit to exit the REPL.   
-- Type \autoreset:true (or \autoreset) to reset the environment every command.
-- Type \autoreset:false to prevent from doing the thing above. (set by default)
-- Type \display to check the max stack display
-- Type \display:N to set the max stack display (0 - unbounded)
-- Type \export:FILE to export your history to a file (relative or absolute path)
-- Type \history to display what you did.
-- Type \hclear to clear all history
-- Type \hclear:N to clear the N-th command of history (N >= 1)
-- Type \theme to check available themes for REPL
-- Type \!! to repeat last command
-- Type \!N to execute the N-th command of history (N >= 1)
+- End each line with `\` to make multiline commands.
+- Type `\reset` to reset the REPL.
+- Type `\help` to display help.
+- Type `\q` or `\quit` to exit the REPL.   
+- Type `\autoreset:true` (or `\autoreset`) to reset the environment every command.
+- Type `\autoreset:false` to prevent from doing the thing above. (set by default)
+- Type `\display` to check the max stack display (default – 50)
+- Type `\display:N` to set the max stack display (0 - unbounded)
+- Type `\export:FILE` to export your history to a file (relative or absolute path)
+- Type `\history` to display what you did.
+- Type `\hclear` to clear all history
+- Type `\hclear:N` to clear the N-th command of history (N >= 1)
+- Type `\import:FILE` to import PS code from a file to REPL
+- Type `\theme` to check available themes for REPL
+- Type `\!!` to repeat last command
+- Type `\!N` to execute the N-th command of history (N >= 1)
