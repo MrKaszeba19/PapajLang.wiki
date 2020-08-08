@@ -1,4 +1,4 @@
-**Dalet** (v.0.3.0) is a version of [RPN Calculator](RPN-Calculator). It was released on December 10, 2017. The changes included stack operations and removal of bugs from the previous versions. This is the last version that was developed directly from the stable version ([0.2.1](Gimel)) – from [0.3.1](Hey) onwards the RPN Calculator version are being developed using the unstable [Leviathan](Leviathan) build. This version is named after the fourth letter of Hebrew alphabet – dalet (ד).
+**Dalet** (v.0.3.0) is a version of [RPN Calculator](RPN-Calculator). It was released on December 10, 2017. The changes included stack operations and removal of bugs from the previous versions. This is the last version that was developed directly from the stable version ([0.2.1](Gimel)) – from [0.3.1](Hey) onwards the RPN Calculator version are being developed using the development [Leviathan](Leviathan) build. This version is named after the fourth letter of Hebrew alphabet – dalet (ד).
 
 ## Details and features
 - Language: FreePascal
