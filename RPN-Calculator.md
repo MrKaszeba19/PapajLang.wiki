@@ -11,7 +11,7 @@ Version | Version Name | Date of Release | Improvements | Lines of code
 0.2.0 | Bet | 11/12/2017 | Improved computing power of integer values | 317 (+30)
 0.2.1 | Gimel | 12/10/2017 | Unary operands | 460 (+143)
 0.3.0 | Dalet | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, stack operations | 582 (+122)
-0.3.1 | Hey | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | 880 (+298)
+0.3.1 | [Hey](Hey) | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | 880 (+298)
 0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, string and numbers management, more stack commands and other various abilities *and more* | 2526 (+1646)
 0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, [REPL](RPN-REPL), variables, more string functions | 3532 (+1006)
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | 3943 (+411)
@@ -31,6 +31,7 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 ## Articles for releases
 - [Bereshit](Bereshit) (v.0.0.1)
 - [Aleph](Aleph) (v.0.1.0)
+- [Hey](Hey) (v.0.3.1)
 - [Vav](Vav) (v.0.4.0)
 - [Zain](Zain) (v.0.4.1)
 - [Chet](Chet) (v.0.4.2)
