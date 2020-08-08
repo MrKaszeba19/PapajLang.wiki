@@ -15,7 +15,7 @@ The `fun{ }` syntax remained unchanged until August 2, 2020. Starting from versi
 - As of now, there is no limit how many values functions can take from the stack.
 - Functions can return 1 or more values, also they can return no values or remove them from the stack.
 - The variables declared inside a function are not usable outside its scope.
-- The `( <instructions> )` is technically an entity of `Function` type, however it cannot be used the way the other functions are. There are plans to change its type to `Expression`.
+- The `( <instructions> )` technically used to be an entity of `Function` type. Since August 2020 it is `Expression`.
 
 ## Examples
 - `fun{ 2 2 + }` executed puts `2 2 +` (i.e. `4`) on the stack
