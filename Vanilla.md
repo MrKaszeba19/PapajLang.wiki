@@ -65,14 +65,27 @@ times | NUM1 function | none | Do the next thing N1 times
 **Syntax:** `B1 ? if: I1 else: I2`
 The question mark checks if an expression B1 is true or its numerical value is equal to 0.
 The `if:` launches the next instruction only when the recent ?-check was successful.
-The `else:` launches the next instruction only when the recent ?-check was unsuccesful.
+The `else:` launches the next instruction only when the recent ?-check was unsuccessful.
 
 *This style of conditionals is not made in a RPN philosophy, but it remains as an alternative. You can use the RPN-like functions of callIf and callUnless instead*
 
+#### The C-like conditional
+The `if` checks the conditional expression and launches the next instruction only when the check is successful.
+The `else` launches the next instruction only when the recent condition check was unsuccesful.
+The `elif` checks the conditional expression (just like `if`) if a check of the previous one was not successful.
+
 #### The C-like syntax of conditionals and loops
-- `if (B1) I1 else I2`
-- `for (S1) I1` *planned*
-- `while (B1) I1` *planned*
+- `if ( B1 ) I1` 
+- `if ( B1 ) I1 else I2`
+- `if ( B1 ) I1 elif ( B2 ) I2`
+- `if ( B1 ) I1 elif ( B2 ) I2 else I3`
+- `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... else IN`
+- `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... elif ( BN ) IN`
+- `for ( I1 ; B1 ; I2 ) I3` *planned*
+- `for ( V1 : S1 ) I1` *planned*
+- `while ( B1 ) I1` *planned*
+- `do I1 while (B1)` *planned*
+
 
 ### Stack aggregating functions
 Package Function | Syntax | Output type | Purpose
@@ -234,6 +247,7 @@ newln | (*no args*) function | none | Start a new line
 - `if ( scan toNumber 5 > ) { "This number is greater than 5" println }`
 - `if ( scan toNumber 5 <= not ) { "This number is greater than 5" println }`
 - `if ( scan toNumber 10 mod ) 1 else 0`
+- `if ( x 1 = ) { "X is equal to 1" println } elif ( x 2 = ) { "X is equal to 2" println } else { "X is neither equal to 1 nor equal to 2" println }`
 - `scan scan +` scans 2 values and adds them
 - `scan 3 random +` scans a value, generates a random number from a range [0..3] and adds the numbers
 - `"Hello world!" type` puts "string" on the top of the stack
