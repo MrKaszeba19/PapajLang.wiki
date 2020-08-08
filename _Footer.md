@@ -5,4 +5,4 @@
 *[Vanilla](Vanilla)*, [Array](Array-(package)), [Console](Console), [Math](Math), [String](String-(package))
 
 **[Entities](Entity) of [RPN Calculator](RPN-Calculator):**
-[Array](Array-(type)), [Function](Function), [Number](Number), [String](String-(type))  
+[Array](Array-(type)), [Boolean](Boolean), [Exception](Exception), [Function](Function), [Number](Number), [Null](Null), [String](String-(type))  
