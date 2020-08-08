@@ -16,7 +16,8 @@ Version | Version Name | Date of Release | Improvements | Lines of code
 0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own functions, [REPL](RPN-REPL), variables, more string functions | 3532 (+1006)
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | 3943 (+411)
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, Arrays, Packages and more | 4811 (+868)
-0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, file management, objects and more | TBA
+0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, upgraded syntax and more | TBA
+0.5.1 | Khaf | later | Dataframes, file management, objects and more | TBA
 X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable | who cares
 
 ## How to use the RPN Calculator console application
