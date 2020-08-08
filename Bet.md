@@ -1,0 +1,14 @@
+**Bet** (v.0.2.0) is a version of [RPN Calculator](RPN-Calculator). It was released on November 12, 2017. This version improved computing power of integer values and fixed some bugs from the [base](Aleph) version. This version is named after the second letter of Hebrew alphabet – bet (ב).
+
+## Details and features
+- Language: FreePascal
+- Lines of code: 317
+- Number of functions: 11
+- Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
+- Number of entity types: *de facto* 1 ([Number](Number), but there was no [Entities](Entity) prior to [v0.4.0](Vav))
+- Number of packages: *de facto* 1 ([Vanilla](Vanilla), but there was no Packages prior to [v0.4.3](Tet))
+- Works on: Windows, Linux
+
+## Code
+
+You can check the Bet's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v020). 
