@@ -28,7 +28,10 @@ See the functions for arrays in the [Array](Array-(package)) package.
 - `Object`
 - `File`
 - `Dataframe`
-- `Datetime`
+- `Timestamp`
+- `Date`
+- `Time`
+- `Dataframe`
 
 **Current unusable data types:**
 - `Unknown`
