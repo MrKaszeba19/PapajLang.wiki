@@ -1,4 +1,4 @@
-**Leviathan** is the development version of [RPN Calculator](RPN-Calculator). This version is constantly developing, might be severely unstable, and is expected to be never released. The first commit of Leviathan happened on January 12, 2018, right after the release of the version 0.3.0. Until then, there was no separate development version.
+**Leviathan** is the development version of [RPN Calculator](RPN-Calculator). This version is constantly developing, might be severely unstable, and is expected to be never released. The first commit of Leviathan happened on January 12, 2018, right after the release of the version [0.3.0](Dalet), which version Leviathan is initially based on. Until then, there was no separate development version.
 
 ## Code
 
