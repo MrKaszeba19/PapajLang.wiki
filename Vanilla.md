@@ -211,6 +211,7 @@ newln | (*no args*) function | none | Start a new line
 - `String` with string functions
 - `Math` with mathematical functions
 - `Array` with array functions 
+- `Console` with utilities for console-run scripts
 - `File` with file I/O functions (*coming soon*) 
 - `System` with system functions (*coming soon*)
 
