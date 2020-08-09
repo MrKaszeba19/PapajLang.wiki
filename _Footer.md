@@ -9,4 +9,4 @@
 [Array](Array-(type)), [Boolean](Boolean), [Exception](Exception), [Function](Function), [Number](Number), [Null](Null), [String](String-(type))  
 
 ### Other pages
-**[Home](Home)**, [PapajScript](PapajScript)
+**[Home](Home)**, [PapajScript](PapajScript), [RPN Calculator](RPN-Calculator), [RPN REPL](RPN-REPL)
