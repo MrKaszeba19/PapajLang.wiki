@@ -17,7 +17,7 @@ Version | Version Name | Date of Release | Improvements | Lines of code
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | 3943 (+411)
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | 4811 (+868)
 0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, upgraded syntax and more | TBA
-0.5.1 | Khaf | later | Dataframes, file management, objects and more | TBA
+0.5.1 | [Khaf](Khaf) | later | Dataframes, file management, objects and more | TBA
 X.X.X | [Leviathan](Leviathan) | one eternity later | Development Edition, may be sometimes pretty unstable | who cares
 
 ## How to use the RPN Calculator console application
@@ -40,5 +40,6 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 - [Zain](Zain) (v.0.4.1)
 - [Chet](Chet) (v.0.4.2)
 - [Tet](Tet) (v.0.4.3)
-- [Yod](Yod) (v.0.5.0)
+- *[Yod](Yod) (v.0.5.0)*
+- *[Khaf](Khaf) (v.0.5.1)*
 - [Leviathan](Leviathan)
