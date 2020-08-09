@@ -24,6 +24,22 @@
     * `do { } while ( )`
     * `do { } until ( )`
 
+## The upcoming known features
+**Note**: The list is unofficial and may change over time
+- [Array](Array-(package)) package functions like
+    * `map`
+    * `filter`
+    * `reduce`
+    * `reduceMode`
+    * `reduceMin`
+    * `reduceMax`
+    * `findMin`
+    * `findMax`
+- for-loops
+    * `for ( ; ; ) { }`
+    * `for ( : ) { }`
+
+
 ## Details and features
 - Language: FreePascal
 - Lines of code: over 5,000 (as of May 31, 2020)
