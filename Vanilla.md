@@ -83,8 +83,9 @@ The `elif` checks the conditional expression (just like `if`) if a check of the 
 - `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... elif ( BN ) IN`
 - `for ( I1 ; B1 ; I2 ) I3` *planned*
 - `for ( V1 : S1 ) I1` *planned*
-- `while ( B1 ) I1` *planned*
-- `do I1 while (B1)` *planned*
+- `while ( B1 ) { I1 }`
+- `do { I1 } while ( B1 )`
+- `do { I1 } until ( B1 )`
 
 
 ### Stack aggregating functions
