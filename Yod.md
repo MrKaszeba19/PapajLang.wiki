@@ -24,7 +24,7 @@
     * `do { } while ( )`
     * `do { } until ( )`
 
-## Deatils and features
+## Details and features
 - Language: FreePascal
 - Lines of code: over 5,000 (as of May 31, 2020)
 - Number of functions: over 280 (as of May 31, 2020) + user-defined ones
