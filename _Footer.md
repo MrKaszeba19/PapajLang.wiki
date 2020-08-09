@@ -7,3 +7,6 @@
 
 ### [Entities](Entity) of [RPN Calculator](RPN-Calculator):
 [Array](Array-(type)), [Boolean](Boolean), [Exception](Exception), [Function](Function), [Number](Number), [Null](Null), [String](String-(type))  
+
+### Other pages
+**[Home](Home)**, [PapajScript](PapajScript)
