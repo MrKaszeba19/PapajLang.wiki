@@ -3,6 +3,9 @@
 ## The upcoming known features
 - Dataframes
 - File management
+- More functions for [Math](Math) package
+- Complex numbers
+
 
 ## Details and features
 - Language: FreePascal
