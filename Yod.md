@@ -19,7 +19,10 @@
 - new syntax:
     * `function{ }`
 - new C-like conditionals and loops
-    * `if () {} elif () {} else {}`
+    * `if ( ) { } elif ( ) { } else { }`
+    * `while ( ) { }`
+    * `do { } while ( )`
+    * `do { } until ( )`
 
 ## Deatils and features
 - Language: FreePascal
