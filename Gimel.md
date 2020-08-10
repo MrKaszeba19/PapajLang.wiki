@@ -1,6 +1,12 @@
 **Gimel** (v.0.2.1) is a version of [RPN Calculator](RPN-Calculator). It was released on December 1, 2017. The changes included introduction of unary operations and scanning values. This version is named after the third letter of Hebrew alphabet – gimel (ג).
 
 ## Details and features
+- Name: **Gimel**
+- Version Code: 0.2.1
+- Version Type: Generation 1 build
+- Release Date: December 1, 2017
+- Precedessor: [Bet](Bet)
+- Successor: [Dalet](Dalet)
 - Language: FreePascal
 - Lines of code: 460
 - Number of functions: 27
