@@ -6,7 +6,7 @@
 - Version Type: development version
 - First release date: January 12, 2018 
 - Final release date: *a day after the heat death of the Universe* (lit. never)
-- Stable precedessor: [Dalet](Dalet) (v.0.3.0)
+- Stable precedessor: *de facto* [Dalet](Dalet) (v.0.3.0), *de jure* the latest stable release
 - Stable successor: *none*
 - Language: FreePascal
 - Lines of code: 5000+ (as of August 2020)
