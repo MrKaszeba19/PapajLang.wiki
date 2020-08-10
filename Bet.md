@@ -3,7 +3,7 @@
 ## Details and features
 - Name: **Bet**
 - Version Code: 0.2.0
-- Version Type: Generation 1 build
+- Version Type: [Generation 1 build](RPN-Calculator#gen1)
 - Release Date: November 27, 2017
 - Precedessor: [Aleph](Aleph) (v.0.1.0)
 - Successor: [Gimel](Gimel) (v.0.2.1)
