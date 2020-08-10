@@ -6,7 +6,7 @@
 - Version Type: Generation 1 build
 - Release Date: November 24, 2017
 - Precedessor: *de facto* [Bereshit](Bereshit)
-- Successor: [Bet](Bet)
+- Successor: [Bet](Bet) (v.0.2.0)
 - Language: FreePascal
 - Lines of code: 287
 - Number of functions: 10
