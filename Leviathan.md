@@ -19,6 +19,8 @@
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
 ## History
+The first commit of Leviathan occured on January 12, 2018 right after the release of [0.3.0](Dalet) version. Leviathan is about to be an unstable build of RPN Calculator in order to keep the stable branches safe and unchanged – unless some severe vulnerabilities, which might be discovered in Leviathan, are found. The name of Leviathan was given to this build.
+
 
 ![](https://i.ytimg.com/vi/vCaCyR4VBIk/maxresdefault.jpg)
 Art wallpaper of Leviathan monster
