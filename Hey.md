@@ -1,4 +1,4 @@
-**Hey** (v.0.3.1) is a version of [RPN Calculator](RPN-Calculator). It was released on January 24, 2018. The changes included more operands (e.g. GCD, LCM, more stack operations) and Danish language for GUI application. It is the first stable version built from the development [Leviathan](Leviathan) version. Hey is named after the fifth letter of Hebrew alphabet – he (ה).
+**Hey** (v.0.3.1) is a version of [RPN Calculator](RPN-Calculator). It was released on January 24, 2018. The changes included more operands (e.g. GCD, LCM, more stack operations) and Danish language for GUI application. It is the first Gen2 stable version – i.e. built from the development [Leviathan](Leviathan) version. Hey is named after the fifth letter of Hebrew alphabet – he (ה).
 
 ## Details and features
 - Name: **Hey**
