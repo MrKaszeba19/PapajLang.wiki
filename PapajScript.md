@@ -28,7 +28,9 @@ The future enhancements of the language include an introduction of objects, data
 ## Examples of code
 1. Hello world
 
-    "Hello world!" println
+```javascript
+"Hello world!" println
+```
 
 2. Factorial
 
