@@ -3,7 +3,7 @@
 ## Details and features
 - Name: **Hey**
 - Version Code: 0.3.1
-- Version Type: Generation 2 build
+- Version Type: [Generation 2 build](RPN-Calculator#gen2)
 - Release Date: January 24, 2018
 - Stable precedessor: [Dalet](Dalet) (v.0.3.0)
 - Stable successor: [Vav](Vav) (v.0.4.0)
