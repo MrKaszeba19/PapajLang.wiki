@@ -12,6 +12,12 @@
 - rename: isPrime
 
 ## Details and features
+- Name: **Chet**
+- Version Code: 0.4.2
+- Version Type: Generation 2 build
+- Release Date: May 16, 2019
+- Stable precedessor: [Zain](Zain) (v.0.4.1)
+- Stable successor: [Tet](Tet) (v.0.4.3)
 - Language: FreePascal
 - Lines of code: 3,943
 - Number of functions: 200 + user-defined ones
