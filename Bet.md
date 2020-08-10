@@ -4,9 +4,9 @@
 - Name: **Bet**
 - Version Code: 0.2.0
 - Version Type: Generation 1 build
-- Release Date: November 12, 2017
-- Precedessor: [Aleph](Gimel)
-- Successor: [Bet](Bet)
+- Release Date: November 27, 2017
+- Precedessor: [Aleph](Aleph) (v.0.1.0)
+- Successor: [Gimel](Gimel) (v.0.2.1)
 - Language: FreePascal
 - Lines of code: 317
 - Number of functions: 11
