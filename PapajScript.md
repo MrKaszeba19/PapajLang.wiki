@@ -106,3 +106,25 @@ scan toNumber >n
 "Sample's Lowest IQ: " $m1 toString concat println
 "Forrest Gump's IQ:  70" println
 ```
+
+5. Sorting an array 
+```javascript
+// sorting an array with 10 random integers from a range [0..99]
+[ 10 times { 100 random } ] Array.sortNumbers println
+```
+
+```javascript
+// sorting a user-defined array
+@use(Array)
+@use(String)
+"Set array length: " print
+scan toNumber >n
+[] >T
+1 >i
+n times {
+	"Push the " i toString ". element: " 2 times concat print
+	T scan toNumber push rem
+	i ++ >i
+}
+T sortNumbers println
+```
