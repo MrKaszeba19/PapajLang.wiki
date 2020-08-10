@@ -33,6 +33,7 @@ The future enhancements of the language include an introduction of objects, data
 ```
 
 2. Factorial
+
     * Approach 1
 ```javascript
 scan toNumber 1 1 seq
@@ -40,6 +41,7 @@ all product
 ```
 
     * Approach 2
+
 ```javascript
 @uses(Math)
 scan toNumber factorial
