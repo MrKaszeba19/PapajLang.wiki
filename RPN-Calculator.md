@@ -23,11 +23,21 @@ X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be
 
 ### Releases generations
 
+The generations of RPN Calculator versions were introduced on August 10, 2020. Each generation corresponds to different times and looks of the program. The code of one generation may not be understood on the Calculator of another generation (in case of Gen2 the differences may happen between its versions).
+
 #### Pre-gen
 The pre-generation code is all code written before releasing RPN Calculator.  The input was given step-by-step, as the program could not read the RPN strings. The only operations included addition, subtraction, multiplication and division. The project was written in C++, built in Borland C++ Builder and tested on a 32-bit laptop with Windows Vista. Nearly all this code was written in 2014. Then that project became rewritten to FreePascal in April 18, 2016, as a part of the file manager.
 
 #### Gen1
-The Generation 1 (2017-2018) builds are the first RPN Calculator builds. Their commands were limited to mathematical operations and simple scanning of numbers. All new Gen1 versions were build using explicitly the stable precedessor – sometimes those old stable builds had to be fixed after the release. Furthermore, there was barely any documentation of changes – unlike in Gen2 and Gen3 builds. Right after the release of the [0.3.0](Dalet) version, the unstable development build, called [Leviathan](Leviathan), was made – and all the new releases of RPN Calculator were made out of Leviathan. The release of Leviathan ended the Gen1.
+The Generation 1 (2017-2018) builds are the first RPN Calculator builds. Their commands were limited to mathematical operations and simple scanning of numbers. All new Gen1 versions were build using explicitly the stable precedessor – sometimes those old stable builds had to be fixed after the release. Furthermore, there was barely any documentation of changes – unlike in Gen2 and Gen3 builds. Right after the release of the [0.3.0](Dalet) version, the unstable development build, called [Leviathan](Leviathan), was made. The release of Leviathan ended the Gen1.
+
+#### Gen2
+The Generation 2 (2018-2020) builds are the RPN Calculator builds that changed the look of the program drastically. The pace of evolution was so fast that one Gen2 version may be incompatible with another. Gen2 began on January 12, 2018 with creating the development version of RPN Calculator – [Leviathan](Leviathan) – since then all the new releases of RPN Calculator were made out of Leviathan. Notice that the [0.3.1](Hey) version looks similar to Gen1 builds – however it was developed from Leviathan and therefore it counts as Gen2 build.  
+Gen2 introduced plenty of new structures to RPN Calculator – conditionals, [entities](Entity) and their types, blocks of instructions, arrays and first packages of functions.  
+Gen2 was the generation where the first edition of [PapajScript](PapajScript) was ever developed.
+
+#### Gen3
+The upcoming Generation 3 (2020-) is about to bring new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
 
 ## How to use the RPN Calculator console application
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `rpn expression` and `rpn functions`.
