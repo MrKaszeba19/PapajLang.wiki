@@ -32,7 +32,7 @@ The future enhancements of the language include an introduction of objects, data
 "Hello world!" println
 ```
 
-2. Factorial (different approaches)
+2. Factorial (different methods)
 
 ```javascript
 // using recursive function
@@ -60,7 +60,14 @@ all product
 scan toNumber factorial
 ```
 
-3. Checking if there is a person more stupid than Forrest Gump in a group of N people using normal distribution
+3. Factorial (different methods)
+```javascript
+// using Math package
+@uses(Math)
+scan toNumber fibonacci
+```
+
+4. Checking if there is a person more stupid than Forrest Gump in a group of N people using normal distribution
 ```javascript
 @silent
 @use(Math)
