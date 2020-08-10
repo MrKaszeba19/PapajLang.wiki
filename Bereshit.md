@@ -4,7 +4,7 @@ The calculator was a project for Computer Science lessons in a high school. The 
 ## Details and features
 - Name: **Bereshit**
 - Version Code: 0.0.1
-- Version Type: pre-generation build
+- Version Type: [pre-generation build](RPN-Calculator#pre-gen)
 - Release Date: April 4, 2014
 - Precedessor: *none*
 - Successor: *de facto* [Shemot](Shemot)
