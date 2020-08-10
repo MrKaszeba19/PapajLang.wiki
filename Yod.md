@@ -3,7 +3,7 @@
 ## Details and features
 - Name: **Yod**
 - Version Code: 0.5.0
-- Version Type: Generation 3 build
+- Version Type: [Generation 3](RPN-Calculator#gen3)
 - Release Date: *soon* (probably August-September 2020)
 - Stable precedessor: [Tet](Tet) (v.0.4.3)
 - Stable successor: [Khaf](Khaf) (v.0.5.1)
