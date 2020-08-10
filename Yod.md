@@ -1,5 +1,22 @@
 **Yod** (v.0.5.0) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced. It is named after the tenth letter of Hebrew alphabet – yod (י).
 
+## Details and features
+- Name: **Yod**
+- Version Code: 0.5.0
+- Version Type: Generation 3 build
+- Release Date: *soon* (probably August-September 2020)
+- Stable precedessor: [Tet](Tet) (v.0.4.3)
+- Stable successor: [Khaf](Khaf) (v.0.5.1)
+- Language: FreePascal
+- Lines of code: over 5,000 (as of May 31, 2020)
+- Number of functions: over 280 (as of May 31, 2020) + user-defined ones
+- Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
+- Number of entity types: 8 (projected 9-11)
+- Number of packages: 5 (as of May 31, 2020)
+- Tested on: 
+    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
+    * architectures: x86 (32 bit), amd64/x64 (64 bit)
+
 ## List of changes (so far)
 - new random functions – `rand` and `random`
 - [Math](Math) functions of probability distribution: CDF, PDF/PMF, random numbers generator. Distributions: normal, standard normal, binomial, exponential, geometrical, Poisson
@@ -38,21 +55,3 @@
 - for-loops
     * `for ( ; ; ) { }`
     * `for ( : ) { }`
-
-
-## Details and features
-- Name: **Yod**
-- Version Code: 0.5.0
-- Version Type: Generation 3 build
-- Release Date: *soon* (probably August-September 2020)
-- Stable precedessor: [Tet](Tet) (v.0.4.3)
-- Stable successor: [Khaf](Khaf) (v.0.5.1)
-- Language: FreePascal
-- Lines of code: over 5,000 (as of May 31, 2020)
-- Number of functions: over 280 (as of May 31, 2020) + user-defined ones
-- Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
-- Number of entity types: 8 (projected 9-11)
-- Number of packages: 5 (as of May 31, 2020)
-- Tested on: 
-    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
-    * architectures: x86 (32 bit), amd64/x64 (64 bit)
