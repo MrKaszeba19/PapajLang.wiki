@@ -60,5 +60,19 @@ all product
 scan toNumber factorial
 ```
 
-3. Printing
+3. Checking if there is a person more stupid than Forrest Gump in a group of N people using normal distribution
+```javascript
+@silent
+@use(Math)
+@use(String)
+@use(Array)
 
+"Enter the population size: " print
+scan toNumber >n
+
+[ $n 100 15 genNorm ] reduceMin >m1
+
+
+"Sample's Lowest IQ: " $m1 toString concat println
+"Forrest Gump's IQ:  70" println
+```
