@@ -20,6 +20,12 @@
 - @casesensitive
 
 ## Details and features
+- Name: **Vav**
+- Version Code: 0.4.0
+- Version Type: Generation 2 build
+- Release Date: April 26, 2018
+- Stable precedessor: [Hey](Hey) (v.0.3.1)
+- Stable successor: [Zain](Zain) (v.0.4.1)
 - Language: FreePascal
 - Lines of code: 2,526
 - Number of functions: 118
