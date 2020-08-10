@@ -19,7 +19,7 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, upgraded syntax and more | Gen3 | TBA
 0.5.1 | [Khaf](Khaf) | a few moments later | Dataframes, file management | Gen3 | TBA
 0.X.X | Lamed | later | Objects, rebuild of PS Environment | Gen3 | TBA
-X.X.X | [Leviathan](Leviathan) | one eternity later | devel | Development Edition, may be sometimes pretty unstable | who cares
+X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | none | who cares
 
 ## How to use the RPN Calculator console application
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `rpn expression` and `rpn functions`.
