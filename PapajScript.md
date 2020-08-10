@@ -45,3 +45,5 @@ all product
 scan toNumber factorial
 ```
 
+3. Printing
+
