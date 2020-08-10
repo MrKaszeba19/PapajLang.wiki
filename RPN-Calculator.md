@@ -9,7 +9,7 @@ Version | Version Name | Date of Release | Improvements | Lines of code
 0.0.1 | [Bereshit](Bereshit) | 04/04/2014 | First working RPN calculator (written in C++) | 148
 0.1.0 | [Aleph](Aleph) | 11/24/2017 | Basic version – the first standalone FreePascal-written program | 287
 0.2.0 | [Bet](Bet) | 11/27/2017 | Improved computing power of integer values | 317 (+30)
-0.2.1 | [Gimel](Bet) | 12/10/2017 | Unary operands | 460 (+143)
+0.2.1 | [Gimel](Gimel) | 12/10/2017 | Unary operands | 460 (+143)
 0.3.0 | [Dalet](Dalet) | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, stack operations | 582 (+122)
 0.3.1 | [Hey](Hey) | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | 880 (+298)
 0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, [string](String-(type)) and [numbers](Number) management, more stack commands and other various abilities *and more* | 2526 (+1646)
