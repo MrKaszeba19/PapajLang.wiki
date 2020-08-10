@@ -7,6 +7,7 @@ The [first ever piece of code](Bereshit) was written in late March 2014 in C++ a
 Version | Version Name | Date of Release | Improvements | Generation | Lines of code
 ------- | ------------ |:---------------:| ------------ | ---------- | -------------
 0.0.1 | [Bereshit](Bereshit) | 04/04/2014 | First working RPN calculator (written in C++) | [pre-gen](#pre-gen) | 148
+0.0.2 | [Shemot](Shemot) | 05/05/2016 | First working FreePascal unit | [pre-gen](#pre-gen) | 476
 0.1.0 | [Aleph](Aleph) | 11/24/2017 | Basic version – the first standalone FreePascal-written program | [Gen1](#gen1) | 287
 0.2.0 | [Bet](Bet) | 11/27/2017 | Improved computing power of integer values | [Gen1](#gen1) | 317 (+30)
 0.2.1 | [Gimel](Gimel) | 12/10/2017 | Unary operands | [Gen1](#gen1) | 460 (+143)
@@ -51,6 +52,7 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 ## Articles for releases
 **Precedessor**:
 - [Bereshit](Bereshit) (v.0.0.1)
+- [Shemot](Shemot) (v.0.0.2)
 
 **Gen1 builds**:
 - [Aleph](Aleph) (v.0.1.0)
