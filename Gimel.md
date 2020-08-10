@@ -5,8 +5,8 @@
 - Version Code: 0.2.1
 - Version Type: Generation 1 build
 - Release Date: December 1, 2017
-- Precedessor: [Bet](Bet)
-- Successor: [Dalet](Dalet)
+- Precedessor: [Bet](Bet) (v.0.2.0)
+- Successor: [Dalet](Dalet) (v.0.3.0)
 - Language: FreePascal
 - Lines of code: 460
 - Number of functions: 27
