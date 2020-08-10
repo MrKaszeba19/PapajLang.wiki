@@ -14,7 +14,7 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.3.1 | [Hey](Hey) | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | Gen2 | 880 (+298)
 0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, [string](String-(type)) and [numbers](Number) management, more stack commands and other various abilities *and more* | Gen2 | 2526 (+1646)
 0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own [functions](Function), [REPL](RPN-REPL), variables, more string functions | Gen2 | 3532 (+1006)
-0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | 3943 (+411)
+0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | Gen2 | 3943 (+411)
 **0.4.3** | **[Tet](Tet)** | 05/15/2020 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | Gen2 | 4811 (+868)
 0.5.0 | [Yod](Yod) | soon | Array mapping and reducing, more packages, upgraded syntax and more | Gen3 | TBA
 0.5.1 | [Khaf](Khaf) | a few moments later | Dataframes, file management | Gen3 | TBA
