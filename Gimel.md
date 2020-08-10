@@ -3,7 +3,7 @@
 ## Details and features
 - Name: **Gimel**
 - Version Code: 0.2.1
-- Version Type: Generation 1 build
+- Version Type: [Generation 1 build](RPN-Calculator#gen1)
 - Release Date: December 1, 2017
 - Precedessor: [Bet](Bet) (v.0.2.0)
 - Successor: [Dalet](Dalet) (v.0.3.0)
