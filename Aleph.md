@@ -1,6 +1,11 @@
 **Aleph** (v.0.1.0) is a nickname of the first standalone FreePascal version of [RPN Calculator](RPN-Calculator) code. It was made by [Paul Lipkowski](https://github.com/RooiGevaar19) on November 24, 2017. It is named after the first letter of Hebrew alphabet – aleph (א).
 
 ## Details and features
+- Name: **Aleph**
+- Version Code: 0.1.0
+- Version Type: Generation 1 build
+- Precedessor: *de facto* [Bereshit](Bereshit)
+- Successor: [Bet](Bet)
 - Language: FreePascal
 - Lines of code: 287
 - Number of functions: 10
