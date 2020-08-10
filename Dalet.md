@@ -3,7 +3,7 @@
 ## Details and features
 - Name: **Dalet**
 - Version Code: 0.3.0
-- Version Type: Generation 1 build
+- Version Type: [Generation 1 build](RPN-Calculator#gen1)
 - Release Date: December 10, 2017
 - Precedessor: [Gimel](Gimel) (v.0.2.1)
 - Successor: *de jure* [Hey](Hey) (v.0.3.1), *de facto* [Leviathan](Leviathan) (development build)
