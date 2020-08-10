@@ -25,4 +25,8 @@ The future enhancements of the language include an introduction of objects, data
 - [Basic functions](Vanilla)
 - [Examples of PS code](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/rpn_console/scripts)
 
+## Examples of code
+1. Hello world
+    "Hello world!" println
+
 
