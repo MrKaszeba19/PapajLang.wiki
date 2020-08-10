@@ -2,11 +2,6 @@
 ## History
 The [first ever piece of code](Bereshit) was written in late March 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in April 18, 2016, as a part of the file manager. However, the [first standalone RPN Calculator](Aleph) was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed. Since November 2018 ([v.0.4.1](Zain)), the console interpreter has its [REPL](RPN-REPL). The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version [0.5.1](Khaf) of RPN Calculator (or newer).
 
-### Releases generations
-
-#### Pre-gen
-The pre-gen code is all code written before releasing RPN Calculator. Nearly all this code was written in C++ in 2014.
-
 ### Releases history
 
 Version | Version Name | Date of Release | Improvements | Generation | Lines of code
@@ -25,6 +20,14 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.5.1 | [Khaf](Khaf) | a few moments later | Dataframes, file management | Gen3 | TBA
 0.X.X | Lamed | later | Objects, rebuild of PS Environment | Gen3 | TBA
 X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | none | who cares
+
+### Releases generations
+
+#### Pre-gen
+The pre-generation code is all code written before releasing RPN Calculator. Nearly all this code was written in C++ in 2014.
+
+#### Gen1
+The Generation 1 (2017-2018) builds are the first RPN Calculator builds. Their commands were limited to mathematical operations and simple scanning of numbers. All new Gen1 versions were build using explicitly the stable precedessor – sometimes those old stable builds had to be fixed after the release. Furthermore, there was barely any documentation of changes – unlike in Gen2 and Gen3 builds. Right after the release of the [0.3.0](Dalet) version, the unstable development build, called [Leviathan](Leviathan), was made – and all the new releases of RPN Calculator were made out of Leviathan. The release of Leviathan ended the Gen1.
 
 ## How to use the RPN Calculator console application
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `rpn expression` and `rpn functions`.
