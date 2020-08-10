@@ -3,7 +3,7 @@
 ## Details and features
 - Name: **Aleph**
 - Version Code: 0.1.0
-- Version Type: Generation 1 build
+- Version Type: [Generation 1 build](RPN-Calculator#gen1)
 - Release Date: November 24, 2017
 - Precedessor: *de facto* [Bereshit](Bereshit)
 - Successor: [Bet](Bet) (v.0.2.0)
