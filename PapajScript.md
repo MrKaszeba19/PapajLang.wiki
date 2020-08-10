@@ -32,17 +32,29 @@ The future enhancements of the language include an introduction of objects, data
 "Hello world!" println
 ```
 
-2. Factorial
+2. Factorial (different approaches)
 
-    * Approach 1
 ```javascript
+fun{
+    >n
+    if ( n 0 = ) {
+        1
+    } else { 
+        n n -- factorial * 
+    }
+} >factorial
+
+scan toNumber factorial
+```
+
+```javascript
+// using stack-aggregating function "seq"
 scan toNumber 1 1 seq
 all product
 ```
 
-    * Approach 2
-
 ```javascript
+// using Math package
 @uses(Math)
 scan toNumber factorial
 ```
