@@ -5,7 +5,7 @@
 - Version Code: X.X.X
 - Version Type: development version
 - First release date: January 12, 2018 
-- Release Date: *a day after the heat death of the Universe* (lit. never)
+- Final release date: *a day after the heat death of the Universe* (lit. never)
 - Stable precedessor: [Dalet](Dalet) (v.0.3.0)
 - Stable successor: *none*
 - Language: FreePascal
