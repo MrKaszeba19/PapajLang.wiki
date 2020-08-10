@@ -4,6 +4,7 @@
 - Name: **Aleph**
 - Version Code: 0.1.0
 - Version Type: Generation 1 build
+- Release Date: November 24, 2017
 - Precedessor: *de facto* [Bereshit](Bereshit)
 - Successor: [Bet](Bet)
 - Language: FreePascal
