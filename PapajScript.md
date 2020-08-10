@@ -25,7 +25,7 @@ The future enhancements of the language include an introduction of objects, data
 - [Basic functions](Vanilla)
 - [Examples of PS code](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/rpn_console/scripts)
 
-## Examples of code
+## Examples of code of [Gen3](RPN-Calculator#gen3) standard (versions [0.5.0](Yod) or newer)
 1. Hello world
 
 ```javascript
@@ -35,7 +35,8 @@ The future enhancements of the language include an introduction of objects, data
 2. Factorial (different approaches)
 
 ```javascript
-fun{
+// using recursive function
+function {
     >n
     if ( n 0 = ) {
         1
