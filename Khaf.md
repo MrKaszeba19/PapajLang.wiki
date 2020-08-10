@@ -1,14 +1,12 @@
 **Khaf** (v.0.5.1) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced (probably in 2021). It is named after the eleventh letter of Hebrew alphabet – khaf (כ). 
 
-## The upcoming known features
-**Note**: The list is unofficial and may change over time
-- Dataframes
-- File management
-- More functions for [Math](Math) package
-- Complex numbers
-
-
 ## Details and features
+- Name: **Khaf**
+- Version Code: 0.5.1
+- Version Type: Generation 3 build
+- Release Date: *soon* (probably 2021)
+- Stable precedessor: [Yod](Yod) (v.0.5.0)
+- Stable successor: [Lamed](Lamed) (v.0.X.X)
 - Language: FreePascal
 - Lines of code: probably more than 5,000
 - Number of functions: probably more than 350 + user-defined ones
@@ -18,3 +16,11 @@
 - About to be tested on: 
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
+
+## The upcoming known features
+**Note**: The list is unofficial and may change over time
+- Dataframes
+- File management
+- More functions for [Math](Math) package
+- Complex numbers
+
