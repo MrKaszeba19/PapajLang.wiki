@@ -3,7 +3,7 @@
 ## Details and features
 - Name: **Zain**
 - Version Code: 0.4.1
-- Version Type: Generation 2 build
+- Version Type: [Generation 2 build](RPN-Calculator#gen2)
 - Release Date: November 8, 2018
 - Stable precedessor: [Vav](Vav) (v.0.4.0)
 - Stable successor: [Chet](Chet) (v.0.4.2)
