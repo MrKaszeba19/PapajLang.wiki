@@ -23,7 +23,7 @@ The first commit of Leviathan occured on January 12, 2018 right after the releas
 
 
 ![](https://i.ytimg.com/vi/vCaCyR4VBIk/maxresdefault.jpg)
-Art wallpaper of Leviathan monster
+Art wallpaper of Leviathan monster ([link](https://i.ytimg.com/vi/vCaCyR4VBIk/maxresdefault.jpg) to the original)
 
 ## Code
 
