@@ -4,7 +4,7 @@ Shemot is a FreePascal unit that was used as a part of a file manager. Similarly
 ## Details and features
 - Name: **Shemot**
 - Version Code: 0.0.2
-- Version Type: pre-generation build
+- Version Type: [pre-generation build](RPN-Calculator#pre-gen)
 - Release Date: May 5, 2016
 - Precedessor: *de facto* [Bereshit](Bereshit)
 - Successor: *de facto* [Aleph](Aleph)
