@@ -7,7 +7,14 @@
 - First release date: January 12, 2018 
 - Release Date: *a day after the heat death of the Universe* (lit. never)
 - Stable precedessor: [Dalet](Dalet) (v.0.3.0)
-- Stable successor: n/a
+- Stable successor: *none*
+- Language: FreePascal
+- Lines of code: 5000+ (as of August 2020)
+- Number of functions: 200+ (as of August 2020) + user-defined ones
+- Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
+- Number of entity types: 9 (as of August 2020)
+- Number of packages: 5 (as of August 2020)
+- Works on: Windows, Linux
 
 ## Code
 
