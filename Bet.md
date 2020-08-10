@@ -1,6 +1,12 @@
 **Bet** (v.0.2.0) is a version of [RPN Calculator](RPN-Calculator). It was released on November 12, 2017. This version improved computing power of integer values and fixed some bugs from the [base](Aleph) version. This version is named after the second letter of Hebrew alphabet – bet (ב).
 
 ## Details and features
+- Name: **Bet**
+- Version Code: 0.2.0
+- Version Type: Generation 1 build
+- Release Date: November 12, 2017
+- Precedessor: [Aleph](Gimel)
+- Successor: [Bet](Bet)
 - Language: FreePascal
 - Lines of code: 317
 - Number of functions: 11
