@@ -1,6 +1,12 @@
 **Hey** (v.0.3.1) is a version of [RPN Calculator](RPN-Calculator). It was released on January 24, 2018. The changes included more operands (e.g. GCD, LCM, more stack operations) and Danish language for GUI application. It is the first stable version built from the development [Leviathan](Leviathan) version. Hey is named after the fifth letter of Hebrew alphabet – he (ה).
 
 ## Details and features
+- Name: **Hey**
+- Version Code: 0.3.1
+- Version Type: Generation 2 build
+- Release Date: January 24, 2018
+- Stable precedessor: [Dalet](Dalet) (v.0.3.0)
+- Stable successor: [Vav](Vav) (v.0.4.0)
 - Language: FreePascal
 - Lines of code: 880
 - Number of functions: 50
