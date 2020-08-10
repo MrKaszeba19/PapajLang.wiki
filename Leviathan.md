@@ -18,6 +18,11 @@
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
+## History
+
+![](https://i.ytimg.com/vi/vCaCyR4VBIk/maxresdefault.jpg)
+Art wallpaper of Leviathan monster
+
 ## Code
 
 You can find the code of this version [here](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan).
