@@ -2,6 +2,11 @@
 ## History
 The [first ever piece of code](Bereshit) was written in late March 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in April 18, 2016, as a part of the file manager. However, the [first standalone RPN Calculator](Aleph) was built on November 24, 2017. That 2017 program later became a base for further developments. Along with the console interpreter, the GUI application is also being developed. Since November 2018 ([v.0.4.1](Zain)), the console interpreter has its [REPL](RPN-REPL). The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version [0.5.1](Khaf) of RPN Calculator (or newer).
 
+### Releases generations
+
+#### Pre-gen
+The pre-gen code is all code written before releasing RPN Calculator. Nearly all this code was written in C++ in 2014.
+
 ### Releases history
 
 Version | Version Name | Date of Release | Improvements | Generation | Lines of code
