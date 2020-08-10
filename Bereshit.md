@@ -7,7 +7,7 @@ The calculator was a project for Computer Science lessons in a high school. The 
 - Version Type: pre-generation build
 - Release Date: April 4, 2014
 - Precedessor: *none*
-- Successor: [Aleph](Aleph)
+- Successor: *de facto* [Aleph](Aleph)
 - Language: C++
 - Lines of code: 148
 - Number of functions: 4
