@@ -46,4 +46,8 @@
 **Note**: The list is unofficial and may change over time
 - for-loops
     * `for ( : ) { }`
-- Array.reduceMin, Array.reduceMax
+- [Array](Array-(package)) package functions like
+    * `reduceMin`
+    * `reduceMax`
+    * `findMin`
+    * `findMax`
