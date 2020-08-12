@@ -23,6 +23,7 @@
     * `map`
     * `filter`
     * `reduce`
+    * `reduceMode`
 - Dataframes
 - File management
 - More functions for [Math](Math) package
