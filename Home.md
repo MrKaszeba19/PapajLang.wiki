@@ -1,6 +1,6 @@
 # RPN Calculator as an interpreter of PapajScript
 
-Welcome to the Home Page of **RPN Calculator**, the computational engine and interpreter of [PapajScript](PapajScript) language.
+Welcome to the Home Page of **[RPN Calculator](RPN-Calculator)**, the computational engine and interpreter of [PapajScript](PapajScript) language.
 
 Find basic functions [here](https://github.com/RooiGevaar19/RPNCalculator/wiki/Vanilla).
 
