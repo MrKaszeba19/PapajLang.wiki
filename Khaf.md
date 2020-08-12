@@ -19,6 +19,7 @@
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
+- Array mapping, reducing and filtering
 - Dataframes
 - File management
 - More functions for [Math](Math) package
