@@ -2,6 +2,10 @@
 
 Welcome to the Home Page of **[RPN Calculator](RPN-Calculator)**, the computational engine and interpreter of [PapajScript](PapajScript) language.
 
+![icon256_1](https://user-images.githubusercontent.com/16317547/90069191-3eaddf00-dcf2-11ea-9b86-a0bfab3bb2e4.png) 
+
+The latest stable version - [0.4.3](Tet) (named **Tet**)
+
 Find basic functions [here](https://github.com/RooiGevaar19/RPNCalculator/wiki/Vanilla).
 
 You can find the examples of PapajScript code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/rpn_console/scripts).
