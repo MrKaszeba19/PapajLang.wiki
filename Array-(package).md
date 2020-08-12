@@ -33,5 +33,7 @@ Array.reduceVariance | ARR1 function | Number | variance of the elements of A1 |
 Array.reduceStddev | ARR1 function | Number | standard deviation of the elements of A1 | [0.5.0](Yod)
 Array.reduceMin | ARR1 function | Number | minimal value of the elements of A1 | [0.5.0](Yod)
 Array.reduceMax | ARR1 function | Number | maximal value of the elements of A1 | [0.5.0](Yod)
+Array.findMin | ARR1 function | Number | array index of A1's minimal element | [0.5.0](Yod)
+Array.findMax | ARR1 function | Number | array index of A1's maximal element | [0.5.0](Yod)
 Array.sortNumbers | ARR1 function | Array | sort array by the numerical values | [0.5.0](Yod)
 Array.sortStrings | ARR1 function | Array | sort array by the string values alphabetically | [0.5.0](Yod)
