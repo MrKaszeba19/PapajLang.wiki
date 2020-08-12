@@ -12,7 +12,7 @@
 - Number of functions: over 280 (as of May 31, 2020) + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: 8 (projected 9-11)
-- Number of packages: 5 (as of May 31, 2020)
+- Number of packages: 5
 - Tested on: 
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
@@ -40,18 +40,10 @@
     * `while ( ) { }`
     * `do { } while ( )`
     * `do { } until ( )`
+    * `for ( ; ; ) { }`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
-- [Array](Array-(package)) package functions like
-    * `map`
-    * `filter`
-    * `reduce`
-    * `reduceMode`
-    * `reduceMin`
-    * `reduceMax`
-    * `findMin`
-    * `findMax`
 - for-loops
-    * `for ( ; ; ) { }`
     * `for ( : ) { }`
+- Array.reduceMin, Array.reduceMax
