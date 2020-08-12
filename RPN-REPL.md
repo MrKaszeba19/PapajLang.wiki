@@ -4,7 +4,7 @@
 Since November 2018 (version [v.0.4.1](Zain)) [RPN Calculator](RPN-Calculator) has its REPL. Since [v.0.5.0](Yod) REPL is a separate subsystem within RPN Calculator. Its goal is to be a console environment that allows writing PS commands on-the-spot and run the PS scripts.
 
 ## Features
-- Windows version of RPN Calculator creates a Desktop shortcut to RPN REPL
+- RPN REPL may be accessible via Desktop shortcut, if you create it via executing the script `installREPL.sh` (Unix/Linux) or `installREPL.bat` (Windows)
 - It has hidden some easter-eggs – if you know Polish, then you might understand them.
 
 ## Help
