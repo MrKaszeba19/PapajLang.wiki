@@ -81,11 +81,14 @@ The `elif` checks the conditional expression (just like `if`) if a check of the 
 - `if ( B1 ) I1 elif ( B2 ) I2 else I3`
 - `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... else IN`
 - `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... elif ( BN ) IN`
-- `for ( I1 ; B1 ; I2 ) I3` *planned*
-- `for ( V1 : S1 ) I1` *planned*
-- `while ( B1 ) { I1 }`
+
+#### Loops
+- `N1 times { I1 }` 
+- `while (B1) { I1 }`
 - `do { I1 } while ( B1 )`
 - `do { I1 } until ( B1 )`
+- `for ( I1 ; B1 ; I2 ) { I3 }`
+- `for ( ENT1 : ARR1 ) { I1 }` *planned*
 
 
 ### Stack aggregating functions
@@ -250,6 +253,11 @@ newln | (*no args*) function | none | Start a new line
 - `if ( scan toNumber 5 <= not ) { "This number is greater than 5" println }`
 - `if ( scan toNumber 10 mod ) 1 else 0`
 - `if ( x 1 = ) { "X is equal to 1" println } elif ( x 2 = ) { "X is equal to 2" println } else { "X is neither equal to 1 nor equal to 2" println }`
+- `10 times { 100 random }` which generates 10 numbers from a range [0..99] (note: we must know the exact amount of iterations here)
+- `1 >i while ( i 10 <= ) { 100 random i ++ >i }` which also generates 10 numbers from a range [0..99]
+- `1 >i do { 100 random i ++ >i } while ( i 10 <= )` which also generates 10 numbers from a range [0..99]
+- `1 >i do { 100 random i ++ >i } until ( i 10 > )` which also generates 10 numbers from a range [0..99]
+- `for ( 1 >i ; i 10 <= ; i ++ >i ) { 100 random }` which also generates 10 numbers from a range [0..99]
 - `scan scan +` scans 2 values and adds them
 - `scan 3 random +` scans a value, generates a random number from a range [0..3] and adds the numbers
 - `"Hello world!" type` puts "string" on the top of the stack
