@@ -60,7 +60,7 @@ all product
 scan toNumber factorial
 ```
 
-3. Factorial (different methods)
+3. Fibonacci sequence (different methods)
 ```javascript
 // using whole stack
 function {
@@ -78,6 +78,58 @@ function {
         }
         @autoclear(true)
 	1 keep
+    }
+} >fib
+
+scan toNumber fib
+```
+
+```javascript
+// using times-loop
+function {
+    >n
+    if ( n 0 = ) { 
+        0
+    } elif ( n 1 = ) {
+        1
+    } else {
+        // put 2 initial values we will add up
+        0 1
+        n -- times {
+            // duplicate the values and create a sum
+            2 copy +
+            // remove the LHS value: reverse 3 elements, remove the last one and order them back
+            3 rev rem swap
+            // so now we have a RHS value and the added one as the new values to sum
+            // and so on n-2 more times
+        } 
+        swap rem
+    }
+} >fib
+
+scan toNumber fib
+```
+
+```javascript
+// using classical for-loop
+function {
+    >n
+    if ( n 0 = ) { 
+        0
+    } elif ( n 1 = ) {
+        1
+    } else {
+        // put 2 initial values we will add up
+        0 1
+        for ( 2 >i ; i n <= ; i ++ >i ) {
+            // duplicate the values and create a sum
+            2 copy +
+            // remove the LHS value: reverse 3 elements, remove the last one and order them back
+            3 rev rem swap
+            // so now we have a RHS value and the added one as the new values to sum
+            // and so on up to i <= n
+        } 
+        swap rem
     }
 } >fib
 
