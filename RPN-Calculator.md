@@ -19,8 +19,8 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, [string](String-(type)) and [numbers](Number) management, more stack commands and other various abilities *and more* | [Gen2](#gen2) | 2526 (+1646)
 0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own [functions](Function), [REPL](RPN-REPL), variables, more string functions | [Gen2](#gen2) | 3532 (+1006)
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | [Gen2](#gen2) | 3943 (+411)
-**0.4.3** | **[Tet](Tet)** | 05/15/2020 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | [Gen2](#gen2) | 4811 (+868)
-0.5.0 | [Yod](Yod) | soon | More packages, new Gen3 upgraded syntax, fix of some bugs and more | [Gen3](#gen3) | TBA
+0.4.3 | **[Tet](Tet)** | 05/15/2020 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | [Gen2](#gen2) | 4811 (+868)
+**0.5.0** | [Yod](Yod) | soon | More packages, new Gen3 upgraded syntax, fix of some bugs and more | [Gen3](#gen3) | TBA
 0.5.1 | [Khaf](Khaf) | a few moments later | Array mapping and reducing, Dataframes, file management | [Gen3](#gen3) | TBA
 0.X.X | Lamed | later | Objects, rebuild of PS Environment | [Gen3](#gen3) | TBA
 X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | none | who cares
@@ -41,7 +41,7 @@ Gen2 introduced plenty of new structures to RPN Calculator – conditionals, [en
 Gen2 was the generation where the first edition of [PapajScript](PapajScript) was ever developed.
 
 #### Gen3
-The upcoming Generation 3 (2020-) is about to bring new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
+The Generation 3 (2020-) brings a new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
 
 ## How to use the RPN Calculator console application
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `rpn expression` and `rpn functions`.
@@ -68,10 +68,10 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 - [Vav](Vav) (v.0.4.0)
 - [Zain](Zain) (v.0.4.1)
 - [Chet](Chet) (v.0.4.2)
-- **[Tet](Tet) (v.0.4.3)**
+- [Tet](Tet) (v.0.4.3)
 
 **Gen3 builds**:
-- *[Yod](Yod) (v.0.5.0)*
+- **[Yod](Yod) (v.0.5.0)**
 - *[Khaf](Khaf) (v.0.5.1)*
 
 **Development version:**
