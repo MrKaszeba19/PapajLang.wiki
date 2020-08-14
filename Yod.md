@@ -9,7 +9,7 @@
 - Stable successor: [Khaf](Khaf) (v.0.5.1)
 - Language: FreePascal
 - Lines of code: 6,900
-- Number of functions: over 280 (as of May 31, 2020) + user-defined ones
+- Number of functions: 322 + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: 7 (9 with quasitypes)
 - Number of packages: 5
