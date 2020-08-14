@@ -1,10 +1,10 @@
-**Yod** (v.0.5.0) is a current stable version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced. It is named after the tenth letter of Hebrew alphabet – yod (י). It is the first Gen3 build of RPN Calculator.
+**Yod** (v.0.5.0) is a current stable version of [RPN Calculator](RPN-Calculator). Its release date is August 14, 2020. It is named after the tenth letter of Hebrew alphabet – yod (י). It is the first Gen3 build of RPN Calculator.
 
 ## Details and features
 - Name: **Yod**
 - Version Code: 0.5.0
 - Version Type: [Generation 3](RPN-Calculator#gen3) build
-- Release Date: 08/14/2020
+- Release Date: August 14, 2020
 - Stable precedessor: [Tet](Tet) (v.0.4.3)
 - Stable successor: [Khaf](Khaf) (v.0.5.1)
 - Language: FreePascal
