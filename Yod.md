@@ -17,7 +17,7 @@
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
-## List of changes (so far)
+## List of changes
 - new random functions – `rand` and `random`
 - [Math](Math) functions of probability distribution: CDF, PDF/PMF, random numbers generator. Distributions: normal, standard normal, binomial, exponential, geometrical, Poisson
 - [Math](Math) functions: arcsin, arccos, arctan, arccot
@@ -46,12 +46,13 @@
     * `reduceMax`
     * `findMin`
     * `findMax`
+- [Array](Array-(package)) package functions like
+    * `belongs`
+    * `reduceMode`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
 - for-loops
     * `for ( : ) { }`
-- [Array](Array-(package)) package functions like
-    * `belongs`
-    * `reduceMode`
+
 
