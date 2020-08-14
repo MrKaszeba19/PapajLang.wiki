@@ -20,7 +20,7 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own [functions](Function), [REPL](RPN-REPL), variables, more string functions | [Gen2](#gen2) | 3532 (+1006)
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | [Gen2](#gen2) | 3943 (+411)
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | [Gen2](#gen2) | 4811 (+868)
-**0.5.0** | **[Yod](Yod)** | 08/14/2020 | More packages, new Gen3 upgraded syntax, fix of some bugs and more | [Gen3](#gen3) | TBA
+**0.5.0** | **[Yod](Yod)** | 08/14/2020 | More packages, new Gen3 upgraded syntax, fix of some bugs and more | [Gen3](#gen3) | 6900 (+2089)
 0.5.1 | [Khaf](Khaf) | a few moments later | Array mapping and reducing, Dataframes, file management | [Gen3](#gen3) | TBA
 0.X.X | Lamed | later | Objects, rebuild of PS Environment | [Gen3](#gen3) | TBA
 X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | none | who cares
