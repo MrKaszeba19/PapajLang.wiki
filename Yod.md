@@ -17,6 +17,9 @@
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
+## Release
+- You can download its binaries [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v050)
+
 ## List of changes
 - new random functions – `rand` and `random`
 - [Math](Math) functions of probability distribution: CDF, PDF/PMF, random numbers generator. Distributions: normal, standard normal, binomial, exponential, geometrical, Poisson
