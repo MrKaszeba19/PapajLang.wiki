@@ -54,9 +54,6 @@
     * `belongs`
     * `reduceMode`
 
-## The upcoming known features
-**Note**: The list is unofficial and may change over time
-- for-loops
-    * `for ( : ) { }`
+
 
 
