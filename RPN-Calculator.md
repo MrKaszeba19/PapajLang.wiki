@@ -43,6 +43,19 @@ Gen2 was the generation where the first edition of [PapajScript](PapajScript) wa
 #### Gen3
 The Generation 3 (2020-) brings a new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
 
+## Requirements and installation of RPN Calculator console application
+- Have installed
+    * **Lazarus IDE** (version 1.6 or higher recommended – I use Lazarus 2.0.4 as of now) 
+    * or **FreePascal Compiler (FPC)** (3.0.4 recommended) – *alternative for Unix/Linux users only*
+- There are three ways to build RPN Calculator
+    * if you have Lazarus IDE and you use the GUI app,  
+    then compile it by clicking "Run" or "Compile" on this app
+    * if you have Lazarus IDE and you are on a command shell or you don't use the GUI app,  
+    then simply run `compile.sh` (in Unix/Linux systems) or `compile.bat` (in Windows systems) to compile the project either by clicking on the script file or by running it via command line.
+    * if you don't have Lazarus IDE and you use a Unix/Linux-like system,  
+    then you may compile the project using `compileWithFPC.sh`.
+- You can make a Desktop shortcut to a RPN REPL by running `installREPL.sh` (Unix/Linux) or `installREPL.bat` (Windows)
+
 ## How to use the RPN Calculator console application
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `rpn expression` and `rpn functions`.
 - Remember that all values and functions must be delimited with at least 1 whitespace char (e.g. space bar).
