@@ -1,5 +1,7 @@
 **Console** is a package of functions for [PapajScript](PapajScript). This package contains functions that manipulate the console output and use the system features. It was released on May 31, 2020. 
 
+The earliest known stable [RPN Calculator](RPN-Calculator) version to work with Console – [0.5.0](Yod).
+
 ## List of Console functions for all systems
 
 **Note**: If you do not want to type `Console.` every time, just type `@use(Console)` before. However, if you want to stop using the package, type `@unuse(Console)`.
