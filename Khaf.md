@@ -18,7 +18,9 @@
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## List of changes
-- [Array](Array-(package)) functions: `Array.crush`, `Array.destroy`
+- [Array](Array-(package)) functions: 
+    * `crush`
+    * `destroy`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
