@@ -10,7 +10,8 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
-Array.crush | ARR1 function | set of Entity | split an array to entities | [0.4.3](Tet)
+Array.crush | ARR1 function | set of Entity | split an array to entities (with preserving the array) | [0.5.1](Khaf)
+Array.destroy | ARR1 function | set of Entity | remove the array and return its entities | [0.5.1](Khaf)
 Array.getAt | ARR1 NUM1 function | Entity | get N1-th element from A1 array | [0.4.3](Tet)
 Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array | [0.4.3](Tet)
 Array.push | ARR1 ENT1 function | Array | add E1 to A1 array as the last element | [0.4.3](Tet)
