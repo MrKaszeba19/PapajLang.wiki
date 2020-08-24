@@ -15,7 +15,10 @@
 - Number of packages: probably more than 6
 - About to be tested on: 
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
-    * architectures: x86 (32 bit), amd64/x64 (64 bit)
+    * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
+
+## List of changes
+- [Array](Array-(package)) functions: `Array.crush`, `Array.destroy`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
