@@ -12,7 +12,7 @@ String.between | STR1 NUM1 NUM2 function | String | Extracts a substring from a 
 String.bind | STR1 STR2 function | String | Concatenates two strings with a delimiter of a space char | [0.4.3](Tet)
 String.bindBy | STR1 STR2 STR3 function | String | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter | [0.4.3](Tet)
 String.concat | STR1 STR2 function | String | Concatenates two strings | [0.4.3](Tet)
-String.crush | STR1 STR2 function | set of String | Splits a string S1 to single chars | [0.4.3](Tet)
+String.crush | STR1 function | set of String | Splits a string S1 to single chars | [0.4.3](Tet)
 String.crushBy | STR1 NUM1 function | set of String | Splits a string S1 to the parts of the same length of N1 (except for the last part, if len(S1) is not divisible by N1) | [0.4.3](Tet)
 String.dechar | STR1 STR2 function | String | Removes all chars of S2 from a string S1 | [0.4.3](Tet)
 String.despace | STR1 function | String | Eliminates space chars | [0.4.3](Tet)
