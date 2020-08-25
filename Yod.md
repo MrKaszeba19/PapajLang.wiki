@@ -1,4 +1,4 @@
-**Yod** (v.0.5.0) is a current stable version of [RPN Calculator](RPN-Calculator). Its release date is August 14, 2020. It is named after the tenth letter of Hebrew alphabet – yod (י). It is the first Gen3 build of RPN Calculator.
+**Yod** (v.0.5.0) is a current stable version of [RPN Calculator](RPN-Calculator). Its release date is August 14, 2020. It is named after the tenth letter of Hebrew alphabet – yod (י). It is the first Gen3 build of RPN Calculator. On August 25 some features were updated and minor bugs were fixed.
 
 ## Details and features
 - Name: **Yod**
@@ -22,6 +22,7 @@
 - You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v050-yod).
 
 ## List of changes
+### up to August 14
 - new random functions – `rand` and `random`
 - [Math](Math) functions of probability distribution: CDF, PDF/PMF, random numbers generator. Distributions: normal, standard normal, binomial, exponential, geometrical, Poisson
 - [Math](Math) functions: arcsin, arccos, arctan, arccot
@@ -54,7 +55,7 @@
     * `belongs`
     * `reduceMode`
 
-## List of 8/25/2020 updates
+### updates of August 25
 - fix `installREPL.sh` scripts
 - fix `checkParentheses()` function
 
