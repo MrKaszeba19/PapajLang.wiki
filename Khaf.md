@@ -21,11 +21,11 @@
 - [Array](Array-(package)) functions: 
     * `crush`
     * `destroy`
+- for-loops
+    * `for ( item : Array ) { }`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
-- for-loops
-    * `for ( : ) { }`
 - [Array](Array-(package)) package functions like
     * `map`
     * `filter`
