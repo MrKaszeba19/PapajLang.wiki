@@ -88,7 +88,7 @@ The `elif` checks the conditional expression (just like `if`) if a check of the 
 - `do { I1 } while ( B1 )`
 - `do { I1 } until ( B1 )`
 - `for ( I1 ; B1 ; I2 ) { I3 }`
-- `for ( ENT1 : ARR1 ) { I1 }` *planned*
+- `for ( ENT1 : ARR1 ) { I1 }`
 
 
 ### Stack aggregating functions
@@ -160,11 +160,11 @@ newln | (*no args*) function | none | Start a new line
 
 ### Variables
 
-- `abc xyz vset` or `abc >xyz` – Move an "abc" to a var "xyz". If the variable does not exist, then create it with this value.
-- `xyz vget` or `$xyz` – Put either the var "xyz" or NULL on the stack, depending if the variable exists or not.
-- `xyz vexists` or `?xyz` – Return true or false, depending if var "xyz" exists.
-- `xyz vdestroy` or `~xyz` – Destroy a variable "xyz" if exists.
-- `xyz vcall` or `@@xyz` – If the var is a function, then call it directly.
+- `"abc" "xyz" vset` or `abc >xyz` or `abc ->xyz` – Move an "abc" to a var "xyz". If the variable does not exist, then create it with this value.
+- `"xyz" vget` or `$xyz` – Put either the var "xyz" or NULL on the stack, depending if the variable exists or not.
+- `"xyz" vexists` or `?xyz` – Return true or false, depending if var "xyz" exists.
+- `"xyz" vdestroy` or `~xyz` – Destroy a variable "xyz" if exists.
+- `"xyz" vcall` or `@@xyz` – If the var is a function, then call it directly.
 
 **Note:** Calling `xyz` without any prefix or command does the following:
 - if `xyz` is a function, then call it (act like `@@xyz`)
@@ -258,6 +258,7 @@ newln | (*no args*) function | none | Start a new line
 - `1 >i do { 100 random i ++ >i } while ( i 10 <= )` which also generates 10 numbers from a range [0..99]
 - `1 >i do { 100 random i ++ >i } until ( i 10 > )` which also generates 10 numbers from a range [0..99]
 - `for ( 1 >i ; i 10 <= ; i ++ >i ) { 100 random }` which also generates 10 numbers from a range [0..99]
+- `for ( item : [ 1 1 10 seq ] ) { i println }` prints a sequence from 1 to 10
 - `scan scan +` scans 2 values and adds them
 - `scan 3 random +` scans a value, generates a random number from a range [0..3] and adds the numbers
 - `"Hello world!" type` puts "string" on the top of the stack
