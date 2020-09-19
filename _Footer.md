@@ -8,6 +8,9 @@
 ### Packages of [RPN Calculator](RPN-Calculator):
 *[Vanilla](Vanilla)*, [Array](Array-(package)), [Console](Console), [Math](Math), [String](String-(package))
 
+### Structures of [RPN Calculator](RPN-Calculator):
+[Variable](Variable)
+
 ### [Entities](Entity) of [RPN Calculator](RPN-Calculator):
 [Array](Array-(type)), [Boolean](Boolean), [Exception](Exception), [Function](Function), [Number](Number), [Null](Null), [String](String-(type))  
 
