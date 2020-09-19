@@ -37,7 +37,7 @@ The Generation 1 (2017-2018) builds are the first RPN Calculator builds. Their c
 
 #### Gen2
 The Generation 2 (2018-2020) builds are the RPN Calculator builds that changed the look of the program drastically. The pace of evolution was so fast that one Gen2 version may be incompatible with another. Gen2 began on January 12, 2018 with creating the development version of RPN Calculator – [Leviathan](Leviathan) – since then all the new releases of RPN Calculator were made out of Leviathan. Notice that the [0.3.1](Hey) version looks similar to Gen1 builds – however it was developed from Leviathan and therefore it counts as Gen2 build.  
-Gen2 introduced plenty of new structures to RPN Calculator – conditionals, [entities](Entity) and their types, blocks of instructions, arrays and first packages of functions.  
+Gen2 introduced plenty of new structures to RPN Calculator – conditionals, [entities](Entity) and their types, [variables](Variable), blocks of instructions, arrays and first packages of functions.  
 Gen2 was the generation where the first edition of [PapajScript](PapajScript) was ever developed.
 
 #### Gen3
