@@ -24,6 +24,7 @@
 - for-loops
     * `for ( item : Array ) { }`
 - New variable engine with scopes
+- Global variables
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
@@ -32,7 +33,7 @@
     * `filter`
     * `reduce`
     * `reduceMode`
-- Global variables
+- Date/Time management
 - Dataframes
 - File management
 - More functions for [Math](Math) package
