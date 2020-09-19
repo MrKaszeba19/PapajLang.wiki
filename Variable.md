@@ -1,4 +1,4 @@
-**Variable** is a structure used in [PapajScript](PapajScript), that allows storing entities. Variables were introduced on November 8, 2018, along with the release of [RPN Calculator](RPN-Calculator) [0.4.1](Zain).
+**Variable** is a structure used in [PapajScript](PapajScript), that allows storing [entities](Entity). Variables were introduced on November 8, 2018, along with the release of [RPN Calculator](RPN-Calculator) [0.4.1](Zain).
 
 ### Structure
 Up to the version [0.5.0](Yod) of [RPN Calculator](RPN-Calculator) the variables were stored in a simple database, where every variable had its label and value. Since September 2020 the variables engine was rebuilt, adding variables' scopes for functions and global variables. Global variables (their prefix is `global.`) are available throughout entire program and they change their values globally, unlike other variables that their values are changed only in a scope of function where it happens. 
