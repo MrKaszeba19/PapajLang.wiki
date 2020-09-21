@@ -150,9 +150,9 @@ scan toNumber fibonacci
 @use(Array)
 
 "Enter the population size: " print
-scan toNumber >n
+scan toNumber -> n
 
-[ $n 100 15 genNorm ] reduceMin >m1
+[ $n 100 15 genNorm ] reduceMin -> m1
 
 
 "Sample's Lowest IQ: " $m1 toString concat println
@@ -170,13 +170,13 @@ scan toNumber >n
 @use(Array)
 @use(String)
 "Set array length: " print
-scan toNumber >n
-[] >T
-1 >i
+scan toNumber -> n
+[] -> T
+1 -> i
 n times {
 	"Push the " i toString ". element: " 2 times concat print
 	T scan toNumber push rem
-	i ++ >i
+	i ++ -> i
 }
 T sortNumbers println
 ```
