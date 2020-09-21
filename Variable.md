@@ -5,7 +5,7 @@ Up to the version [0.5.0](Yod) of [RPN Calculator](RPN-Calculator) the variables
 
 ### Usage
 
-- `"abc" "xyz" vset` or `abc >xyz` or `abc ->xyz` – Move an "abc" to a var "xyz" (note that `"xyz"` is a String entity in `vset`). If the variable does not exist, then create it with this value.
+- `"abc" "xyz" vset` or `abc >xyz` or `abc ->xyz` or `abc -> xyz` or `abc -> $xyz` – Move an "abc" to a var "xyz" (note that `"xyz"` is a String entity in `vset`). If the variable does not exist, then create it with this value.
 - `"xyz" vget` or `$xyz` – Put either the var "xyz" or NULL on the stack, depending if the variable exists or not.
 - `"xyz" vexists` or `?xyz` – Return true or false, depending if var "xyz" exists.
 - `"xyz" vdestroy` or `~xyz` – Destroy a variable "xyz" if exists.
