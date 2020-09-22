@@ -121,7 +121,7 @@ function {
     } else {
         // put 2 initial values we will add up
         0 1
-        for ( 2 >i ; i n <= ; i ++ >i ) {
+        for ( 2 -> i ; i n <= ; i ++ -> i ) {
             // duplicate the values and create a sum
             2 copy +
             // remove the LHS value: reverse 3 elements, remove the last one and order them back
