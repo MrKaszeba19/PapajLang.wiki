@@ -38,3 +38,6 @@ Array.findMin | ARR1 function | Number | array index of A1's minimal element | [
 Array.findMax | ARR1 function | Number | array index of A1's maximal element | [0.5.0](Yod)
 Array.sortNumbers | ARR1 function | Array | sort array by the numerical values | [0.5.0](Yod)
 Array.sortStrings | ARR1 function | Array | sort array by the string values alphabetically | [0.5.0](Yod)
+Array.map | ARR1 FUN1 function | Array | Map A1 by applying an unary function F1 on each array's element | [0.5.1](Khaf)
+Array.reduce | ARR1 FUN1 ENT1 function | Entity | Reduce A1 to single value using a binary function F1, starting with an entity E1 as initial value of an accumulator | [0.5.1](Khaf)
+Array.reduceFirst | ARR1 FUN1 function | Entity | Reduce A1 to single value using a binary function F1, starting with A1's first element as an initial value of an accumulator | [0.5.1](Khaf)
