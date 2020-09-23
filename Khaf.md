@@ -23,20 +23,22 @@
     * `destroy`
     * `map`
     * `reduce`, `reduceFromFirst`
+    * `reduceRight`, `reduceRightFromLast`
     * `reduceMode`
 - for-loops
     * `for ( item : Array ) { }`
 - New variable engine with scopes
 - Global variables
+- Fix the bugs and faults
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
 - [Array](Array-(package)) package functions like
-    * `reduceRight`, `reduceRightFromLast`
     * `filter`
     * `join`
     * `split`
 - Negative index of a table/string as its tail
+- Regular expressions
 - Date/Time management
 - Dataframes
 - File management
