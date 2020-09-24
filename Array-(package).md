@@ -41,5 +41,5 @@ Array.sortStrings | ARR1 function | Array | sort array by the string values alph
 Array.map | ARR1 FUN1 function | Array | Map A1 by applying an unary function F1 on each array's element | [0.5.1](Khaf)
 Array.reduce | ARR1 FUN1 ENT1 function | Entity | Reduce A1 to single value using a binary function F1, starting with an entity E1 as initial value of an accumulator | [0.5.1](Khaf)
 Array.reduceFirst | ARR1 FUN1 function | Entity | Reduce A1 to single value using a binary function F1, starting with A1's first element as an initial value of an accumulator | [0.5.1](Khaf)
-Array.join | ARR1 ARR2 function | Join two arrays | [0.5.1](Khaf)
-Array.split | ARR1 NUM1 function | Split an array to two separate arrays, where N1-th element becomes the first element of the latter array | [0.5.1](Khaf)
+Array.join | ARR1 ARR2 function | Array | Join two arrays | [0.5.1](Khaf)
+Array.split | ARR1 NUM1 function | set(2) of Array |  Split an array to two separate arrays, where N1-th element becomes the first element of the latter array | [0.5.1](Khaf)
