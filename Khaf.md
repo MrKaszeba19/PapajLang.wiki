@@ -25,6 +25,8 @@
     * `reduce`, `reduceFromFirst`
     * `reduceRight`, `reduceRightFromLast`
     * `reduceMode`
+    * `join`
+    * `split`
 - for-loops
     * `for ( item : Array ) { }`
 - New variable engine with scopes
@@ -35,8 +37,6 @@
 **Note**: The list is unofficial and may change over time
 - [Array](Array-(package)) package functions like
     * `filter`
-    * `join`
-    * `split`
 - Negative index of a table/string as its tail
 - Regular expressions
 - Date/Time management
