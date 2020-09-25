@@ -37,6 +37,8 @@
 **Note**: The list is unofficial and may change over time
 - [Array](Array-(package)) package functions like
     * `filter`
+    * `splitByCount`
+    * `splitByExpression`
     * `weave`, `unweave`
 - Negative index of a table/string as its tail
 - Regular expressions
