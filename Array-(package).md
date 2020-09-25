@@ -49,7 +49,7 @@ Array.splitByExpression | ARR1 EXP1 function | set(2) of Array | Split an array 
 Array.weave | ARR1 ARR2 function | Array | Join two arrays, where odd indexes have A1's values and even indexes have A2's values. In case when both arrays have different lengths, then the remaining values of the larger array are appended to the result array's tail | [0.5.1](Khaf)
 Array.unweave | ARR1 function | set(2) of Array | Split an array, where LHS array has odd indexes' values and RHS array has even ones | [0.5.1](Khaf)
 
-## List of Array functions
+## Examples
 - `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
 - `[ 1 1 10 seq ] fun{ + } 1 Array.reduce` returns `3628800` (as it is a product of numbers from 1 to 10, i.e. factorial of 10)
 - `[ 1 1 10 seq ] Array.reduceSum` also returns `55`
