@@ -48,7 +48,9 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 | inc | NUM1 function | Number | increment
 | -- | NUM1 function | Number | decrement
 | dec | NUM1 function | Number | decrement
-| sqrt | NUM1 function | Number | suqare root
+| sqrt | NUM1 function | Number | square root
+| exp | NUM1 function | Number | N1-th power of Euler's number
+| ln | NUM1 function | Number | Natural logarithm
 | trunc | NUM1 function | Number | truncate
 | random | NUM1 function | Number | Return a random integer from a range [0; N1-1]
 | rand | (*no args*) function | Number | Return a random real from a range [0; 1)
