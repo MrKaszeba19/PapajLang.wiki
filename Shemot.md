@@ -18,4 +18,4 @@ Shemot is a FreePascal unit that was used as a part of a file manager. Similarly
 
 ## Code
 
-You can check the Shemot's code [here](https://https://github.com/RooiGevaar19/Duperele/blob/master/FreePascal/OdwrotnaNotacjaPolska/Calculate.pas). The RPN Calculator repository has no Shemot code. Notice there's just an unit. You need to include it in a full FP program (`uses Calculate`) and call a procedure `calc_program()`.
+You can check the Shemot's code [here](https://github.com/RooiGevaar19/Duperele/blob/master/FreePascal/OdwrotnaNotacjaPolska/Calculate.pas). The RPN Calculator repository has no Shemot code. Notice there's just an unit. You need to include it in a full FP program (`uses Calculate`) and call a procedure `calc_program()`.
