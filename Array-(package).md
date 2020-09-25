@@ -44,4 +44,22 @@ Array.reduceFromFirst | ARR1 FUN1 function | Entity | Reduce A1 left-to-right to
 Array.reduceRight | ARR1 FUN1 ENT1 function | Entity | Reduce A1 right-to-left to a single value using a binary function F1, starting with an entity E1 as initial value of an accumulator | [0.5.1](Khaf)
 Array.reduceRightFromLast | ARR1 FUN1 function | Entity | Reduce A1 right-to-left to a single value using a binary function F1, starting with A1's last element as an initial value of an accumulator | [0.5.1](Khaf)
 Array.join | ARR1 ARR2 function | Array | Join two arrays | [0.5.1](Khaf)
-Array.split | ARR1 NUM1 function | set(2) of Array |  Split an array to two separate arrays, where N1-th element becomes the first element of the latter array | [0.5.1](Khaf)
+Array.split | ARR1 NUM1 function | set(2) of Array | Split an array to two separate arrays, where N1-th element becomes the first element of the latter array | [0.5.1](Khaf)
+Array.splitByExpression | ARR1 EXP1 function | set(2) of Array | Split an array to two separate arrays, where the LHS array has values that pass the EXP1 logical expression and the RHS value has values that don't | [0.5.2](Khaf)
+Array.weave | ARR1 ARR2 function | Array | Join two arrays, where odd indexes have A1's values and even indexes have A2's values. In case when both arrays have different lengths, then the remaining values of the larger array are appended to the result array's tail | [0.5.1](Khaf)
+Array.unweave | ARR1 function | set(2) of Array | Split an array, where LHS array has odd indexes' values and RHS array has even ones | [0.5.1](Khaf)
+
+## List of Array functions
+- `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
+- `[ 1 1 10 seq ] fun{ + } 1 Array.reduce` returns `3628800` (as it is a product of numbers from 1 to 10, i.e. factorial of 10)
+- `[ 1 1 10 seq ] Array.reduceSum` also returns `55`
+- `[ 1 1 10 seq ] Array.reduceProduct` also returns `3628800`
+- `[ 1 1 10 seq ] function { 2 ^ } Array.map` returns `[ 1 4 9 16 25 36 49 64 81 100 ]`, that is the array of items squared
+- `[ 1 1 10 seq ] fun{ >x  if (  [ 3 4 5 6 ] $x Array.belongs ) TRUE else FALSE } Array.map` returns `[ FALSE FALSE TRUE TRUE TRUE TRUE FALSE FALSE FALSE FALSE ]
+`, that is an array where TRUE means that the value belongs to a set and FALSE means the opposite
+- `[ 1 2 3 10 ] [ 5 6 7 ] Array.join` returns `[ 1 2 3 10 5 6 7 ]`  
+- `[ 1 2 3 10 5 6 7 ] 4 Array.split` returns `[ 1 2 3 10 ]` and `[ 5 6 7 ]` 
+- `[ -2 -1 0 1 2 ] ( 0 >= ) Array.filter` returns `[ 0 1 2 ]`
+- `[ -2 -1 0 1 2 ] ( 0 >= ) Array.splitByExpression` returns `[ 0 1 2 ]` and `[ -2 -1 ]`
+- `[ 1 1 11 seq ] Array.unweave` returns `[ 1 3 5 7 9 11 ]` and `[ 2 4 6 8 10 ]`
+- `[ 1 1 10 seq ] [ 10 1 1 seq ] Array.weave` returns `[ 1 10 2 9 3 8 4 7 5 6 6 5 7 4 8 3 9 2 10 1 ]`
