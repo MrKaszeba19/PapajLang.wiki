@@ -45,7 +45,7 @@ Array.reduceRight | ARR1 FUN1 ENT1 function | Entity | Reduce A1 right-to-left t
 Array.reduceRightFromLast | ARR1 FUN1 function | Entity | Reduce A1 right-to-left to a single value using a binary function F1, starting with A1's last element as an initial value of an accumulator | [0.5.1](Khaf)
 Array.join | ARR1 ARR2 function | Array | Join two arrays | [0.5.1](Khaf)
 Array.split | ARR1 NUM1 function | set(2) of Array | Split an array to two separate arrays, where N1-th element becomes the first element of the latter array | [0.5.1](Khaf)
-Array.splitByExpression | ARR1 EXP1 function | set(2) of Array | Split an array to two separate arrays, where the LHS array has values that pass the EXP1 logical expression and the RHS value has values that don't | [0.5.2](Khaf)
+Array.splitByExpression | ARR1 EXP1 function | set(2) of Array | Split an array to two separate arrays, where the LHS array has values that pass the EXP1 logical expression and the RHS value has values that don't | [0.5.1](Khaf)
 Array.weave | ARR1 ARR2 function | Array | Join two arrays, where odd indexes have A1's values and even indexes have A2's values. In case when both arrays have different lengths, then the remaining values of the larger array are appended to the result array's tail | [0.5.1](Khaf)
 Array.unweave | ARR1 function | set(2) of Array | Split an array, where LHS array has odd indexes' values and RHS array has even ones | [0.5.1](Khaf)
 
