@@ -51,7 +51,8 @@ Array.unweave | ARR1 function | set(2) of Array | Split an array, where LHS arra
 
 ## Examples
 - `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
-- `[ 1 1 10 seq ] fun{ + } 1 Array.reduce` returns `3628800` (as it is a product of numbers from 1 to 10, i.e. factorial of 10)
+- `[ 1 1 10 seq ] fun{ * } 1 Array.reduce` returns `3628800` (as it is a product of numbers from 1 to 10, i.e. factorial of 10)
+- `[ 1 1 10 seq ] fun{ + } Array.reduceFromFirst` returns `55` (as it is sum of numbers from 1 to 10)
 - `[ 1 1 10 seq ] Array.reduceSum` also returns `55`
 - `[ 1 1 10 seq ] Array.reduceProduct` also returns `3628800`
 - `[ 1 1 10 seq ] function { 2 ^ } Array.map` returns `[ 1 4 9 16 25 36 49 64 81 100 ]`, that is the array of items squared
