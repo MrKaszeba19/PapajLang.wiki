@@ -55,9 +55,12 @@
     * `belongs`
     * `reduceMode`
 
-### updates of August 25
+### Updates of August 25
 - fix `installREPL.sh` scripts
 - fix `checkParentheses()` function
+
+### Upcoming updates
+- fix `elif` bug and some other minor ones
 
 
 
