@@ -48,6 +48,8 @@ Array.split | ARR1 NUM1 function | set(2) of Array | Split an array to two separ
 Array.splitByExpression | ARR1 EXP1 function | set(2) of Array | Split an array to two separate arrays, where the LHS array has values that pass the EXP1 logical expression and the RHS value has values that don't | [0.5.1](Khaf)
 Array.weave | ARR1 ARR2 function | Array | Join two arrays, where odd indexes have A1's values and even indexes have A2's values. In case when both arrays have different lengths, then the remaining values of the larger array are appended to the result array's tail | [0.5.1](Khaf)
 Array.unweave | ARR1 function | set(2) of Array | Split an array, where LHS array has odd indexes' values and RHS array has even ones | [0.5.1](Khaf)
+Array.left | ARR1 NUM1 function | Array | Build an array of the first N1 elements | [0.5.1](Khaf)
+Array.right | ARR1 NUM1 function | Array | Build an array of the last N1 elements | [0.5.1](Khaf)
 
 ## Examples
 - `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
@@ -64,3 +66,5 @@ Array.unweave | ARR1 function | set(2) of Array | Split an array, where LHS arra
 - `[ -2 -1 0 1 2 ] ( 0 >= ) Array.splitByExpression` returns `[ 0 1 2 ]` and `[ -2 -1 ]`
 - `[ 1 1 11 seq ] Array.unweave` returns `[ 1 3 5 7 9 11 ]` and `[ 2 4 6 8 10 ]`
 - `[ 1 1 10 seq ] [ 10 1 1 seq ] Array.weave` returns `[ 1 10 2 9 3 8 4 7 5 6 6 5 7 4 8 3 9 2 10 1 ]`
+- `[ 1 1 10 seq ] 3 Array.left` returns `[ 1 2 3 ]`
+- `[ 1 1 10 seq ] 4 Array.right` returns `[ 7 8 9 10 ]`
