@@ -1,4 +1,4 @@
-**Khaf** (v.0.5.1) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced (probably in 2021). It is named after the eleventh letter of Hebrew alphabet – khaf (כ). 
+**Khaf** (v.0.5.1) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced (probably in 2020). It is named after the eleventh letter of Hebrew alphabet – khaf (כ). 
 
 ## Details and features
 - Name: **Khaf**
