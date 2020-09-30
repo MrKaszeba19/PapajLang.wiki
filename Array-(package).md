@@ -54,6 +54,7 @@ Array.cutLeft | ARR1 NUM1 function | Array | Return an array that has cut the fi
 Array.cutRight | ARR1 NUM1 function | Array | Return an array that has cut the last N1 elements of A1 array | [0.5.1](Khaf)
 Array.cutBothSides | ARR1 NUM1 NUM2 function | Array | Return an array that has cut the first N1 and the last N2 elements of A1 array | [0.5.1](Khaf)
 Array.between | ARR1 NUM1 NUM2 function | Array | Return an array that has A1 value from indexes between N1 and N2 | [0.5.1](Khaf)
+Array.subarray | ARR1 NUM1 NUM2 function | Array | Return a array that has N2 of A1's values, starting from N1 index | [0.5.1](Khaf)
 
 ## Examples
 - `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
@@ -72,3 +73,4 @@ Array.between | ARR1 NUM1 NUM2 function | Array | Return an array that has A1 va
 - `[ 1 1 10 seq ] [ 10 1 1 seq ] Array.weave` returns `[ 1 10 2 9 3 8 4 7 5 6 6 5 7 4 8 3 9 2 10 1 ]`
 - `[ 1 1 10 seq ] 3 Array.left` returns `[ 1 2 3 ]`
 - `[ 1 1 10 seq ] 4 Array.right` returns `[ 7 8 9 10 ]`
+- `[ 1 1 10 seq ] 3 4 Array.subarray` returns `[ 4 5 6 7 ]`
