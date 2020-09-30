@@ -21,12 +21,17 @@
 - [Array](Array-(package)) functions: 
     * `crush`
     * `destroy`
+    * `filter`
+    * `left`, `right`, `cutLeft`, `cutRight`, `cutBothSides`, `between`, `subarray`
     * `map`
     * `reduce`, `reduceFromFirst`
     * `reduceRight`, `reduceRightFromLast`
     * `reduceMode`
     * `join`
-    * `split`
+    * `split`, `splitByExpression`
+    * `weave`, `unweave`
+- [String](String-(package)) functions: 
+    * `cutLeft`, `cutRight`, `cutBothSides`
 - for-loops
     * `for ( item : Array ) { }`
 - New variable engine with scopes
@@ -36,10 +41,10 @@
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
 - [Array](Array-(package)) package functions like
-    * `filter`
     * `splitByCount`
-    * `splitByExpression`
-    * `weave`, `unweave`
+    * `weaveCut`
+- Zero-based strings
+- String evaluation modes
 - Negative index of a table/string as its tail
 - Regular expressions
 - Date/Time management
