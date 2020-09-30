@@ -43,7 +43,7 @@
 - [Array](Array-(package)) package functions like
     * `splitByCount`
     * `weaveCut`
-- Zero-based strings
+- Zero-based strings and C-like strings' evaluation by default
 - String evaluation modes
 - Negative index of a table/string as its tail
 - Regular expressions
