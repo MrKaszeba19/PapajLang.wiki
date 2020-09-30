@@ -50,6 +50,10 @@ Array.weave | ARR1 ARR2 function | Array | Join two arrays, where odd indexes ha
 Array.unweave | ARR1 function | set(2) of Array | Split an array, where LHS array has odd indexes' values and RHS array has even ones | [0.5.1](Khaf)
 Array.left | ARR1 NUM1 function | Array | Build an array of the first N1 elements | [0.5.1](Khaf)
 Array.right | ARR1 NUM1 function | Array | Build an array of the last N1 elements | [0.5.1](Khaf)
+Array.cutLeft | ARR1 NUM1 function | Array | Return an array that has cut the first N1 elements of A1 array | [0.5.1](Khaf)
+Array.cutRight | ARR1 NUM1 function | Array | Return an array that has cut the last N1 elements of A1 array | [0.5.1](Khaf)
+Array.cutBothSides | ARR1 NUM1 NUM2 function | Array | Return an array that has cut the first N1 and the last N2 elements of A1 array | [0.5.1](Khaf)
+Array.between | ARR1 NUM1 NUM2 function | Array | Return an array that has A1 value from indexes between N1 and N2 | [0.5.1](Khaf)
 
 ## Examples
 - `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
