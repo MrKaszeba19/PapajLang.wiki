@@ -6,7 +6,7 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 **Note**: 
 - If you do not want to type `String.` every time, just type `@use(String)` before. However, if you want to stop using the package, type `@unuse(String)`.
-- Since [0.5.1](Khaf) the strings will be zero-based and evaluated in C-like style by default (it may be changed). It means the first index of a string is not 1, but 0.
+- Since October 1, 2020 (stable version [0.5.1](Khaf)) the strings are zero-based and evaluated in C-like style by default (it may be changed by `@stringstart` directive). It means the first index of a string is not 1, but 0.
 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
