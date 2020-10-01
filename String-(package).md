@@ -21,7 +21,7 @@ String.cutLeft | STR1 NUM1 function | String | Return a string that has cut the 
 String.cutRight | STR1 NUM1 function | String | Return a string that has cut the last N1 chars of S1 string | [0.5.1](Khaf)
 String.dechar | STR1 STR2 function | String | Removes all chars of S2 from a string S1 | [0.4.3](Tet)
 String.despace | STR1 function | String | Eliminates space chars | [0.4.3](Tet)
-String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars | [0.4.3](Tet)
+String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars. It is useful when having Pascal string mode on | [0.4.3](Tet)
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right | [0.4.3](Tet)
 String.left | STR1 NUM1 function | String | Extracts a substring from a string S1 of the first N1 letters | [0.4.3](Tet)
 String.length | STR1 function | Number | Gets string length | [0.4.3](Tet)
@@ -52,7 +52,7 @@ String.value | STR1 function | Number/String | Converts to a number (if possible
 * – except for anything the script returns
 
 ## Examples
-- `"Hello\tworld!\n" String.inC` returns a string `Hello        world!` with a tab between words and begins a new line. 
+- `"Hello\tworld!\n" String.inC` returns a string `Hello        world!` with a tab between words and begins a new line (assuming the script works in Pascal mode). 
 - `"  abc def   " String.trim` returns `"abc def"`.
 - `"ls" String.system` executes `ls` (assuming RPN uses `bash`) 
 
