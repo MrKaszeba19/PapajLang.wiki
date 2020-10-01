@@ -121,6 +121,8 @@ sort | N1 function | none | Sort the values of the last N1 values of the stack
 strsort | N1 function | none | Sort the strings of the last N1 values of the stack alphabetically
 mcopy | N1 function | none | Copy the top n values on the stack and put them on the stack in reversed order
 rem | (*no args*) function | none | Remove a value from the top of the stack
+frontrem | (*no args*) function | none | Remove a value from the stack front
+qshift | (*no args*) function | Entity | Move a value from the stack front to the top
 clear | (*no args*) function | none | Clear entire stack
 
 ### Stack generating functions
@@ -195,6 +197,8 @@ newln | (*no args*) function | none | Start a new line
 | @useshell(SHELL)     | Specify what shell do you want to use                                                                   |
 | @use(PACKAGE)        | Use a package                                                                                           |
 | @unuse(PACKAGE)      | Stop using a package                                                                                    |
+| @stringstart(SSTART) | Determine if strings are zero-based or one-based                                                        |
+| @stringmode(SMODE)   | Determine if strings are interpreted a C-like way or Pascal way                                         |
 | //                   | One-line comment (only parsing text files)                                                              |
 
 *BOOL* – available values are `TRUE` or `FALSE` (or also `true`/`false`, for compatibility with older scripts)
@@ -219,6 +223,16 @@ newln | (*no args*) function | none | Start a new line
 - `Console` with utilities for console-run scripts
 - `File` with file I/O functions (*coming soon*) 
 - `System` with system functions (*coming soon*)
+
+*SSTART* – available options:
+- `0` - zero-based strings (default)
+- `1` - one-based strings
+- `DEFAULT`- zero-based strings (default)
+
+*SMODE* – available modes:
+- `CLIKE` - C-like mode (zero-based strings with backslash sequences, default)
+- `PASCAL` - Pascal mode (one-based strings)
+- `DEFAULT`- C-like mode (default)
 
 ### Other
 
