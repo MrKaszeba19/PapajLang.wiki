@@ -32,11 +32,19 @@
     * `weave`, `unweave`
 - [String](String-(package)) functions: 
     * `cutLeft`, `cutRight`, `cutBothSides`
+- [Vanilla](Vanilla) functions:
+    * `frontrem`
+- [Math](Math) functions:
+    * `isNatural`
 - for-loops
     * `for ( item : Array ) { }`
 - New variable engine with scopes
 - Global variables
 - Fix the bugs and faults
+- Fix `elif` bug
+- Directive `@stringmode` and `@stringstart`
+- Strings are zero-based default (i.e. the first char has index of 0)
+- Strings are C-like evaluated with `\` ASCII escape codes by default
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
