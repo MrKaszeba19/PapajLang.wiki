@@ -38,7 +38,7 @@ String.remove | STR1 STR2 function | String | Removes the first occurence a subs
 String.remove | STR1 NUM1 NUM2 function | String | Removes a substring from a string S1, starting in N1 and being N2 chars long | [0.4.3](Tet)
 String.replace | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced | [0.4.3](Tet)
 String.right | STR1 NUM1 function | String | Extracts a substring from a string S1 of the last N1 letters | [0.4.3](Tet)
-String.run | STR1 function | none* | Runs a string like it was a PS script | [0.4.3](Tet)
+String.run | STR1 function | none &ast; | Runs a string like it was a PS script | [0.4.3](Tet)
 String.split | STR1 function | set of String | Splits a string according to space chars | [0.4.3](Tet)
 String.splitBy | STR1 STR2 function | set of String | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char) | [0.4.3](Tet)
 String.strPos | STR1 STR2 function | Number | Returns an index of the first occurence of a substring S2 in a string S1 | [0.4.3](Tet)
@@ -49,7 +49,7 @@ String.trimLeft | STR1 function | String | Eliminates whitespace on the left sid
 String.trimRight | STR1 function | String | Eliminates whitespace on the right side | [0.4.3](Tet)
 String.value | STR1 function | Number/String | Converts to a number (if possible) | [0.4.3](Tet)
 
-* – except for anything the script returns
+&ast; – except for anything the script returns
 
 ## Examples
 - `"Hello\tworld!\n" String.inC` returns a string `Hello        world!` with a tab between words and begins a new line (assuming the script works in Pascal mode). 
