@@ -25,6 +25,7 @@ String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right | [0.4.3](Tet)
 String.left | STR1 NUM1 function | String | Extracts a substring from a string S1 of the first N1 letters | [0.4.3](Tet)
 String.length | STR1 function | Number | Gets string length | [0.4.3](Tet)
+String.lower | STR1 function | String | Converts all uppercase letters to lowercase | [0.5.1](Khaf)
 String.nthOccur | STR1 STR2 NUM1 function | Number | Returns an index of the N1-th occurence of a substring S2 in a string S1 | [0.4.3](Tet)
 String.occurs | STR1 STR2 function | Number | Returns a count of occurences of a substring S2 in a string S1 | [0.4.3](Tet)
 String.onespace | STR1 function | String | Eliminates combo space chars (e.g. "2   3" -> "2 3") | [0.4.3](Tet)
@@ -47,6 +48,8 @@ String.system | STR1 function | none | Execute a command being included in S1 | 
 String.trim | STR1 function | String | Eliminates whitespace on the both left and right sides | [0.4.3](Tet)
 String.trimLeft | STR1 function | String | Eliminates whitespace on the left side | [0.4.3](Tet)
 String.trimRight | STR1 function | String | Eliminates whitespace on the right side | [0.4.3](Tet)
+String.uplower | STR1 function | String | Converts all uppercase letters to lowercase and makes first char uppercase | [0.5.1](Khaf)
+String.upper | STR1 function | String | Converts all lowercase letters to uppercase | [0.5.1](Khaf)
 String.value | STR1 function | Number/String | Converts to a number (if possible) | [0.4.3](Tet)
 
 &ast; – except for anything the script returns
