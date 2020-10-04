@@ -32,6 +32,7 @@
     * `weave`, `unweave`
 - [String](String-(package)) functions: 
     * `cutLeft`, `cutRight`, `cutBothSides`
+    * `upper`, `lower`, `uplower`
 - [Vanilla](Vanilla) functions:
     * `frontrem`
 - [Math](Math) functions:
