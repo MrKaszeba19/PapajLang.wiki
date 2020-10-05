@@ -37,6 +37,7 @@
     * `frontrem`
 - [Math](Math) functions:
     * `isNatural`
+    * `cbrt`
 - for-loops
     * `for ( item : Array ) { }`
 - New variable engine with scopes
