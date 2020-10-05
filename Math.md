@@ -19,6 +19,7 @@ Math.exp | NUM1 function | Number | Euler's number raised to the power of N1 | [
 Math.abs | NUM1 function | Number | Absolute value | [0.4.3](Tet)
 Math.! | NUM1 function | Number | factorial | [0.4.3](Tet)
 Math.factorial | NUM1 function | Number | factorial | [0.4.3](Tet)
+Math.cbrt | NUM1 function | Number | cubic root | [0.5.1](Khaf)
 Math.sin | NUM1 function | Number | sine | [0.4.3](Tet)
 Math.cos | NUM1 function | Number | cosine | [0.4.3](Tet)
 Math.tan | NUM1 function | Number | tangent | [0.4.3](Tet)
