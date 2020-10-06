@@ -59,7 +59,7 @@
 - fix `installREPL.sh` scripts
 - fix `checkParentheses()` function
 
-### Upcoming updates
+### Updates of October 1
 - fix `elif` bug and some other minor ones
 
 
