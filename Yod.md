@@ -22,7 +22,7 @@
 - You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v050-yod).
 
 ## List of changes
-### up to August 14
+### up to August 14 – version 0.5.0.0
 - new random functions – `rand` and `random`
 - [Math](Math) functions of probability distribution: CDF, PDF/PMF, random numbers generator. Distributions: normal, standard normal, binomial, exponential, geometrical, Poisson
 - [Math](Math) functions: arcsin, arccos, arctan, arccot
@@ -55,11 +55,11 @@
     * `belongs`
     * `reduceMode`
 
-### Updates of August 25
+### Updates of August 25 – version 0.5.0.1
 - fix `installREPL.sh` scripts
 - fix `checkParentheses()` function
 
-### Updates of October 1
+### Updates of October 1 – version 0.5.0.2
 - fix `elif` bug and some other minor ones
 
 
