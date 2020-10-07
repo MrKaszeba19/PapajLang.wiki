@@ -33,6 +33,7 @@
 - [String](String-(package)) functions: 
     * `cutLeft`, `cutRight`, `cutBothSides`
     * `upper`, `lower`, `uplower`
+    * `getAt`, `setAt`, `compare`
 - [Vanilla](Vanilla) functions:
     * `frontrem`
 - [Math](Math) functions:
