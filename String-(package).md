@@ -13,6 +13,7 @@ Package Function | Syntax | Output type | Purpose | Since
 String.between | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1 positioned between N1 and N2 | [0.4.3](Tet)
 String.bind | STR1 STR2 function | String | Concatenates two strings with a delimiter of a space char | [0.4.3](Tet)
 String.bindBy | STR1 STR2 STR3 function | String | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter | [0.4.3](Tet)
+String.compare | STR1 STR2 function | Number | Returns 0 if S1=S2, -1 if S1<S2, or 1 if S1>S2 | [0.5.1](Khaf) 
 String.concat | STR1 STR2 function | String | Concatenates two strings | [0.4.3](Tet)
 String.crush | STR1 function | set of String | Splits a string S1 to single chars | [0.4.3](Tet)
 String.crushBy | STR1 NUM1 function | set of String | Splits a string S1 to the parts of the same length of N1 (except for the last part, if len(S1) is not divisible by N1) | [0.4.3](Tet)
@@ -21,6 +22,7 @@ String.cutLeft | STR1 NUM1 function | String | Return a string that has cut the 
 String.cutRight | STR1 NUM1 function | String | Return a string that has cut the last N1 chars of S1 string | [0.5.1](Khaf)
 String.dechar | STR1 STR2 function | String | Removes all chars of S2 from a string S1 | [0.4.3](Tet)
 String.despace | STR1 function | String | Eliminates space chars | [0.4.3](Tet)
+String.getAt | STR1 NUM1 function | Char = String(1) | Get the N1-th character of S1 | [0.5.1](Khaf)
 String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars. It is useful when having Pascal string mode on | [0.4.3](Tet)
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right | [0.4.3](Tet)
 String.left | STR1 NUM1 function | String | Extracts a substring from a string S1 of the first N1 letters | [0.4.3](Tet)
@@ -40,6 +42,7 @@ String.remove | STR1 NUM1 NUM2 function | String | Removes a substring from a st
 String.replace | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced | [0.4.3](Tet)
 String.right | STR1 NUM1 function | String | Extracts a substring from a string S1 of the last N1 letters | [0.4.3](Tet)
 String.run | STR1 function | none &ast; | Runs a string like it was a PS script | [0.4.3](Tet)
+String.setAt | STR1 NUM1 CHR1 function | String | Return a string that has a C1 char inserted into a S1 string in the position of N1 | [0.5.1](Khaf)
 String.split | STR1 function | set of String | Splits a string according to space chars | [0.4.3](Tet)
 String.splitBy | STR1 STR2 function | set of String | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char) | [0.4.3](Tet)
 String.strPos | STR1 STR2 function | Number | Returns an index of the first occurence of a substring S2 in a string S1 | [0.4.3](Tet)
@@ -58,4 +61,7 @@ String.value | STR1 function | Number/String | Converts to a number (if possible
 - `"Hello\tworld!\n" String.inC` returns a string `Hello        world!` with a tab between words and begins a new line (assuming the script works in Pascal mode). 
 - `"  abc def   " String.trim` returns `"abc def"`.
 - `"ls" String.system` executes `ls` (assuming RPN uses `bash`) 
+- `"hello" -> $abc` assigns `hello` string to a **abc** variable,  
+then `$abc 1 getAt println` prints `e` (a `abc`'s char of index 1)  
+and finally `$abc 1 "*" String.setAt -> $abc` creates a string with `*` inserted at the index 1 of `abc` (the string is `h*llo`) and then this new string is assigned to a variable `abc`
 
