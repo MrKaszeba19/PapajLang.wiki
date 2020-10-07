@@ -62,6 +62,6 @@ String.value | STR1 function | Number/String | Converts to a number (if possible
 - `"  abc def   " String.trim` returns `"abc def"`.
 - `"ls" String.system` executes `ls` (assuming RPN uses `bash`) 
 - `"hello" -> $abc` assigns `hello` string to a **abc** variable,  
-then `$abc 1 getAt println` prints `e` (a `abc`'s char of index 1)  
-and finally `$abc 1 "*" String.setAt -> $abc` creates a string with `*` inserted at the index 1 of `abc` (the string is `h*llo`) and then this new string is assigned to a variable `abc`
+then `$abc 1 getAt println` prints `e` (a **abc**'s char of index 1)  
+and finally `$abc 1 "*" String.setAt -> $abc` creates a string with `*` inserted at the index 1 of **abc** (the string is `h*llo`), which is assigned to a variable **abc**
 
