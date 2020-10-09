@@ -37,7 +37,7 @@ See the functions for arrays in the [Array](Array-(package)) package.
 - `Unknown`
 
 **Removed/replaced types:**
-- `Expression`, e.g. `( x 0 > )` – replaced by `LogicalExpression` in Spetember 2020
+- `Expression`, e.g. `( x 0 > )` – replaced by `LogicalExpression` in September 2020
 
 ## Type casting
 
