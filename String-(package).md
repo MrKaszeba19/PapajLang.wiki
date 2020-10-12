@@ -22,6 +22,7 @@ String.cutLeft | STR1 NUM1 function | String | Return a string that has cut the 
 String.cutRight | STR1 NUM1 function | String | Return a string that has cut the last N1 chars of S1 string | [0.5.1](Khaf)
 String.dechar | STR1 STR2 function | String | Removes all chars of S2 from a string S1 | [0.4.3](Tet)
 String.despace | STR1 function | String | Eliminates space chars | [0.4.3](Tet)
+String.eval | STR1 function | none &ast; | Runs a string like it was a PS script | [0.5.1](Khaf)
 String.getAt | STR1 NUM1 function | Char = String(1) | Get the N1-th character of S1 | [0.5.1](Khaf)
 String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars. It is useful when having Pascal string mode on | [0.4.3](Tet)
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right | [0.4.3](Tet)
@@ -41,7 +42,6 @@ String.remove | STR1 STR2 function | String | Removes the first occurence a subs
 String.remove | STR1 NUM1 NUM2 function | String | Removes a substring from a string S1, starting in N1 and being N2 chars long | [0.4.3](Tet)
 String.replace | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced | [0.4.3](Tet)
 String.right | STR1 NUM1 function | String | Extracts a substring from a string S1 of the last N1 letters | [0.4.3](Tet)
-String.run | STR1 function | none &ast; | Runs a string like it was a PS script | [0.4.3](Tet)
 String.setAt | STR1 NUM1 CHR1 function | String | Return a string that has a C1 char inserted into a S1 string in the position of N1 | [0.5.1](Khaf)
 String.split | STR1 function | set of String | Splits a string according to space chars | [0.4.3](Tet)
 String.splitBy | STR1 STR2 function | set of String | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char) | [0.4.3](Tet)
@@ -54,6 +54,13 @@ String.trimRight | STR1 function | String | Eliminates whitespace on the right s
 String.uplower | STR1 function | String | Converts all uppercase letters to lowercase and makes first char uppercase | [0.5.1](Khaf)
 String.upper | STR1 function | String | Converts all lowercase letters to uppercase | [0.5.1](Khaf)
 String.value | STR1 function | Number/String | Converts to a number (if possible) | [0.4.3](Tet)
+
+&ast; – except for anything the script returns
+
+## Obsolete functions
+Package Function | Syntax | Output type | Purpose | Since | Latest supported version
+---------------- | ------ | ----------- | ------- | ----- | ------------------------
+String.run | STR1 function | none &ast; | Runs a string like it was a PS script | [0.4.3](Tet) | [0.5.0](Yod).2 
 
 &ast; – except for anything the script returns
 
