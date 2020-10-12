@@ -41,6 +41,8 @@
     * `cbrt`
 - for-loops
     * `for ( item : Array ) { }`
+- Syntax changes
+    * `String.run` -> `String.eval`
 - New variable engine with scopes
 - Global variables
 - Fix the bugs and faults
