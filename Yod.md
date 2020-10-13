@@ -22,7 +22,7 @@
 - You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v050-yod).
 
 ## List of changes
-### base – version 0.5.0.0
+### Base – version 0.5.0.0
 - new random functions – `rand` and `random`
 - [Math](Math) functions of probability distribution: CDF, PDF/PMF, random numbers generator. Distributions: normal, standard normal, binomial, exponential, geometrical, Poisson
 - [Math](Math) functions: arcsin, arccos, arctan, arccot
