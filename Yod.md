@@ -55,12 +55,15 @@
     * `belongs`
     * `reduceMode`
 
-### Updates of August 25 – version 0.5.0.1
+### Update #1 of August 25 – version 0.5.0.1
 - fix `installREPL.sh` scripts
 - fix `checkParentheses()` function
 
-### Updates of October 1 – version 0.5.0.2
+### Update #2 of October 1 – version 0.5.0.2
 - fix `elif` bug and some other minor ones
+
+### Update #3 of October 13 – version 0.5.0.3
+- fix empty string bug
 
 
 
