@@ -26,6 +26,7 @@ String.eval | STR1 function | none &ast; | Runs a string like it was a PS script
 String.getAt | STR1 NUM1 function | Char = String(1) | Get the N1-th character of S1 | [0.5.1](Khaf)
 String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars. It is useful when having Pascal string mode on | [0.4.3](Tet)
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right | [0.4.3](Tet)
+String.join | STR1 STR2 function | String | Concatenates two strings (`String.concat` alias) | [0.5.1](Khaf)
 String.left | STR1 NUM1 function | String | Extracts a substring from a string S1 of the first N1 letters | [0.4.3](Tet)
 String.length | STR1 function | Number | Gets string length | [0.4.3](Tet)
 String.lower | STR1 function | String | Converts all uppercase letters to lowercase | [0.5.1](Khaf)
@@ -43,8 +44,9 @@ String.remove | STR1 NUM1 NUM2 function | String | Removes a substring from a st
 String.replace | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced | [0.4.3](Tet)
 String.right | STR1 NUM1 function | String | Extracts a substring from a string S1 of the last N1 letters | [0.4.3](Tet)
 String.setAt | STR1 NUM1 CHR1 function | String | Return a string that has a C1 char inserted into a S1 string in the position of N1 | [0.5.1](Khaf)
-String.split | STR1 function | set of String | Splits a string according to space chars | [0.4.3](Tet)
+String.split | STR1 NUM1 function | set(2) of String | Splits a string S1 to two parts, where the latter parts starts with N1-th char | [0.5.1](Char)
 String.splitBy | STR1 STR2 function | set of String | Splits a string S1 according to a char of S2 (and a space char too, S2 must be a single char) | [0.4.3](Tet)
+String.splitBySpace | STR1 function | set of String | Splits a string according to space chars | [0.5.1](Khaf)
 String.strPos | STR1 STR2 function | Number | Returns an index of the first occurence of a substring S2 in a string S1 | [0.4.3](Tet)
 String.substring | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1, starting in N1 and being N2 chars long | [0.4.3](Tet)
 String.system | STR1 function | none | Execute a command being included in S1 | [0.4.3](Tet)
@@ -60,7 +62,8 @@ String.value | STR1 function | Number/String | Converts to a number (if possible
 ## Obsolete functions
 Package Function | Syntax | Output type | Purpose | Since | Latest supported version
 ---------------- | ------ | ----------- | ------- | ----- | ------------------------
-String.run | STR1 function | none &ast; | Runs a string like it was a PS script | [0.4.3](Tet) | [0.5.0](Yod)
+String.run | STR1 function | none &ast; | Runs a string like it was a PS script (*replaced by* `String.eval`) | [0.4.3](Tet) | [0.5.0](Yod)
+String.split | STR1 function | set of String | Splits a string according to space chars (*replaced by* `String.splitBySpace`) | [0.4.3](Tet) | [0.5.0](Yod)
 
 &ast; – except for anything the script returns
 
