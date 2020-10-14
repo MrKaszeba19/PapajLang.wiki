@@ -60,7 +60,7 @@ String.value | STR1 function | Number/String | Converts to a number (if possible
 ## Obsolete functions
 Package Function | Syntax | Output type | Purpose | Since | Latest supported version
 ---------------- | ------ | ----------- | ------- | ----- | ------------------------
-String.run | STR1 function | none &ast; | Runs a string like it was a PS script | [0.4.3](Tet) | [0.5.0](Yod).2 
+String.run | STR1 function | none &ast; | Runs a string like it was a PS script | [0.4.3](Tet) | [0.5.0](Yod)
 
 &ast; – except for anything the script returns
 
