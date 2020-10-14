@@ -50,19 +50,16 @@
 - Directive `@stringmode` and `@stringstart`
 - Strings are zero-based default (i.e. the first char has index of 0)
 - Strings are C-like evaluated with `\` ASCII escape codes by default
+- `mod` and `div` for larger and real numbers
+- fix `trunc` and `round` problems
+- fix `Math.isInteger`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
 - [Array](Array-(package)) package functions like
     * `splitByCount`
     * `weaveCut`
-- Zero-based strings and C-like strings' evaluation by default
-- String evaluation modes
 - Negative index of a table/string as its tail
-- Regular expressions
 - Date/Time management
-- Dataframes
-- File management
 - More functions for [Math](Math) package
-- Complex numbers
 
