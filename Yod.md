@@ -18,7 +18,7 @@
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Yod** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v050-stable).
+- You can download the binaries/executables of **Yod** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v050-update3).
 - You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v050-yod).
 
 ## List of changes
