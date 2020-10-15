@@ -34,6 +34,7 @@
     * `cutLeft`, `cutRight`, `cutBothSides`
     * `upper`, `lower`, `uplower`
     * `getAt`, `setAt`, `compare`
+    * `join` (alias for `concat`)
 - [Vanilla](Vanilla) functions:
     * `frontrem`
 - [Math](Math) functions:
