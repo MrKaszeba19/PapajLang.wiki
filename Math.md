@@ -4,6 +4,8 @@
 
 **Note**: If you do not want to type `Math.` every time, just type `@use(Math)` before. However, if you want to stop using the package, type `@unuse(Math)`.
 
+### Current functions
+
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.PI | (*no args*) function | Number | π (pi) number, π ≈ 3.1415926535897 | [0.4.3](Tet)
@@ -52,7 +54,8 @@ Math.isEven | NUM1 function | Boolean | checks if a number is even | [0.4.3](Tet
 Math.isOdd | NUM1 function | Boolean | checks if a number is odd | [0.4.3](Tet)
 Math.isInteger | NUM1 function | Boolean | checks if a number is integer | [0.4.3](Tet)
 Math.isNatural | NUM1 function | Boolean | checks if a number is natural (non-negative integer) | [0.5.1](Khaf)
-Math.Gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.4.3](Tet)
+Math.gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.4.3](Tet)
+Math.gammaln | NUM1 function | Number | Returns a natural logarithm of [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.4.3](Tet)
 Math.distNormStd | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.4.3](Tet)
 Math.funcNormStd | NUM1 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
 Math.randomNormStd | (*no args*) function | Number | Generate a random number using standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
@@ -77,3 +80,9 @@ Math.distPoisson | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wiki
 Math.funcPoisson | NUM1 NUM2 function | Number | Returns a [PMF](https://en.wikipedia.org/wiki/Probability_mass_function) (i.e. P(X = NUM1)) of Poisson distribution (λ = NUM2) | [0.5.0](Yod)
 Math.randomPoisson | NUM1 function | Number | Generate a random number using Poisson distribution (λ = NUM1) | [0.5.0](Yod)
 Math.genPoisson | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Poisson distribution (λ = NUM2) | [0.5.0](Yod)
+
+### Obsolete functions
+
+Package Function | Syntax | Output type | Purpose | Since | Latest version
+---------------- | ------ | ----------- | ------- | ----- | --------------
+Math.Gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.4.3](Tet) | [0.5.0](Yod)
