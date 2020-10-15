@@ -39,6 +39,9 @@
 - [Math](Math) functions:
     * `isNatural`
     * `cbrt`
+    * `log2` / `lbin`
+    * `log10` / `ldec`
+    * `log16` / `lhex`
 - for-loops
     * `for ( item : Array ) { }`
 - Syntax changes
@@ -53,6 +56,7 @@
 - `mod` and `div` for larger and real numbers
 - fix `trunc` and `round` problems
 - fix `Math.isInteger`
+- fix conflicts between Array and String functions with common names (e.g. `Array.split` vs `String.split`)
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
