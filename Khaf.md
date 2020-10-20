@@ -43,6 +43,8 @@
     * `log2` / `lbin`
     * `log10` / `ldec`
     * `log16` / `lhex`
+    * `gamma`, `gammaln`
+    * Gamma distribution functions – `funcGamma`, `distGamma`, `randomGamma`, `genGamma`
 - for-loops
     * `for ( item : Array ) { }`
 - Syntax changes
