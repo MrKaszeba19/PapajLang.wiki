@@ -60,6 +60,9 @@
 - fix `trunc` and `round` problems
 - fix `Math.isInteger`
 - fix conflicts between Array and String functions with common names (e.g. `Array.split` vs `String.split`)
+- fix ftrunc for small integers
+- fix rounding numbers (to make it mathematically correct)
+- fix `cmod` and `cdiv`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
