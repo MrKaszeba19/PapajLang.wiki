@@ -85,10 +85,18 @@ Math.distPoisson | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wiki
 Math.funcPoisson | NUM1 NUM2 function | Number | Returns a [PMF](https://en.wikipedia.org/wiki/Probability_mass_function) (i.e. P(X = NUM1)) of Poisson distribution (λ = NUM2) | [0.5.0](Yod)
 Math.randomPoisson | NUM1 function | Number | Generate a random number using Poisson distribution (λ = NUM1) | [0.5.0](Yod)
 Math.genPoisson | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Poisson distribution (λ = NUM2) | [0.5.0](Yod)
-Math.distGamma | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of gamma distribution (α = k = NUM2, β = 1/θ = NUM3) | [0.5.1](Khaf)
-Math.funcGamma | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of gamma distribution (α = k = NUM2, β = 1/θ = NUM3) | [0.5.1](Khaf)
-Math.randomGamma | NUM1 NUM2 function | Number | Generate a random number using gamma distribution (α = k = NUM1, β = 1/θ = NUM2) | [0.5.1](Khaf)
-Math.genGamma | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using gamma distribution (α = k = NUM2, β = 1/θ = NUM3) | [0.5.1](Khaf)
+Math.distGamma | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of the shape-rate gamma distribution (α = k = NUM2, β = 1/θ = NUM3) | [0.5.1](Khaf)
+Math.funcGamma | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of the shape-rate gamma distribution (α = k = NUM2, β = 1/θ = NUM3) | [0.5.1](Khaf)
+Math.randomGamma | NUM1 NUM2 function | Number | Generate a random number using the shape-rate gamma distribution (α = k = NUM1, β = 1/θ = NUM2) | [0.5.1](Khaf)
+Math.genGamma | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using the shape-rate gamma distribution (α = k = NUM2, β = 1/θ = NUM3) | [0.5.1](Khaf)
+Math.distChiSq | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of chi-squared distribution (ν = NUM2) | [0.5.1](Khaf)
+Math.funcChiSq | NUM1 NUM2 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of chi-squared distribution (ν = NUM2) | [0.5.1](Khaf)
+Math.randomChiSq | NUM1 function | Number | Generate a random number using chi-squared distribution (ν = NUM1) | [0.5.1](Khaf)
+Math.genChiSq | NUM1 NUM2 function | set of Number | Generate N1 random numbers using chi-squared distribution (ν = NUM2) | [0.5.1](Khaf)
+Math.distErlang | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of the shape-rate Erlang distribution (α = k = NUM2, β = λ = NUM3) | [0.5.1](Khaf)
+Math.funcErlang | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of the shape-rate Erlang distribution (α = k = NUM2, β = λ = NUM3) | [0.5.1](Khaf)
+Math.randomErlang | NUM1 NUM2 function | Number | Generate a random number using the shape-rate Erlang distribution (α = k = NUM1, β = λ = NUM2) | [0.5.1](Khaf)
+Math.genErlang | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using the shape-rate Erlang distribution (α = k = NUM2, β = λ = NUM3) | [0.5.1](Khaf)
 
 ### Obsolete functions
 
