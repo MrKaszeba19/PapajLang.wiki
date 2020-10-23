@@ -45,6 +45,8 @@
     * `log16` / `lhex`
     * `gamma`, `gammaln`
     * Gamma distribution functions – `funcGamma`, `distGamma`, `randomGamma`, `genGamma`
+    * Chi-squared distribution functions – `funcChiSq`, `distChiSq`, `randomChiSq`, `genChiSq`
+    * Erlang distribution functions – `funcErlang`, `distErlang`, `randomErlang`, `genErlang`
 - for-loops
     * `for ( item : Array ) { }`
 - Syntax changes
