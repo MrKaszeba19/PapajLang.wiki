@@ -27,7 +27,7 @@ See the functions for arrays in the [Array](Array-(package)) package.
 **Planned for the future**
 - `Object`
 - `File`
-- `Dataframe`
+- `Datetime`
 - `Timestamp`
 - `Date`
 - `Time`
