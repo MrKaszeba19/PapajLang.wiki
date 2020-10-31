@@ -97,6 +97,10 @@ Math.distErlang | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.
 Math.funcErlang | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of the shape-rate Erlang distribution (α = k = NUM2, β = λ = NUM3) | [0.5.1](Khaf)
 Math.randomErlang | NUM1 NUM2 function | Number | Generate a random number using the shape-rate Erlang distribution (α = k = NUM1, β = λ = NUM2) | [0.5.1](Khaf)
 Math.genErlang | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using the shape-rate Erlang distribution (α = k = NUM2, β = λ = NUM3) | [0.5.1](Khaf)
+Math.distT | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
+Math.funcT | NUM1 NUM2 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
+Math.randomT | NUM1 function | Number | Generate a random number using Student's t-distribution (ν = NUM1) | [0.5.1](Khaf)
+Math.genT | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
 
 ### Obsolete functions
 
