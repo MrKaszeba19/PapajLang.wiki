@@ -47,6 +47,7 @@
     * Gamma distribution functions – `funcGamma`, `distGamma`, `randomGamma`, `genGamma`
     * Chi-squared distribution functions – `funcChiSq`, `distChiSq`, `randomChiSq`, `genChiSq`
     * Erlang distribution functions – `funcErlang`, `distErlang`, `randomErlang`, `genErlang`
+    * Student's T distribution functions – `funcT`, `distT`, `randomT`, `genT`
 - for-loops
     * `for ( item : Array ) { }`
 - Syntax changes
@@ -65,13 +66,18 @@
 - fix ftrunc for small integers
 - fix rounding numbers (to make it mathematically correct)
 - fix `cmod` and `cdiv`
+- optimize `Math.isPrime`
+- fix `Console.textColor` for Unix systems
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
 - [Array](Array-(package)) package functions like
     * `splitByCount`
     * `weaveCut`
+- `callWhile`, `callFor`, `callUntil`
 - Negative index of a table/string as its tail
+- new `Datetime` entity type
 - Date/Time management
 - More functions for [Math](Math) package
+- Student's T test
 
