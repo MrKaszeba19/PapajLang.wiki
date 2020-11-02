@@ -84,3 +84,4 @@ Array.setAt | ARR1 NUM1 ENT1 function | Array | Set E1 as N1-th element of A1 ar
 - `[ 1 1 10 seq ] 3 Array.left` returns `[ 1 2 3 ]`
 - `[ 1 1 10 seq ] 4 Array.right` returns `[ 7 8 9 10 ]`
 - `[ 1 1 10 seq ] 3 4 Array.subarray` returns `[ 4 5 6 7 ]`
+- `[ 1 1 10 seq ] 3 Array.crushBy` returns `[ 1 2 3 ] [ 4 5 6 ] [ 7 8 9 ] [ 10 ]`
