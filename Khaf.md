@@ -30,6 +30,8 @@
     * `join`
     * `split`, `splitByExpression`
     * `weave`, `unweave`
+    * `crushBy`
+    * `insertAt`
 - [String](String-(package)) functions: 
     * `cutLeft`, `cutRight`, `cutBothSides`
     * `upper`, `lower`, `uplower`
@@ -68,16 +70,14 @@
 - fix `cmod` and `cdiv`
 - optimize `Math.isPrime`
 - fix `Console.textColor` for Unix systems
+- Unify behavior of `Array.setAt` and `String.setAt` – the new function of `Array.insertAt` was created as the equivalent of the previous version of `Array.setAt`
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
-- [Array](Array-(package)) package functions like
-    * `splitByCount`
-    * `weaveCut`
 - `callWhile`, `callFor`, `callUntil`
 - Negative index of a table/string as its tail
 - new `Datetime` entity type
 - Date/Time management
 - More functions for [Math](Math) package
-- Student's T test
+- Student's T test (maybe)
 
