@@ -73,8 +73,8 @@ Array.setAt | ARR1 NUM1 ENT1 function | Array | Set E1 as N1-th element of A1 ar
 - `[ 1 1 10 seq ] Array.reduceSum` also returns `55`
 - `[ 1 1 10 seq ] Array.reduceProduct` also returns `3628800`
 - `[ 1 1 10 seq ] function { 2 ^ } Array.map` returns `[ 1 4 9 16 25 36 49 64 81 100 ]`, that is the array of items squared
-- `[ 1 1 10 seq ] fun{ >x  if (  [ 3 4 5 6 ] $x Array.belongs ) TRUE else FALSE } Array.map` returns `[ FALSE FALSE TRUE TRUE TRUE TRUE FALSE FALSE FALSE FALSE ]
-`, that is an array where TRUE means that the value belongs to a set and FALSE means the opposite
+- `[ 1 1 10 seq ] fun{ >x  if (  [ 3 4 5 6 ] $x Array.belongs ) TRUE else FALSE } Array.map` returns `[ FALSE FALSE TRUE TRUE TRUE TRUE FALSE FALSE FALSE FALSE ]`, that is an array where TRUE means that the value belongs to a set and FALSE means the opposite
+- `[ 1 1 10 seq ] ( >x [ 3 1 6 seq ] $x Array.belongs ) Array.filter` returns `[ 3 4 5 6 ]`, that is all elements of `[1..10]` that belong to a set of `[3..6]`
 - `[ 1 2 3 10 ] [ 5 6 7 ] Array.join` returns `[ 1 2 3 10 5 6 7 ]`  
 - `[ 1 2 3 10 5 6 7 ] 4 Array.split` returns `[ 1 2 3 10 ]` and `[ 5 6 7 ]` 
 - `[ -2 -1 0 1 2 ] ( 0 >= ) Array.filter` returns `[ 0 1 2 ]`
