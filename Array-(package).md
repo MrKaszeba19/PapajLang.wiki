@@ -6,14 +6,18 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 **Note**: 
 - If you do not want to type `Array.` every time, just type `@use(Array)` before. However, if you want to stop using the package, type `@unuse(Array)`.
-- The arrays are indexed starting from 0, i.e. 0th element of Array means the "real-life" first one.
+- The arrays are indexed starting from 0 by default, i.e. 0th element of Array means the "real-life" first one.
+
+### Currently supported functions
 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Array.crush | ARR1 function | set of Entity | split an array to entities (with preserving the array) | [0.5.1](Khaf)
+Array.crushBy | ARR1 NUM1 function | set of Array | split an array to subarrays of N1 size (with preserving the main array) | [0.5.1](Khaf)
 Array.destroy | ARR1 function | set of Entity | remove the array and return its entities | [0.5.1](Khaf)
 Array.getAt | ARR1 NUM1 function | Entity | get N1-th element from A1 array | [0.4.3](Tet)
-Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array | [0.4.3](Tet)
+Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array (with preserving the previous state) | [0.5.1](Khaf)
+Array.insertAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array (with overwriting that array) | [0.5.1](Khaf)
 Array.push | ARR1 ENT1 function | Array | add E1 to A1 array as the last element | [0.4.3](Tet)
 Array.pop | ARR1 function | Entity | remove and return the last element of A1 array | [0.4.3](Tet)
 Array.pushAt | ARR1 NUM1 ENT1 function | Array | add E1 to A1 array as the N1-th element | [0.4.3](Tet)
@@ -55,6 +59,12 @@ Array.cutRight | ARR1 NUM1 function | Array | Return an array that has cut the l
 Array.cutBothSides | ARR1 NUM1 NUM2 function | Array | Return an array that has cut the first N1 and the last N2 elements of A1 array | [0.5.1](Khaf)
 Array.between | ARR1 NUM1 NUM2 function | Array | Return an array that has A1 value from indexes between N1 and N2 | [0.5.1](Khaf)
 Array.subarray | ARR1 NUM1 NUM2 function | Array | Return a array that has N2 of A1's values, starting from N1 index | [0.5.1](Khaf)
+
+### Obsolete functions
+
+Package Function | Syntax | Output type | Purpose | Since | Last version
+---------------- | ------ | ----------- | ------- | ----- | ------------
+Array.setAt | ARR1 NUM1 ENT1 function | Array | Set E1 as N1-th element of A1 array (with overwriting that array). Replaced by `insertAt`. | [0.4.3](Tet) | [0.5.0](Yod)
 
 ## Examples
 - `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
