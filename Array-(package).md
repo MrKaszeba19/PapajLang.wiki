@@ -79,6 +79,7 @@ Array.subarray | ARR1 NUM1 NUM2 function | Array | Return a array that has N2 of
 ### Obsolete functions
 
 So far the only obsolete function is `insertAt`, that was officially included in [Leviathan](Leviathan) for 2 days, between 11/2/2020 and 11/4/2020.
+The following functions still exist, but their purpose changed slightly.
 
 Package Function | Syntax | Output type | Purpose | Since | Last version supported
 ---------------- | ------ | ----------- | ------- | ----- | ----------------------
