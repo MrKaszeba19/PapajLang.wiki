@@ -15,14 +15,30 @@ Package Function | Syntax | Output type | Purpose | Since
 Array.crush | ARR1 function | set of Entity | split an array to entities (with preserving the array) | [0.5.1](Khaf)
 Array.crushBy | ARR1 NUM1 function | set of Array | split an array to subarrays of N1 size (with preserving the main array) | [0.5.1](Khaf)
 Array.destroy | ARR1 function | set of Entity | remove the array and return its entities | [0.5.1](Khaf)
-Array.getAt | ARR1 NUM1 function | Entity | get N1-th element from A1 array | [0.4.3](Tet)
-Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array (with preserving the previous state) | [0.5.1](Khaf)
-Array.insertAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array (with overwriting that array) | [0.5.1](Khaf)
-Array.push | ARR1 ENT1 function | Array | add E1 to A1 array as the last element | [0.4.3](Tet)
-Array.pop | ARR1 function | Entity | remove and return the last element of A1 array | [0.4.3](Tet)
-Array.pushAt | ARR1 NUM1 ENT1 function | Array | add E1 to A1 array as the N1-th element | [0.4.3](Tet)
-Array.popAt | ARR1 NUM1 function | Entity | remove and return the N1-th element of A1 array | [0.4.3](Tet)
-Array.shift | ARR1 function | Entity | remove and return the first element of A1 array | [0.4.3](Tet)
+Array.getAt | ARR1 NUM1 function | Entity | get N1-th element from A1 array without removing it | [0.5.1](Khaf)
+Array.getAt! | ARR1 NUM1 function | Entity | get N1-th element from A1 array and pop it from the array | [0.5.1](Khaf)
+Array.getHead | ARR1 function | Entity | get the first element from A1 array without removing it | [0.5.1](Khaf)
+Array.getHead! | ARR1 function | Entity | get the first element from A1 array and pop it from the array | [0.5.1](Khaf)
+Array.getTail | ARR1 function | Entity | get the last element from A1 array without removing it | [0.5.1](Khaf)
+Array.getTail! | ARR1 function | Entity | get the last element from A1 array and pop it from the array | [0.5.1](Khaf)
+Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array and return the new array (preserving the previous state) | [0.5.1](Khaf)
+Array.setAt! | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array and return the new array (overwriting the previous state) | [0.5.1](Khaf)
+Array.setAt!! | ARR1 NUM1 ENT1 function | none | set E1 as N1-th element of A1 array (overwriting the previous state) | [0.5.1](Khaf)
+Array.push | ARR1 ENT1 function | Array | add E1 to A1 array as the last element and return the new array (preserving the previous state) | [0.5.1](Khaf)
+Array.push! | ARR1 ENT1 function | Array | add E1 to A1 array as the last element and return the new array (overwriting the previous state) | [0.5.1](Khaf)
+Array.push!! | ARR1 ENT1 function | none | add E1 to A1 array as the last element (overwriting the previous state) | [0.5.1](Khaf)
+Array.pop | ARR1 function | Array | remove the last element of A1 array and return the new array (preserving the previous state) | [0.5.1](Khaf)
+Array.pop! | ARR1 function | Array | remove the last element of A1 array and return the new array (overwriting the previous state) | [0.5.1](Khaf)
+Array.pop!! | ARR1 function | none | remove the last element of A1 array (overwriting the previous state) | [0.5.1](Khaf)
+Array.pushAt | ARR1 NUM1 ENT1 function | Array | add E1 to A1 array as the N1-th element and return the new array (preserving the previous state) | [0.5.1](Khaf)
+Array.pushAt! | ARR1 NUM1 ENT1 function | Array | add E1 to A1 array as the N1-th element and return the new array (overwriting the previous state) | [0.5.1](Khaf)
+Array.pushAt!! | ARR1 NUM1 ENT1 function | none | add E1 to A1 array as the N1-th element (overwriting the previous state) | [0.5.1](Khaf)
+Array.popAt | ARR1 NUM1 function | Array | remove the N1-th element of A1 array and return the new array (preserving the previous state) | [0.5.1](Khaf)
+Array.popAt! | ARR1 NUM1 function | Array | remove the N1-th element of A1 array and return the new array (overwriting the previous state) | [0.5.1](Khaf)
+Array.popAt!! | ARR1 NUM1 function | none | remove the N1-th element of A1 array (overwriting the previous state) | [0.5.1](Khaf)
+Array.shift | ARR1 function | Array | remove the first element of A1 array and return the new array (preserving the previous state) | [0.5.1](Khaf)
+Array.shift! | ARR1 function | Array | remove the first element of A1 array and return the new array (overwriting the previous state) | [0.5.1](Khaf)
+Array.shift!! | ARR1 function | none | remove the first element of A1 array (overwriting the previous state) | [0.5.1](Khaf)
 Array.length | ARR1 function | Number | Returns a length of A1 array | [0.4.3](Tet)
 Array.toJSString | ARR1 function | String | Returns an array string in a JS style (note: it works for other types too) | [0.5.0](Yod)
 Array.reduceSum | ARR1 function | Number | sum of the elements of A1 | [0.5.0](Yod)
@@ -62,9 +78,17 @@ Array.subarray | ARR1 NUM1 NUM2 function | Array | Return a array that has N2 of
 
 ### Obsolete functions
 
-Package Function | Syntax | Output type | Purpose | Since | Last version
----------------- | ------ | ----------- | ------- | ----- | ------------
-Array.setAt | ARR1 NUM1 ENT1 function | Array | Set E1 as N1-th element of A1 array (with overwriting that array). Replaced by `insertAt`. | [0.4.3](Tet) | [0.5.0](Yod)
+So far the only obsolete function is `insertAt`, that was officially included in [Leviathan](Leviathan) for 2 days, between 11/2/2020 and 11/4/2020.
+
+Package Function | Syntax | Output type | Purpose | Since | Last version supported
+---------------- | ------ | ----------- | ------- | ----- | ----------------------
+Array.getAt | ARR1 NUM1 function | Entity | get N1-th element from A1 array | [0.4.3](Tet) | [0.5.0](Yod)
+Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array and return the new array (overwriting the previous state) | [0.4.3](Tet) | [0.5.0](Yod)
+Array.push | ARR1 ENT1 function | Array | add E1 to A1 array as the last element | [0.4.3](Tet) | [0.5.0](Yod)
+Array.pop | ARR1 function | Entity | remove and return the last element of A1 array | [0.4.3](Tet) | [0.5.0](Yod)
+Array.pushAt | ARR1 NUM1 ENT1 function | Array | add E1 to A1 array as the N1-th element | [0.4.3](Tet) | [0.5.0](Yod)
+Array.popAt | ARR1 NUM1 function | Entity | remove and return the N1-th element of A1 array | [0.4.3](Tet) | [0.5.0](Yod)
+Array.shift | ARR1 function | Entity | remove and return the first element of A1 array | [0.4.3](Tet) | [0.5.0](Yod)
 
 ## Examples
 - `[ 1 1 10 seq ] fun{ + } 0 Array.reduce` returns `55` (as it is sum of numbers from 1 to 10)
