@@ -167,6 +167,7 @@ scan toNumber -> n
 
 ```javascript
 // sorting a user-defined array
+// without double exclamation at push, making it return the new array that was later assigned to a variable
 @use(Array)
 @use(String)
 "Set array length: " print
@@ -175,7 +176,24 @@ scan toNumber -> n
 1 -> i
 n times {
 	"Push the " i toString ". element: " 2 times concat print
-	T scan toNumber push rem
+	T scan toNumber push -> T
+	i ++ -> i
+}
+T sortNumbers println
+```
+
+```javascript
+// sorting a user-defined array
+// wit double exclamation at push, making it act like a procedure
+@use(Array)
+@use(String)
+"Set array length: " print
+scan toNumber -> n
+[] -> T
+1 -> i
+n times {
+	"Push the " i toString ". element: " 2 times concat print
+	T scan toNumber push!!
 	i ++ -> i
 }
 T sortNumbers println
