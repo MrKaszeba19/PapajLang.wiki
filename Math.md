@@ -15,6 +15,7 @@ Math.EM | (*no args*) function | Number | Euler-Mascheroni constant γ ≈ 0.577
 Math.choose | NUM1 NUM2 function | Number | Binomial coefficient; N1 = n, N2 = k | [0.4.3](Tet)
 Math.gcd | NUM1 NUM2 function | Number | Greatest Common Divisor | [0.4.3](Tet)
 Math.lcm | NUM1 NUM2 function | Number | Least Common Multiplier | [0.4.3](Tet)
+Math.sqr | NUM1 function | Number | Raise a number to the power of 2 | [0.5.1](Khaf)
 Math.log | NUM1 NUM2 function | Number | Logarithm of N1 to base N2 | [0.4.3](Tet)
 Math.lbin | NUM1 function | Number | Binary logarithm of N1 | [0.4.3](Tet)
 Math.log2 | NUM1 function | Number | Binary logarithm of N1 | [0.5.1](Khaf)
