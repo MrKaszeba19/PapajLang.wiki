@@ -167,7 +167,7 @@ scan toNumber -> n
 
 ```javascript
 // sorting a user-defined array
-// without double exclamation at push, making it return the new array that was later assigned to a variable
+// without double exclamation at push, making it return the new array that is later assigned to a variable
 @use(Array)
 @use(String)
 "Set array length: " print
