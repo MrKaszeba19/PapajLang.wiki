@@ -31,7 +31,7 @@
     * `split`, `splitByExpression`
     * `weave`, `unweave`
     * `crushBy`
-    * `insertAt`
+    * `getTail`, `getHead`
 - [String](String-(package)) functions: 
     * `cutLeft`, `cutRight`, `cutBothSides`
     * `upper`, `lower`, `uplower`
@@ -70,7 +70,8 @@
 - fix `cmod` and `cdiv`
 - optimize `Math.isPrime`
 - fix `Console.textColor` for Unix systems
-- Unify behavior of `Array.setAt` and `String.setAt` – the new function of `Array.insertAt` was created as the equivalent of the previous version of `Array.setAt`
+- Unify behavior of `Array.setAt` and `String.setAt`
+- Introduction of exclamations at Array functions of `setAt`, `getAt`, `push`, `pop`, `shift`, `getTail`, `getHead`, `pushAt`, `popAt` 
 
 ## The upcoming known features
 **Note**: The list is unofficial and may change over time
