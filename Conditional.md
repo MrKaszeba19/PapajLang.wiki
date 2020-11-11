@@ -11,12 +11,41 @@
 
 This type of conditionals was introduced on August 3, 2018 (first stable [RPN Calculator](RPN-Calculator) version – [0.4.1](Zain)), prior to the introduction of [variables](Variable). The last version that supported these conditionals was [0.4.3](Tet), as this type of conditional became rebuild with a slightly different syntax.
 
+**Examples:**
+- `$x 0 >= ? if { "this number is non-negative" println } else { "this number is negative" println }`
+
 ## Current conditionals
 
 This paragraph includes current conditionals' syntaxes, that were introduced along with the premiere of [RPN Calculator](RPN-Calculator) [0.5.0](Yod)
 
-### Old style conditionals
+### The old-style conditional
+**Syntax:** `B1 ? if: I1 else: I2`
+The question mark checks if an expression B1 is true or its numerical value is equal to 0.
+The `if:` launches the next instruction only when the recent ?-check was successful.
+The `else:` launches the next instruction only when the recent ?-check was unsuccessful.
 
-### C-like conditionals
+*This style of conditionals is not made in a RPN philosophy, but it remains as an alternative. You can use the RPN-like functions of callIf and callUnless instead*
+
+### The C-like conditional
+The `if` checks the conditional expression and launches the next instruction only when the check is successful.
+The `else` launches the next instruction only when the recent condition check was unsuccesful.
+The `elif` checks the conditional expression (just like `if`) if a check of the previous one was not successful.
+
+**Syntaxes:**
+- `if ( B1 ) I1` 
+- `if ( B1 ) I1 else I2`
+- `if ( B1 ) I1 elif ( B2 ) I2`
+- `if ( B1 ) I1 elif ( B2 ) I2 else I3`
+- `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... else IN`
+- `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... elif ( BN ) IN`
+
+### Post-fix conditionals
+
+**Syntaxes:**
+- `condition { block_of instructions } callIf`
+- `condition { block_of instructions } callUnless`
+- `{ block_of instructions } condition callIf`
+- `{ block_of instructions } condition callUnless`
+
 
 ## Examples
