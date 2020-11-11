@@ -1,0 +1,1 @@
+**Conditional** is a syntax feature of PapajScript, that allows executing various options depending on a condition.
