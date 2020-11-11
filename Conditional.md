@@ -49,3 +49,12 @@ The `elif` checks the conditional expression (just like `if`) if a check of the 
 
 
 ## Examples
+
+- `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
+- `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
+- `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
+- `if ( scan toNumber 2 mod ) { "This number is even." println } else { "This number is odd." println }`
+- `if ( scan toNumber 5 > ) { "This number is greater than 5" println }`
+- `if ( scan toNumber 5 <= not ) { "This number is greater than 5" println }`
+- `if ( scan toNumber 10 mod ) 1 else 0`
+- `if ( x 1 = ) { "X is equal to 1" println } elif ( x 2 = ) { "X is equal to 2" println } else { "X is neither equal to 1 nor equal to 2" println }`
