@@ -56,6 +56,9 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 | rand | (*no args*) function | Number | Return a random real from a range [0; 1)
 
 ### Conditionals and loops
+
+More about conditionals [here](Conditional)
+
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
 callIf | BOO1 FUN1 function | none | Calls a function FUN1 whether FOO1 = `TRUE`
