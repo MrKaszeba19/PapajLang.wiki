@@ -1,1 +1,1 @@
-**Conditional** is a syntax feature of [PapajScript](PapajScript), that allows executing various options depending on a condition.
+**Conditional** is a syntax feature of [PapajScript](PapajScript), that allows executing various options depending on a condition. The first conditionals were introduced on August 3, 2018 and the first stable version of [RPN Calculator](RPN-Calculator) that had contidionals was [0.4.1](Zain).
