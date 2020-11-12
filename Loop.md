@@ -23,3 +23,9 @@ for-each-loop | `for ( E1 : A1 ) I1` | For each element E1 from array A1 do I1 |
 
 ### Examples
 
+- `10 times { 100 random }` which generates 10 numbers from a range [0..99] (note: we must know the exact amount of iterations here)
+- `1 >i while ( i 10 <= ) { 100 random i ++ >i }` which also generates 10 numbers from a range [0..99]
+- `1 >i do { 100 random i ++ >i } while ( i 10 <= )` which also generates 10 numbers from a range [0..99]
+- `1 >i do { 100 random i ++ >i } until ( i 10 > )` which also generates 10 numbers from a range [0..99]
+- `for ( 1 >i ; i 10 <= ; i ++ >i ) { 100 random }` which also generates 10 numbers from a range [0..99]
+- `for ( item : [ 1 1 10 seq ] ) { i println }` prints a sequence from 1 to 10
