@@ -19,7 +19,8 @@ More explanation [here](Function).
 - `Array`, e.g. `[]`, `[ 2 1 3 7 ]`, `[ 10 times rand ]`  
 More explanation [here](Array-(type)).  
 See the functions for arrays in the [Array](Array-(package)) package.
-- `[LogicalExpression](LogicalExpression).`, e.g. `( x 0 > )`
+- `LogicalExpression`, e.g. `( x 0 > )`  
+More explanation [here](LogicalExpression).
 
 **Quasi-types:**
 - `InstructionBlock`, e.g. `{ x 2 ^ 2 / }`
