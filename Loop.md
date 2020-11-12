@@ -1,0 +1,1 @@
+**Loop** is a syntax structure of [PapajScript](PapajScript), that allows executing an instruction (or a set of them) multiple times. The first loops were introduced on August 3, 2018
