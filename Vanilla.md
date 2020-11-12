@@ -57,7 +57,7 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 
 ### Conditionals and loops
 
-More about conditionals [here](Conditional)
+More about conditionals [here](Conditional).  
 More about loops [here](Loop)
 
 Package Function | Syntax | Output type | Purpose
