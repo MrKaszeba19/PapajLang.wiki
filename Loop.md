@@ -21,7 +21,10 @@ do-until-loop | `do I1 until ( B1 ) ` | Repeat doing I1 until B1 is true | [0.5.
 for-loop | `for ( I1 ; B1 ; I2 ) I3` | Start a loop with I1 and while B1 is true, do I3 and then I2 | [0.5.0](Yod)
 for-each-loop | `for ( E1 : A1 ) I1` | For each element E1 from array A1 do I1 | [0.5.1](Khaf)
 
-### Examples
+**Notes**
+- A `for-each-loop` may overwrite array items' values when assigning
+
+## Examples
 
 - `10 times { 100 random }` which generates 10 numbers from a range [0..99] (note: we must know the exact amount of iterations here)
 - `1 >i while ( i 10 <= ) { 100 random i ++ >i }` which also generates 10 numbers from a range [0..99]
@@ -32,6 +35,12 @@ for-each-loop | `for ( E1 : A1 ) I1` | For each element E1 from array A1 do I1 |
 
 ```javascript
 for ( 1 -> i ; i 5 <= ; i ++ -> i ) { 
+    i i * println
+} // print squares of numbers 1..5
+```
+
+```javascript
+for ( i : [ 1 1 5 seq ] ) { 
     i i * println
 } // print squares of numbers 1..5
 ```
