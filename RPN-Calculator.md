@@ -14,10 +14,10 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.1.0 | [Aleph](Aleph) | 11/24/2017 | Basic version – the first standalone FreePascal-written program | [Gen1](#gen1) | 287
 0.2.0 | [Bet](Bet) | 11/27/2017 | Improved computing power of integer values | [Gen1](#gen1) | 317 (+30)
 0.2.1 | [Gimel](Gimel) | 12/10/2017 | Unary operands | [Gen1](#gen1) | 460 (+143)
-0.3.0 | [Dalet](Dalet) | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, first [loops](Loop) stack operations | [Gen1](#gen1) | 582 (+122)
+0.3.0 | [Dalet](Dalet) | 01/12/2018 | Detect system language (GUI, Linux), fix of some bugs, first [loops](Loop) and stack operations | [Gen1](#gen1) | 582 (+122)
 0.3.1 | [Hey](Hey) | 01/24/2018 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | [Gen2](#gen2) | 880 (+298)
 0.4.0 | [Vav](Vav) | 04/26/2018 | Core improvements for console app, blocks of instructions, parsing script files, [string](String-(type)) and [numbers](Number) management, more stack commands and other various abilities *and more* | [Gen2](#gen2) | 2526 (+1646)
-0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, creating own [functions](Function), [REPL](RPN-REPL), [variables](Variable), more string functions | [Gen2](#gen2) | 3532 (+1006)
+0.4.1 | [Zain](Zain) | 11/08/2018 | Reconstruction and optimization, RPN logo, [conditionals](Conditional), creating own [functions](Function), [REPL](RPN-REPL), [variables](Variable), more string functions | [Gen2](#gen2) | 3532 (+1006)
 0.4.2 | [Chet](Chet) | 05/16/2019 | postfix calls, further code reconstruction | [Gen2](#gen2) | 3943 (+411)
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | [Gen2](#gen2) | 4811 (+868)
 **0.5.0** | **[Yod](Yod)** | 08/14/2020 | More packages, new Gen3 upgraded syntax, fix of some bugs and more | [Gen3](#gen3) | 6900 (+2089)
