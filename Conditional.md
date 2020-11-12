@@ -57,9 +57,18 @@ The `elif` checks the conditional expression (just like `if`) if a check of the 
 - `if ( scan toNumber 5 > ) { "This number is greater than 5" println }`
 - `if ( scan toNumber 5 <= not ) { "This number is greater than 5" println }`
 - `if ( scan toNumber 10 mod ) 1 else 0`
-- `if ( x 1 = ) { "X is equal to 1" println } elif ( x 2 = ) { "X is equal to 2" println } else { "X is neither equal to 1 nor equal to 2" println }`
 
-Old-style conditional
+```javascript
+if ( x 1 = ) { 
+    "X is equal to 1" println 
+} elif ( x 2 = ) { 
+    "X is equal to 2" println 
+} else { 
+    "X is neither equal to 1 nor equal to 2" println 
+}
+```
+
+**Old-style conditional**
 
 ```javascript
 function {
@@ -74,7 +83,22 @@ function {
 scan toNumber factorial
 ```
 
-C-like conditional
+**Post-fix conditional**
+
+```javascript
+function {
+    >n
+    n 0 = -> cond
+    $cond fun{ 1 } callIf
+    $cond fun{ 
+        n n -- factorial * 
+    } callUnless
+} -> factorial
+
+scan toNumber factorial
+```
+
+**C-like conditional**
 
 ```javascript
 function {
