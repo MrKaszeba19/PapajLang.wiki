@@ -65,6 +65,9 @@
 ### Update #3 of October 13 – version 0.5.0.3
 - fix empty string bug
 
-
+### Update #4 of December – version 0.5.0.4 (upcoming)
+- fix `cmod` and `cdiv` behavior
+- fix `genNorm` constraints
+- fix script args
 
 
