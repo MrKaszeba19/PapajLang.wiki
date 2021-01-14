@@ -55,17 +55,17 @@
     * `belongs`
     * `reduceMode`
 
-### Update #1 of August 25 – version 0.5.0.1
+### Update #1 of August 25, 2020 – version 0.5.0.1
 - fix `installREPL.sh` scripts
 - fix `checkParentheses()` function
 
-### Update #2 of October 1 – version 0.5.0.2
+### Update #2 of October 1, 2020 – version 0.5.0.2
 - fix `elif` bug and some other minor ones
 
-### Update #3 of October 13 – version 0.5.0.3
+### Update #3 of October 13, 2020 – version 0.5.0.3
 - fix empty string bug
 
-### Update #4 of December – version 0.5.0.4 (upcoming)
+### Update #4 of January 14, 2021 – version 0.5.0.4 
 - fix `cmod` and `cdiv` behavior
 - fix `genNorm` constraints
 
