@@ -21,6 +21,9 @@ More explanation [here](Array-(type)).
 See the functions for arrays in the [Array](Array-(package)) package.
 - `LogicalExpression`, e.g. `( x 0 > )`  
 More explanation [here](LogicalExpression).
+- `DateTime`, e.g. `"2005-04-02 21:37:00" Date.toDateTime`
+More explanation [here](DateTime).  
+See the functions for arrays in the [Date](Date) package.
 
 **Quasi-types:**
 - `InstructionBlock`, e.g. `{ x 2 ^ 2 / }`
@@ -28,10 +31,6 @@ More explanation [here](LogicalExpression).
 **Planned for the future**
 - `Object`
 - `File`
-- `Datetime`
-- `Timestamp`
-- `Date`
-- `Time`
 - `Dataframe`
 
 **Current unusable data types:**
