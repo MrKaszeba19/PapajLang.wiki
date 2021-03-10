@@ -22,7 +22,7 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.4.3 | [Tet](Tet) | 05/15/2020 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | [Gen2](#gen2) | 4811 (+868)
 **0.5.0** | **[Yod](Yod)** | 08/14/2020 | More packages, new Gen3 upgraded syntax, fix of some bugs and more | [Gen3](#gen3) | 6900 (+2089)
 0.5.1 | [Khaf](Khaf) | a few moments later | Array mapping and reducing, Date/time namagement, Mathematical utilities, eliminating bugs | [Gen3](#gen3) | TBA
-0.5.2 | Lamed | later | Objects, Dataframes, file management, rebuild of PS Environment | [Gen3](#gen3) | TBA
+0.5.2 | [Lamed](Lamed) | later | Objects, Dataframes, file management, rebuild of PS Environment | [Gen3](#gen3) | TBA
 X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | none | who cares
 
 ### Releases generations
