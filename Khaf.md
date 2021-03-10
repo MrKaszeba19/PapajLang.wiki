@@ -1,12 +1,12 @@
-**Khaf** (v.0.5.1) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced (probably in 2020). It is named after the eleventh letter of Hebrew alphabet – khaf (כ). 
+**Khaf** (v.0.5.1) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced (probably in March 2021). It is named after the eleventh letter of Hebrew alphabet – khaf (כ). 
 
 ## Details and features
 - Name: **Khaf**
 - Version Code: 0.5.1
 - Version Type: [Generation 3](RPN-Calculator#gen3) build
-- Release Date: *soon* (probably 2020)
+- Release Date: *soon* (probably March 2021)
 - Stable precedessor: [Yod](Yod) (v.0.5.0)
-- Stable successor: [Lamed](Lamed) (v.0.X.X)
+- Stable successor: [Lamed](Lamed) (v.0.5.2)
 - Language: FreePascal
 - Lines of code: probably more than 7,000
 - Number of functions: probably more than 350 + user-defined ones
@@ -72,13 +72,13 @@
 - fix `Console.textColor` for Unix systems
 - Unify behavior of `Array.setAt` and `String.setAt`
 - Introduction of exclamations at Array functions of `setAt`, `getAt`, `push`, `pop`, `shift`, `getTail`, `getHead`, `pushAt`, `popAt` 
+- New [DateTime](DateTime) entity type
+- Date/Time management – [Date](Date) package
+- More functions for [Math](Math) package
 
-## The upcoming known features
+## The features moved to the next stable version
 **Note**: The list is unofficial and may change over time
 - `callWhile`, `callFor`, `callUntil`
 - Negative index of a table/string as its tail
-- new `Datetime` entity type
-- Date/Time management
-- More functions for [Math](Math) package
 - Student's T test (maybe)
 
