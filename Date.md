@@ -47,3 +47,11 @@ Date.addMillisecond | DAT1 NUM1 function | DateTime | Add N1 to the millisecond 
 Date.isPM | DAT1 function | Boolean | Determine whether time part of D1 is PM (`true`) or AM (`false`) | [0.5.1](Khaf)
 Date.isLeapYear | NUM1 function | Boolean | Determine whether N1 value is a leap year value | [0.5.1](Khaf)
 Date.isInLeapYear | DAT1 function | Boolean | Determine if D1 is in a leap year | [0.5.1](Khaf)
+
+## Examples
+- `"2005-04-02 21:37:00" Date.toDateTime -> example`
+- `2147483647 Date.toDateTime`
+- `Date.now`, `Date.tomorrow`, `Date.today`, `Date.yesterday`
+- `2003 Date.isLeapYear` (returns `false`)
+- `$example Date.isInLeapYear` (returns `false`)
+- `today -7 Date.addDay` returns a day week ago
