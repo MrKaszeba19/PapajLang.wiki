@@ -54,4 +54,4 @@ Date.isInLeapYear | DAT1 function | Boolean | Determine if D1 is in a leap year 
 - `Date.now`, `Date.tomorrow`, `Date.today`, `Date.yesterday`
 - `2003 Date.isLeapYear` (returns `false`)
 - `$example Date.isInLeapYear` (returns `false`)
-- `today -7 Date.addDay` returns a day week ago
+- `Date.today -7 Date.addDay` returns a day week ago
