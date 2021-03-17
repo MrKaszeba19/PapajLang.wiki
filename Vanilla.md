@@ -221,10 +221,11 @@ newln | (*no args*) function | none | Start a new line
 - `ZSH` - use /bin/zsh shell
 
 *PACKAGE* – available packages:
-- `String` with string functions
-- `Math` with mathematical functions
-- `Array` with array functions 
-- `Console` with utilities for console-run scripts
+- `String` with string functions (see more [here](String-(package)))
+- `Math` with mathematical functions (see more [here](Math))
+- `Array` with array functions (see more [here](Array-(package)))
+- `Console` with utilities for console-run scripts (see more [here](Console))
+- 'Date' with utilities for datetime management (see more [here](Date))
 - `File` with file I/O functions (*coming soon*) 
 - `System` with system functions (*coming soon*)
 
