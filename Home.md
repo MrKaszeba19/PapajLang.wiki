@@ -10,7 +10,7 @@ The development version – [Leviathan](Leviathan)
 
 Find basic functions [here](https://github.com/RooiGevaar19/RPNCalculator/wiki/Vanilla).
 
-You can find the examples of PapajScript code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/rpn_console/scripts).
+You can find the examples of PapajScript code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/scripts).
 
 *This page is in construction. :)*
 
