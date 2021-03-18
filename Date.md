@@ -30,6 +30,8 @@ Date.getSecond | DAT1 function | Number | Get a second part of datetime as a num
 Date.getMillisecond | DAT1 function | Number | Get a millisecond part of datetime as a number | [0.5.1](Khaf)
 Date.getWeekDay | DAT1 function | Number | Get a day of the week part of datetime as a number | [0.5.1](Khaf)
 Date.getYearDay | DAT1 function | Number | Get a day of the year part of datetime as a number | [0.5.1](Khaf)
+Date.getMonthWeek | DAT1 function | Number | Get a week of the month part of datetime as a number | [0.5.1](Khaf)
+Date.getYearWeek | DAT1 function | Number | Get a week of the year part of datetime as a number | [0.5.1](Khaf)
 Date.setYear | DAT1 NUM1 function | DateTime | Set a year part of a datetime D1 using number N1 | [0.5.1](Khaf)
 Date.setMonth | DAT1 NUM1 function | DateTime | Set a month part of a datetime D1 using number N1 | [0.5.1](Khaf)
 Date.setDay | DAT1 NUM1 function | DateTime | Set a day part of a datetime D1 using number N1 | [0.5.1](Khaf)
@@ -47,6 +49,27 @@ Date.addMillisecond | DAT1 NUM1 function | DateTime | Add N1 to the millisecond 
 Date.isPM | DAT1 function | Boolean | Determine whether time part of D1 is PM (`true`) or AM (`false`) | [0.5.1](Khaf)
 Date.isLeapYear | NUM1 function | Boolean | Determine whether N1 value is a leap year value | [0.5.1](Khaf)
 Date.isInLeapYear | DAT1 function | Boolean | Determine if D1 is in a leap year | [0.5.1](Khaf)
+Date.unixEpoch | (*no args*) function | DateTime | get a datetime of [Unix epoch zero hour](https://en.wikipedia.org/wiki/Unix_time) – i.e. January 1, 1970, 12:00am | [0.5.1](Khaf)
+Date.diffYear | DAT1 DAT2 function | Number | Calculate a number of full years between two datetimes | [0.5.1](Khaf)
+Date.diffMonth | DAT1 DAT2 function | Number | Calculate a number of full weeks between two datetimes | [0.5.1](Khaf)
+Date.diffWeek | DAT1 DAT2 function | Number | Calculate a number of full months between two datetimes | [0.5.1](Khaf)
+Date.diffDay | DAT1 DAT2 function | Number | Calculate a number of full days between two datetimes | [0.5.1](Khaf)
+Date.diffHour | DAT1 DAT2 function | Number | Calculate a number of full hours between two datetimes | [0.5.1](Khaf)
+Date.diffMinute | DAT1 DAT2 function | Number | Calculate a number of full minutes between two datetimes | [0.5.1](Khaf)
+Date.diffSecond | DAT1 DAT2 function | Number | Calculate a number of full seconds between two datetimes | [0.5.1](Khaf)
+Date.diffMillisecond | DAT1 DAT2 function | Number | Calculate a number of full milliseconds between two datetimes | [0.5.1](Khaf)
+Date.spanYear | DAT1 DAT2 function | Number | Calculate an approximate number of years between two datetimes | [0.5.1](Khaf)
+Date.spanMonth | DAT1 DAT2 function | Number | Calculate an approximate number of months between two datetimes | [0.5.1](Khaf)
+Date.spanWeek | DAT1 DAT2 function | Number | Calculate an approximate number of weeks between two datetimes | [0.5.1](Khaf)
+Date.spanDay | DAT1 DAT2 function | Number | Calculate an approximate number of days between two datetimes | [0.5.1](Khaf)
+Date.spanHour | DAT1 DAT2 function | Number | Calculate an approximate number of hours between two datetimes | [0.5.1](Khaf)
+Date.spanMinute | DAT1 DAT2 function | Number | Calculate an approximate number of minutes between two datetimes | [0.5.1](Khaf)
+Date.spanSecond | DAT1 DAT2 function | Number | Calculate an approximate number of seconds between two datetimes | [0.5.1](Khaf)
+Date.spanMillisecond | DAT1 DAT2 function | Number | Calculate an approximate number of milliseconds between two datetimes | [0.5.1](Khaf)
+Date.format | DAT1 STR1 function | String | Return a string made of a datetime D1 formatted using S1 pattern. See more patterns [here](https://www.freepascal.org/docs-html/rtl/sysutils/formatchars.html) | [0.5.1](Khaf)
+Date.compare | DAT1 STR1 function | Number | Compare two datetimes. If D1 < D2, then return a negative number. If D1 > D2, then return a postitive number. If D1 = D2, then return 0. | [0.5.1](Khaf)
+Date.compareDate | DAT1 STR1 function | Number | Compare date parts of two datetimes. If D1 < D2, then return a negative number. If D1 > D2, then return a postitive number. If D1 = D2, then return 0. | [0.5.1](Khaf)
+Date.compareTime  | DAT1 STR1 function | Number | Compare time parts of two datetimes. If D1 < D2, then return a negative number. If D1 > D2, then return a postitive number. If D1 = D2, then return 0. | [0.5.1](Khaf)
 
 ## Examples
 - `"2005-04-02 21:37:00" Date.toDateTime -> example`
@@ -55,3 +78,6 @@ Date.isInLeapYear | DAT1 function | Boolean | Determine if D1 is in a leap year 
 - `2003 Date.isLeapYear` (returns `false`)
 - `$example Date.isInLeapYear` (returns `false`)
 - `Date.today -7 Date.addDay` returns a day week ago
+- Let's use the following as the example: `"1996-06-30" toDateTime -> s  "2017-11-13" toDateTime -> t`
+    * `$t $s diffYear` returns `21` as 21 full years are between two dates
+    * `$t $s spanYear` returns `21.3716632443531829` as approximately 21.3716632443531829 years are between two dates
