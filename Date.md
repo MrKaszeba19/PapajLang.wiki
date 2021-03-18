@@ -66,7 +66,7 @@ Date.spanHour | DAT1 DAT2 function | Number | Calculate an approximate number of
 Date.spanMinute | DAT1 DAT2 function | Number | Calculate an approximate number of minutes between two datetimes | [0.5.1](Khaf)
 Date.spanSecond | DAT1 DAT2 function | Number | Calculate an approximate number of seconds between two datetimes | [0.5.1](Khaf)
 Date.spanMillisecond | DAT1 DAT2 function | Number | Calculate an approximate number of milliseconds between two datetimes | [0.5.1](Khaf)
-Date.format | DAT1 STR1 function | String | Return a string made of a datetime D1 formatted using S1 pattern. See more patterns [here](https://www.freepascal.org/docs-html/rtl/sysutils/formatchars.html) | [0.5.1](Khaf)
+Date.format | DAT1 STR1 function | String | Return a string made of a datetime D1 formatted using S1 pattern. See available patterns [here](https://www.freepascal.org/docs-html/rtl/sysutils/formatchars.html) | [0.5.1](Khaf)
 Date.compare | DAT1 STR1 function | Number | Compare two datetimes. If D1 < D2, then return a negative number. If D1 > D2, then return a postitive number. If D1 = D2, then return 0. | [0.5.1](Khaf)
 Date.compareDate | DAT1 STR1 function | Number | Compare date parts of two datetimes. If D1 < D2, then return a negative number. If D1 > D2, then return a postitive number. If D1 = D2, then return 0. | [0.5.1](Khaf)
 Date.compareTime  | DAT1 STR1 function | Number | Compare time parts of two datetimes. If D1 < D2, then return a negative number. If D1 > D2, then return a postitive number. If D1 = D2, then return 0. | [0.5.1](Khaf)
@@ -81,3 +81,6 @@ Date.compareTime  | DAT1 STR1 function | Number | Compare time parts of two date
 - Let's use the following as the example: `"1996-06-30" toDateTime -> s  "2017-11-13" toDateTime -> t`
     * `$t $s diffYear` returns `21` as 21 full years are between two dates
     * `$t $s spanYear` returns `21.3716632443531829` as approximately 21.3716632443531829 years are between two dates
+    * `$s "mm-dd-yyyy" format` returns `"06-30-1996"`
+    * `$s "mm/dd/yyyy" format` returns `"06-30-1996"`
+    * `$s "mm\"/\"dd\"/\"yyyy" format` returns `"06/30/1996"`. See available patterns [here](https://www.freepascal.org/docs-html/rtl/sysutils/formatchars.html)
