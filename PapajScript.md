@@ -16,6 +16,7 @@ Everything comes around the semi-stack and the entities. The entities may be [nu
 - [Math](Math)
 - [String](String-(package))
 - [Console](Console)
+- [Date](Date)
 
 ## Future
 The future enhancements of the language include an introduction of objects, dataframes and better file management. The even further perspective would be a slight improvement of syntax, creation of a IDE and also an interpreter for different environments (e.g. JVM). The PapajStudio, i.e. IDE for PapajScript, is planned to be released as well.
