@@ -74,7 +74,6 @@
 - Introduction of exclamations at Array functions of `setAt`, `getAt`, `push`, `pop`, `shift`, `getTail`, `getHead`, `pushAt`, `popAt` 
 - New [DateTime](DateTime) entity type
 - Date/Time management – [Date](Date) package
-- More functions for [Math](Math) package
 
 ## The features moved to the next stable version
 **Note**: The list is unofficial and may change over time
