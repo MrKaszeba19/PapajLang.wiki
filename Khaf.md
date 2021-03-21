@@ -6,7 +6,7 @@
 - Version Type: [Generation 3](RPN-Calculator#gen3) build
 - Release Date: March 21, 2021
 - Stable precedessor: [Yod](Yod) (v.0.5.0)
-- Stable successor: [Lamed](Lamed) (v.0.5.2)
+- Stable successor: will be [Lamed](Lamed) (v.0.5.2)
 - Language: FreePascal
 - Lines of code: probably more than 7,000
 - Number of functions: probably more than 350 + user-defined ones
