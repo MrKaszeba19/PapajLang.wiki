@@ -23,6 +23,7 @@ for-each-loop | `for ( E1 : A1 ) I1` | For each element E1 from array A1 do I1 |
 
 **Notes**
 - A `for-each-loop` may overwrite array items' values when assigning
+- As of [0.5.1](Khaf) version, `for-each-loop` must contain a pre-defined array, so `for ( $i : $T sortNumbers ) { } ` does not work. A kind of workaround is `$T sortNumbers -> $U  for ( $i : $U ) { } `
 
 ## Examples
 
