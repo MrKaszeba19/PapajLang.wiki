@@ -78,9 +78,32 @@
 - Introduction of exclamations at Array functions of `setAt`, `getAt`, `push`, `pop`, `shift`, `getTail`, `getHead`, `pushAt`, `popAt` 
 - New [DateTime](DateTime) entity type
 - Date/Time management – [Date](Date) package
+    * `Date.toDateTime`
+    * `Date.toTimestamp`
+    * `Date.now`, `Date.today`, `Date.yesterday`, `Date.tomorrow`, `unixEpoch`
+    * `Date.truncDate`, `Date.truncTime`
+    * `Date.getYear`, `Date.getMonth`, `Date.getDay`
+    * `Date.getHour`, `Date.getHour24`, `Date.getHour12`, `Date.getMinute`, `Date.getSecond`, `Date.getMillisecond`
+    * `Date.getWeekDay`, `Date.getYearDay`
+    * `getMonthWeek`, `getYearWeek`
+    * `Date.setYear`, `Date.setMonth`, `Date.setDay`
+    * `Date.setHour`, `Date.setMinute`, `Date.setSecond`, `Date.setMillisecond`
+    * `Date.addYear`, `Date.addMonth`, `Date.addDay`
+    * `Date.addHour`, `Date.addMinute`, `Date.addSecond`, `Date.addMillisecond`
+    * `Date.isPM`
+    * `Date.isLeapYear`
+    * `Date.isInLeapYear`
+    * `diffYear`, `diffMonth`, `diffWeek`, `diffDay`
+    * `diffHour`, `diffMinute`, `diffSecond`, `diffMillisecond`
+    * `spanYear`, `spanMonth`, `spanWeek`, `spanDay`
+    * `spanHour`, `spanMinute`, `spanSecond`,`spanMillisecond`
+    * `format`
+    * `compare`, `compareDate`, `compareTime`
+- GUI load/save files
+- GUI resizable window
+
 
 ## The features moved to the next stable version
-**Note**: The list is unofficial and may change over time
 - `callWhile`, `callFor`, `callUntil`
 - Negative index of a table/string as its tail
 - Student's T test
