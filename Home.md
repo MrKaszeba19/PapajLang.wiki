@@ -4,8 +4,8 @@ Welcome to the Home Page of **[RPN Calculator](RPN-Calculator)**, the computatio
 
 ![icon256_1](https://user-images.githubusercontent.com/16317547/90069191-3eaddf00-dcf2-11ea-9b86-a0bfab3bb2e4.png) 
 
-The latest stable version – [0.5.0](Yod).4 (named **Yod**). You can download its binaries [here](https://github.com/RooiGevaar19/RPNCalculator/releases)  
-The upcoming stable version – [0.5.1](Khaf) (named **Khaf**)  
+The latest stable version – [0.5.1](Khaf) (named **Khaf**). You can download its binaries [here](https://github.com/RooiGevaar19/RPNCalculator/releases)  
+The upcoming stable version – [0.5.2](Lamed) (named **Lamed**)  
 The development version – [Leviathan](Leviathan)
 
 Find basic functions [here](https://github.com/RooiGevaar19/RPNCalculator/wiki/Vanilla).
