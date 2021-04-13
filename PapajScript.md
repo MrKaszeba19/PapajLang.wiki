@@ -10,6 +10,8 @@ The first overall piece of code, which was *more than just a RPN expression*, ap
 Its structure is based mostly on [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) (with a handful of exceptions), which uses a stack of [entities](Entity) when computing values. Therefore all the operations are being done on the stack. The PS's semi-stack, which is a part of PapajScript Environment, is an extended version of a classic stack, as we can get an indirect access to the entities not being on the top of the semi-stack and we can programme it like this semi-stack can simulate the behavior of a queue. The entities are put on the stack and may be used from the semi-stack, however we can also store them in the named variables.  
 Everything comes around the semi-stack and the entities. The entities may be [numbers](Number), [text strings](String-(type)), logical expressions, [functions](Function) or exceptions.  
 
+PS's interpreter is [RPN Calculator](RPN-Calculator), a computational program written in [FreePascal](https://en.wikipedia.org/wiki/Free_Pascal).
+
 ## Packages of functions
 - [Vanilla](Vanilla) – **the main PS package**
 - [Array](Array-(package))
