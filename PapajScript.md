@@ -141,7 +141,7 @@ scan toNumber fib
 
 ```javascript
 // using Math package
-@uses(Math)
+@use(Math)
 scan toNumber fibonacci
 ```
 
