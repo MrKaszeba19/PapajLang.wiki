@@ -18,10 +18,13 @@
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Khaf** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v051-stable).
+- You can download the binaries/executables of **Khaf** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v051-update1).
 - You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v051-khaf).
 
 ## List of changes
+
+### v.0.5.1.0 – the first release of March 21, 2021 
+
 - [Array](Array-(package)) functions: 
     * `crush`
     * `destroy`
@@ -101,6 +104,10 @@
     * `compare`, `compareDate`, `compareTime`
 - GUI load/save files
 - GUI resizable window
+
+### v.0.5.1.1 – update of April 15, 2021 
+- fix T distribution functions
+- add new functions of `Math.genDivisors`, `Math.genNaturalDivisors`, `Math.divides`
 
 
 ## The features moved to the next stable version
