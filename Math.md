@@ -60,6 +60,7 @@ Math.isEven | NUM1 function | Boolean | checks if a number is even | [0.4.3](Tet
 Math.isOdd | NUM1 function | Boolean | checks if a number is odd | [0.4.3](Tet)
 Math.isInteger | NUM1 function | Boolean | checks if a number is integer | [0.4.3](Tet)
 Math.isNatural | NUM1 function | Boolean | checks if a number is natural (non-negative integer) | [0.5.1](Khaf)
+Math.divides | NUM1 NUM2 function | Boolean | Returns TRUE if NUM1 divides NUM2 (i.e. `NUM1 mod NUM2 = 0`), and returns FALSE otherwise | [0.5.1](Khaf).1
 Math.gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
 Math.gammaln | NUM1 function | Number | Returns a natural logarithm of [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
 Math.distNormStd | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.4.3](Tet)
@@ -102,6 +103,9 @@ Math.distT | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wikipedia.
 Math.funcT | NUM1 NUM2 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
 Math.randomT | NUM1 function | Number | Generate a random number using Student's t-distribution (ν = NUM1) | [0.5.1](Khaf)
 Math.genT | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
+Math.genDivisors | NUM1 function | set of Number | Generate all divisors of NUM1 (including negative ones) | [0.5.1](Khaf).1
+Math.genNaturalDivisors | NUM1 function | set of Number | Generate all positive divisors of NUM1 | [0.5.1](Khaf).1
+
 
 ### Obsolete functions
 
