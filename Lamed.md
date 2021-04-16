@@ -17,6 +17,9 @@
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
-## List of changes
+## List of confirmed changes
+
+- **all updates of [0.5.1](Khaf)**
+- Packages now require `@use()` to be used.
 
 soon
