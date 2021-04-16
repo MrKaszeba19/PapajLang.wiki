@@ -4,9 +4,10 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 ## List of String functions
 
-**Note**: 
+**Notes**: 
 - If you do not want to type `String.` every time, just type `@use(String)` before. However, if you want to stop using the package, type `@unuse(String)`.
 - Since October 1, 2020 (stable version [0.5.1](Khaf)) the strings are zero-based and evaluated in C-like style by default (it may be changed by `@stringstart` directive). It means the first index of a string is not 1, but 0.
+- The version [0.5.1](Khaf).1 is the last version where you can use `String.` functions without running `@use(String)`. Starting from April 16, 2021, all `String` functions require to be activated by `@use(String)`
 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
