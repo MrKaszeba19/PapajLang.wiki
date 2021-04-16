@@ -28,7 +28,7 @@ The future enhancements of the language include an introduction of objects, data
 - [Basic functions](Vanilla)
 - [Examples of PS code](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/scripts)
 
-## Examples of code of [Gen3](RPN-Calculator#gen3) standard (versions [0.5.1](Khaf)/newer or [Leviathan](Leviathan))
+## Examples of code of [Gen3](RPN-Calculator#gen3) standard (versions [0.5.1].1(Khaf)/[Leviathan](Leviathan))
 1. Hello world
 
 ```javascript
@@ -165,7 +165,8 @@ scan toNumber -> n
 5. Sorting an array 
 ```javascript
 // sorting an array with 10 random integers from a range [0..99]
-[ 10 times { 100 random } ] Array.sortNumbers println
+@use(Array)
+[ 10 times { 100 random } ] sortNumbers println
 ```
 
 ```javascript
@@ -187,7 +188,7 @@ T sortNumbers println
 
 ```javascript
 // sorting a user-defined array
-// wit double exclamation at push, making it act like a procedure
+// with double exclamation at push, making it act like a procedure
 @use(Array)
 @use(String)
 "Set array length: " print
@@ -200,4 +201,24 @@ n times {
 	i ++ -> i
 }
 T sortNumbers println
+```
+
+```javascript
+// computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
+@use(Math)
+
+function { -1 ^ } -> f
+function { sin } -> g
+
+function {
+	>k >g >f
+	0 -> sum
+	for ( $i : [ $k genNaturalDivisors ] ) {
+		$i f $k $i div g * $sum + -> $sum
+	}
+	$sum
+} -> DirichletConvolve
+
+scan toNumber -> $n
+$f $g $n DirichletConvolve
 ```
