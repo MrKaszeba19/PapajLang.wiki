@@ -207,6 +207,7 @@ T sortNumbers println
 
 ```javascript
 // computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
+// using basic sum through array elements
 @use(Math)
 
 function { -1 ^ } -> f
@@ -219,6 +220,28 @@ function {
 		$i f $k $i div g * $sum + -> $sum
 	}
 	$sum
+} -> DirichletConvolve
+
+scan toNumber -> $n
+$f $g $n DirichletConvolve
+```
+
+```javascript
+// computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
+// using array mapping and reducing
+@use(Math)
+@use(Array)
+
+function { -1 ^ } -> f
+function { sin } -> g
+
+function {
+	>k >g >f
+	[ $k genNaturalDivisors ] 
+		fun{ >i 
+                      $i f $k $i div g * 
+		} map
+		reduceSum
 } -> DirichletConvolve
 
 scan toNumber -> $n
