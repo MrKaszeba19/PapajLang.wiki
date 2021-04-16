@@ -4,7 +4,7 @@
 
 **Notes**: 
 - If you do not want to type `Math.` every time, just type `@use(Math)` before. However, if you want to stop using the package, type `@unuse(Math)`.
-- The version [0.5.1](Khaf).1 is the lat version where you can use `Math.` functions without running `@use(Math)`. Starting from April 16, 2021, all `Math` functions require to be activated by `@use(Math)`
+- The version [0.5.1](Khaf).1 is the last version where you can use `Math.` functions without running `@use(Math)`. Starting from April 16, 2021, all `Math` functions require to be activated by `@use(Math)`
 
 ### Current functions
 
