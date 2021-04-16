@@ -6,7 +6,7 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 **Note**: 
 - If you do not want to type `Console.` every time, just type `@use(Console)` before. However, if you want to stop using the package, type `@unuse(Console)`.
-- The version [0.5.1](Khaf).1 is the lat version where you can use `Console.` functions without running `@use(Console)`. Starting from April 16, 2021, all `Console` functions require to be activated by `@use(Console)`
+- The version [0.5.1](Khaf).1 is the last version where you can use `Console.` functions without running `@use(Console)`. Starting from April 16, 2021, all `Console` functions require to be activated by `@use(Console)`
 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
