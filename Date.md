@@ -4,8 +4,9 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 ## List of Array functions
 
-**Note**: 
+**Notes**: 
 - If you do not want to type `Date.` every time, just type `@use(Date)` before. However, if you want to stop using the package, type `@unuse(Date)`.
+- The version [0.5.1](Khaf).1 is the lat version where you can use `Date.` functions without running `@use(Date)`. Starting from April 16, 2021, all `Date` functions require to be activated by `@use(Date)`
 
 ### Currently supported functions
 
