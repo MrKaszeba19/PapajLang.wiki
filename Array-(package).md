@@ -6,6 +6,7 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 **Note**: 
 - If you do not want to type `Array.` every time, just type `@use(Array)` before. However, if you want to stop using the package, type `@unuse(Array)`.
+- The version [0.5.1](Khaf).1 is the lat version where you can use `Array.` functions without running `@use(Array)`. Starting from April 16, 2021, all `Array` functions require to be activated by `@use(Array)`
 - The arrays are indexed starting from 0 by default, i.e. 0th element of Array means the "real-life" first one.
 
 ### Currently supported functions
