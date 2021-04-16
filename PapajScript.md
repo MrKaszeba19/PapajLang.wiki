@@ -203,6 +203,8 @@ n times {
 T sortNumbers println
 ```
 
+6. Dirichlet Convolution
+
 ```javascript
 // computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
 @use(Math)
