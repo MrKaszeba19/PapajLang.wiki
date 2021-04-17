@@ -21,5 +21,12 @@
 
 - **all updates of [0.5.1](Khaf)**
 - Packages now require `@use()` to be used.
+- Rebuild of console app core
+- Reintroduction of flags
+- for-each const loop
+
+
+## List of planned changes
+- Runtime params rebuild
 
 soon
