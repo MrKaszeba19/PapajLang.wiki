@@ -23,7 +23,8 @@ for-each-loop | `for ( E1 : A1 ) I1` | For each element E1 from array A1 do I1 |
 
 **Notes**
 - A `for-each-loop` may overwrite array items' values when assigning
-- As of [0.5.1](Khaf) version, `for-each-loop` must contain a pre-defined array, so `for ( $i : $T sortNumbers ) { } ` does not work. A kind of workaround is `$T sortNumbers -> $U  for ( $i : $U ) { } `
+- As of [0.5.1](Khaf).1 version, `for-each-loop` must contain a pre-defined array, so `for ( $i : $T sortNumbers ) { } ` does not work. A kind of workaround is `$T sortNumbers -> $U  for ( $i : $U ) { } `
+- A `for-each-loop` is able to change array's values by default. Since April 17, 2021 (earliest stable version [0.5.2](Lamed)) it is possible to restrict the loop from editing the array by using `const` word, e.g. `for ( const $i : $T )`
 
 ## Examples
 
@@ -44,4 +45,22 @@ for ( 1 -> i ; i 5 <= ; i ++ -> i ) {
 for ( i : [ 1 1 5 seq ] ) { 
     i i * println
 } // print squares of numbers 1..5
+```
+
+```javascript
+[ 1 1 5 seq ] -> $T
+$T println // prints [ 1 2 3 4 5 ]
+for ( $i : $T ) { 
+    $i $i * println
+} // print squares of numbers 1..5, i.e. 1, 4, 9, 16, 25
+$T println // prints [ 1 4 9 16 25 ]
+```
+
+```javascript
+[ 1 1 5 seq ] -> $T
+$T println // prints [ 1 2 3 4 5 ]
+for ( const $i : $T ) { 
+    $i $i * println
+} // print squares of numbers 1..5, i.e. 1, 4, 9, 16, 25
+$T println // prints [ 1 2 3 4 5 ]
 ```
