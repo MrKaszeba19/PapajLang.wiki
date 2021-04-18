@@ -32,12 +32,12 @@ The `else` launches the next instruction only when the recent condition check wa
 The `elif` checks the conditional expression (just like `if`) if a check of the previous one was not successful.
 
 **Syntaxes:**
-- `if ( B1 ) I1` 
-- `if ( B1 ) I1 else I2`
-- `if ( B1 ) I1 elif ( B2 ) I2`
-- `if ( B1 ) I1 elif ( B2 ) I2 else I3`
-- `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... else IN`
-- `if ( B1 ) I1 elif ( B2 ) I2 elif ( B3 ) I3 ... elif ( BN ) IN`
+- `if ( B1 ) { I1 }` 
+- `if ( B1 ) { I1 } else { I2 }`
+- `if ( B1 ) { I1 } elif ( B2 ) { I2 }`
+- `if ( B1 ) { I1 } elif ( B2 ) { I2 } else I3`
+- `if ( B1 ) { I1 } elif ( B2 ) { I2 } elif ( B3 ) { I3 } ... else { IN }`
+- `if ( B1 ) { I1 } elif ( B2 ) { I2 } elif ( B3 ) { I3 } ... elif ( BN ) { IN }`
 
 ### Post-fix conditionals
 
