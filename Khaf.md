@@ -18,7 +18,7 @@
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Khaf** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v051-update1).
+- You can download the binaries/executables of **Khaf** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v051-update2).
 - You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v051-khaf).
 
 ## List of changes
@@ -109,12 +109,13 @@
 - fix T distribution functions
 - add new functions of `Math.genDivisors`, `Math.genNaturalDivisors`, `Math.divides`
 
-### v.0.5.1.2 – upcoming update
+### v.0.5.1.2 – update of April 18, 2021
 - fix elif conditional bug
 - introduction of parametrized functions, e.g. `function ( x y ) { x y * sqrt }`
 - optimize Array.map, Array.reduce
 - fix minor function bugs
-- Math functions: `cub`. `inv`, `frac`. `countNaturalDivisors`, `sumNaturalDivisors`, `funcTau`, `funcSigma`, `funcMobius`, `funcEuler`/`funcPhi`
+- Vanilla function of `frac`
+- Math functions: `cub`, `inv`, `countNaturalDivisors`, `sumNaturalDivisors`, `funcTau`, `funcSigma`, `funcMobius`, `funcEuler`/`funcPhi`
 
 
 ## The features moved to the next stable version
