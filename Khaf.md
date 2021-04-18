@@ -109,6 +109,20 @@
 - fix T distribution functions
 - add new functions of `Math.genDivisors`, `Math.genNaturalDivisors`, `Math.divides`
 
+### v.0.5.1.2 – upcoming update
+- fix elif conditional bug
+- function ( x y ) { }
+- optimize Array.map, Array.reduce
+- fix minor function bugs
+- Math.cub
+- Math.inv
+- Math.frac
+- Math.countNaturalDivisors
+- Math.sumNaturalDivisors
+- Math.funcTau
+- Math.funcSigma
+- Math.funcMobius
+
 
 ## The features moved to the next stable version
 - `callWhile`, `callFor`, `callUntil`
