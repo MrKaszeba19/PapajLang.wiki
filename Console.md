@@ -15,6 +15,7 @@ Console.clearScreen | (*no args*) function | none | Clear the console screen | [
 Console.gotoXY | NUM1 NUM2 function | none | Move the cursor to the coords of NUM1,NUM2 | [0.5.0](Yod)
 Console.textBackground | NUM1 function | none | Set the background color (using Pascal Crt color order) | [0.5.0](Yod)
 Console.textColor | NUM1 function | none | Set the foreground color (using Pascal Crt color order) | [0.5.0](Yod)
+Console.textColour | NUM1 function | none | British alias for `textColor` | [0.5.1](Khaf)
 Console.runCommand | STR1 function | String | Run a console command provided in STR1 | [0.5.0](Yod)
 
 ## List of Console functions for Windows users
