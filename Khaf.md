@@ -114,14 +114,7 @@
 - introduction of parametrized functions, e.g. `function ( x y ) { x y * sqrt }`
 - optimize Array.map, Array.reduce
 - fix minor function bugs
-- Math.cub
-- Math.inv
-- Math.frac
-- Math.countNaturalDivisors
-- Math.sumNaturalDivisors
-- Math.funcTau
-- Math.funcSigma
-- Math.funcMobius
+- Math functions: `cub`. `inv`, `frac`. `countNaturalDivisors`, `sumNaturalDivisors`, `funcTau`, `funcSigma`, `funcMobius`, `eulerPhi`
 
 
 ## The features moved to the next stable version
