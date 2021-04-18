@@ -111,7 +111,7 @@
 
 ### v.0.5.1.2 – upcoming update
 - fix elif conditional bug
-- function ( x y ) { }
+- introduction of parametrized functions, e.g. `function ( x y ) { x y * sqrt }`
 - optimize Array.map, Array.reduce
 - fix minor function bugs
 - Math.cub
