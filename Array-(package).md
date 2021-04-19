@@ -62,8 +62,8 @@ Array.sortStrings | ARR1 function | Array | sort array by the string values alph
 Array.map | ARR1 FUN1 function | Array | Map A1 by applying an unary function F1 on each array's element | [0.5.1](Khaf)
 Array.reduce | ARR1 FUN1 ENT1 function | Entity | Reduce A1 left-to-right to single value using a binary function F1, starting with an entity E1 as initial value of an accumulator | [0.5.1](Khaf)
 Array.reduceFromFirst | ARR1 FUN1 function | Entity | Reduce A1 left-to-right to single value using a binary function F1, starting with A1's first element as an initial value of an accumulator | [0.5.1](Khaf)
-Array.reduceLeft | ARR1 FUN1 ENT1 function | Entity | Reduce A1 left-to-right to single value using a binary function F1, starting with an entity E1 as initial value of an accumulator | [0.5.2](Lamed)
-Array.reduceLeftFromFirst | ARR1 FUN1 function | Entity | Reduce A1 left-to-right to single value using a binary function F1, starting with A1's first element as an initial value of an accumulator | [0.5.2](Lamed)
+Array.reduceLeft | ARR1 FUN1 ENT1 function | Entity | Reduce A1 left-to-right to single value using a binary function F1, starting with an entity E1 as initial value of an accumulator | [0.5.1](Khaf).2
+Array.reduceLeftFromFirst | ARR1 FUN1 function | Entity | Reduce A1 left-to-right to single value using a binary function F1, starting with A1's first element as an initial value of an accumulator | [0.5.1](Khaf).2
 Array.reduceRight | ARR1 FUN1 ENT1 function | Entity | Reduce A1 right-to-left to a single value using a binary function F1, starting with an entity E1 as initial value of an accumulator | [0.5.1](Khaf)
 Array.reduceRightFromLast | ARR1 FUN1 function | Entity | Reduce A1 right-to-left to a single value using a binary function F1, starting with A1's last element as an initial value of an accumulator | [0.5.1](Khaf)
 Array.join | ARR1 ARR2 function | Array | Join two arrays | [0.5.1](Khaf)
