@@ -18,6 +18,9 @@ Math.choose | NUM1 NUM2 function | Number | Binomial coefficient; N1 = n, N2 = k
 Math.gcd | NUM1 NUM2 function | Number | Greatest Common Divisor | [0.4.3](Tet)
 Math.lcm | NUM1 NUM2 function | Number | Least Common Multiplier | [0.4.3](Tet)
 Math.sqr | NUM1 function | Number | Raise a number to the power of 2 | [0.5.1](Khaf)
+Math.cub | NUM1 function | Number | Raise a number to the power of 3 | [0.5.1](Khaf).2
+Math.inv | NUM1 function | Number | Return 1/x | [0.5.1}(Khaf).2
+Math.cbrt | NUM1 function | Number | cubic root | [0.5.1](Khaf)
 Math.log | NUM1 NUM2 function | Number | Logarithm of N1 to base N2 | [0.4.3](Tet)
 Math.lbin | NUM1 function | Number | Binary logarithm of N1 | [0.4.3](Tet)
 Math.log2 | NUM1 function | Number | Binary logarithm of N1 | [0.5.1](Khaf)
@@ -29,7 +32,6 @@ Math.exp | NUM1 function | Number | Euler's number raised to the power of N1 | [
 Math.abs | NUM1 function | Number | Absolute value | [0.4.3](Tet)
 Math.! | NUM1 function | Number | factorial | [0.4.3](Tet)
 Math.factorial | NUM1 function | Number | factorial | [0.4.3](Tet)
-Math.cbrt | NUM1 function | Number | cubic root | [0.5.1](Khaf)
 Math.sin | NUM1 function | Number | sine | [0.4.3](Tet)
 Math.cos | NUM1 function | Number | cosine | [0.4.3](Tet)
 Math.tan | NUM1 function | Number | tangent | [0.4.3](Tet)
@@ -107,6 +109,15 @@ Math.randomT | NUM1 function | Number | Generate a random number using Student's
 Math.genT | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
 Math.genDivisors | NUM1 function | set of Number | Generate all divisors of NUM1 (including negative ones) | [0.5.1](Khaf).1
 Math.genNaturalDivisors | NUM1 function | set of Number | Generate all positive divisors of NUM1 | [0.5.1](Khaf).1
+Math.countNaturalDivisors | NUM1 function | Number | Return the count of N1's natural divisors | [0.5.1](Khaf).2
+Math.sumNaturalDivisors | NUM1 function | Number | Return the sum of N1's natural divisors | [0.5.1](Khaf).2
+Math.fTau | NUM1 function | Number | Alias for `Math.countNaturalDivisors` | [0.5.1](Khaf).2
+Math.fSigma | NUM1 function | Number | Alias for `Math.sumNaturalDivisors` | [0.5.1](Khaf).2
+Math.fMobius | NUM1 function | Number | Return the value of [Möbius function](https://en.wikipedia.org/wiki/Möbius_function) for NUM1 number | [0.5.1](Khaf).2
+Math.fMu | NUM1 function | Number | Alias for `Math.fMobius` | [0.5.1](Khaf).2
+Math.fEuler | NUM1 function | Number |  Return the value of [Euler's totient function](https://en.wikipedia.org/wiki/Euler's_totient_function) for NUM1 number | [0.5.1](Khaf).2
+Math.fPhi | NUM1 function | Number | ALias for `Math.fEuler` | [0.5.1](Khaf).2
+Math.fPi | NUM1 function | Number | Return the value of [pi function](https://en.wikipedia.org/wiki/Prime-counting_function) for NUM1 number | [0.5.1](Khaf).2
 
 
 ### Obsolete functions
