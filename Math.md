@@ -74,10 +74,10 @@ Math.tanh | NUM1 function | Number | hyperbolic tangent | [0.5.0](Yod)
 Math.coth | NUM1 function | Number | hyperbolic cotangent | [0.5.0](Yod)
 Math.sech | NUM1 function | Number | hyperbolic secant | [0.5.0](Yod)
 Math.csch | NUM1 function | Number | hyperbolic cosecant | [0.5.0](Yod)
-Math.arsinh | NUM1 function | Number | hyperbolic area sine | [0.5.0](Yod)
-Math.arcosh | NUM1 function | Number | hyperbolic area cosine | [0.5.0](Yod)
-Math.artanh | NUM1 function | Number | hyperbolic area tangent | [0.5.0](Yod)
-Math.arcoth | NUM1 function | Number | hyperbolic area cotangent | [0.5.0](Yod)
+Math.arsinh | NUM1 function | Number | hyperbolic area sine | [0.5.2](Lamed)
+Math.arcosh | NUM1 function | Number | hyperbolic area cosine | [0.5.2](Lamed)
+Math.artanh | NUM1 function | Number | hyperbolic area tangent | [0.5.2](Lamed)
+Math.arcoth | NUM1 function | Number | hyperbolic area cotangent | [0.5.2](Lamed)
 Math.arsech | NUM1 function | Number | hyperbolic area secant | [0.5.2](Lamed)
 Math.arcsch | NUM1 function | Number | hyperbolic area cosecant | [0.5.2](Lamed)
 Math.toDegrees | NUM1 function | Number | convert radians to degrees | [0.5.0](Yod)
@@ -148,3 +148,7 @@ Math.fPi | NUM1 function | Number | Return the value of [pi function](https://en
 Package Function | Syntax | Output type | Purpose | Since | Latest version
 ---------------- | ------ | ----------- | ------- | ----- | --------------
 Math.Gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.4.3](Tet) | [0.5.0](Yod)
+Math.arcsinh | NUM1 function | Number | hyperbolic area sine | [0.5.0](Yod) | [0.5.1](Khaf).2
+Math.arccosh | NUM1 function | Number | hyperbolic area cosine | [0.5.0](Yod) | [0.5.1](Khaf).2
+Math.arctanh | NUM1 function | Number | hyperbolic area tangent | [0.5.0](Yod) | [0.5.1](Khaf).2
+Math.arccoth | NUM1 function | Number | hyperbolic area cotangent | [0.5.0](Yod) | [0.5.1](Khaf).2
