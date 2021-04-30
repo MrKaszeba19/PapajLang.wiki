@@ -1,14 +1,13 @@
 **Math** is a package of functions for [PapajScript](PapajScript). This package contains advanced mathematical functions. It was released on May 14, 2020. 
 
-## List of Math functions
+## List of current Math functions
 
 **Notes**: 
 - If you do not want to type `Math.` every time, just type `@use(Math)` before. However, if you want to stop using the package, type `@unuse(Math)`.
 - The version [0.5.1](Khaf).1 is the last version where you can use `Math.` functions without running `@use(Math)`. Starting from April 16, 2021, all `Math` functions require to be activated by `@use(Math)`
 
-### Current functions
 
-#### Constants
+### Constants
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.PI | (*no args*) function | Number | π (pi) number, π ≈ 3.1415926535897 | [0.4.3](Tet)
@@ -16,7 +15,7 @@ Math.EU | (*no args*) function | Number | Euler's number, e ≈ 2.7182818284590 
 Math.FI | (*no args*) function | Number | Golden ratio, φ ≈ 1.6180339887498 | [0.4.3](Tet)
 Math.EM | (*no args*) function | Number | Euler-Mascheroni constant γ ≈ 0.5772156649015 | [0.4.3](Tet)
 
-#### General purpose
+### General purpose
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.choose | NUM1 NUM2 function | Number | Binomial coefficient; N1 = n, N2 = k | [0.4.3](Tet)
@@ -53,7 +52,7 @@ Math.divides | NUM1 NUM2 function | Boolean | Returns TRUE if NUM1 divides NUM2 
 Math.gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
 Math.gammaln | NUM1 function | Number | Returns a natural logarithm of [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
 
-#### Trigonometric and hyperbolic functions
+### Trigonometric and hyperbolic functions
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.sin | NUM1 function | Number | sine | [0.4.3](Tet)
@@ -83,7 +82,7 @@ Math.arcsch | NUM1 function | Number | hyperbolic area cosecant | [0.5.2](Lamed)
 Math.toDegrees | NUM1 function | Number | convert radians to degrees | [0.5.0](Yod)
 Math.toRadians | NUM1 function | Number | convert degrees to radians | [0.5.0](Yod)
 
-#### Statistics
+### Statistics
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.distNormStd | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.4.3](Tet)
@@ -127,7 +126,7 @@ Math.funcT | NUM1 NUM2 function | Number | Returns a [PDF](https://en.wikipedia.
 Math.randomT | NUM1 function | Number | Generate a random number using Student's t-distribution (ν = NUM1) | [0.5.1](Khaf)
 Math.genT | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
 
-#### Number theory
+### Number theory
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.genDivisors | NUM1 function | set of Number | Generate all divisors of NUM1 (including negative ones) | [0.5.1](Khaf).1
@@ -143,7 +142,7 @@ Math.fPhi | NUM1 function | Number | ALias for `Math.fEuler` | [0.5.1](Khaf).2
 Math.fPi | NUM1 function | Number | Return the value of [pi function](https://en.wikipedia.org/wiki/Prime-counting_function) for NUM1 number | [0.5.1](Khaf).2
 
 
-### Obsolete functions
+## List of obsolete Math functions
 
 Package Function | Syntax | Output type | Purpose | Since | Latest version
 ---------------- | ------ | ----------- | ------- | ----- | --------------
