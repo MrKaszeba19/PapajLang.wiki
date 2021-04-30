@@ -19,11 +19,15 @@
 
 ## List of confirmed changes
 
-- **all updates of [0.5.1](Khaf)**
+- **all changes included in the updates of [0.5.1](Khaf)**
 - Packages now require `@use()` to be used.
 - Rebuild of console app core
 - Reintroduction of flags
 - for-each const loop
+- [Math](Math) package functions:
+    * `arcsec`, `arccsc`
+    * `sgn`/`sign` – sign function
+    * inverse hyperbolic functions – `arsinh`, `arcosh`, `artanh`, `arcoth`, `arsech`, `arcsch`
 
 
 ## List of planned changes
