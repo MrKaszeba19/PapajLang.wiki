@@ -8,12 +8,17 @@
 
 ### Current functions
 
+#### Constants
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.PI | (*no args*) function | Number | π (pi) number, π ≈ 3.1415926535897 | [0.4.3](Tet)
 Math.EU | (*no args*) function | Number | Euler's number, e ≈ 2.7182818284590 | [0.4.3](Tet)
 Math.FI | (*no args*) function | Number | Golden ratio, φ ≈ 1.6180339887498 | [0.4.3](Tet)
 Math.EM | (*no args*) function | Number | Euler-Mascheroni constant γ ≈ 0.5772156649015 | [0.4.3](Tet)
+
+#### General purpose
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
 Math.choose | NUM1 NUM2 function | Number | Binomial coefficient; N1 = n, N2 = k | [0.4.3](Tet)
 Math.gcd | NUM1 NUM2 function | Number | Greatest Common Divisor | [0.4.3](Tet)
 Math.lcm | NUM1 NUM2 function | Number | Least Common Multiplier | [0.4.3](Tet)
@@ -30,30 +35,10 @@ Math.lhex | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | 
 Math.log16 | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | [0.5.1](Khaf)
 Math.exp | NUM1 function | Number | Euler's number raised to the power of N1 | [0.4.3](Tet)
 Math.abs | NUM1 function | Number | Absolute value | [0.4.3](Tet)
-Math.! | NUM1 function | Number | factorial | [0.4.3](Tet)
-Math.factorial | NUM1 function | Number | factorial | [0.4.3](Tet)
-Math.sin | NUM1 function | Number | sine | [0.4.3](Tet)
-Math.cos | NUM1 function | Number | cosine | [0.4.3](Tet)
-Math.tan | NUM1 function | Number | tangent | [0.4.3](Tet)
-Math.cot | NUM1 function | Number | cotangent | [0.4.3](Tet)
-Math.sec | NUM1 function | Number | secant | [0.4.3](Tet)
-Math.csc | NUM1 function | Number | cosecant | [0.4.3](Tet)
-Math.arcsin | NUM1 function | Number | arcsine | [0.5.0](Yod)
-Math.arccos | NUM1 function | Number | arccosine | [0.5.0](Yod)
-Math.arctan | NUM1 function | Number | arctangent | [0.5.0](Yod)
-Math.arccot | NUM1 function | Number | arccotangent | [0.5.0](Yod)
-Math.sinh | NUM1 function | Number | hyperbolic sine | [0.5.0](Yod)
-Math.cosh | NUM1 function | Number | hyperbolic cosine | [0.5.0](Yod)
-Math.tanh | NUM1 function | Number | hyperbolic tangent | [0.5.0](Yod)
-Math.coth | NUM1 function | Number | hyperbolic cotangent | [0.5.0](Yod)
-Math.sech | NUM1 function | Number | hyperbolic secant | [0.5.0](Yod)
-Math.csch | NUM1 function | Number | hyperbolic cosecant | [0.5.0](Yod)
-Math.arcsinh | NUM1 function | Number | hyperbolic arcsine | [0.5.0](Yod)
-Math.arccosh | NUM1 function | Number | hyperbolic arccosine | [0.5.0](Yod)
-Math.arctanh | NUM1 function | Number | hyperbolic arctangent | [0.5.0](Yod)
-Math.arccoth | NUM1 function | Number | hyperbolic arccotangent | [0.5.0](Yod)
-Math.toDegrees | NUM1 function | Number | convert radians to degrees | [0.5.0](Yod)
-Math.toRadians | NUM1 function | Number | convert degrees to radians | [0.5.0](Yod)
+Math.! | NUM1 function | Number | Factorial | [0.4.3](Tet)
+Math.factorial | NUM1 function | Number | Factorial | [0.4.3](Tet)
+Math.sign | NUM1 function | Number | Sign function (`-1` if N1 is negative, `1` if N is positive, `0` if N1 = 0) | [0.5.2](Lamed)
+Math.sgn | NUM1 function | Number | Alias for `Math.sign` | [0.5.2](Lamed)
 Math.ln | NUM1 function | Number | natural logarithm | [0.4.3](Tet)
 Math.fibonacci | NUM1 function | Number | Fibonacci number | [0.4.3](Tet)
 Math.round | NUM1 function | Number | round | [0.4.3](Tet)
@@ -67,6 +52,40 @@ Math.isNatural | NUM1 function | Boolean | checks if a number is natural (non-ne
 Math.divides | NUM1 NUM2 function | Boolean | Returns TRUE if NUM1 divides NUM2 (i.e. `NUM1 mod NUM2 = 0`), and returns FALSE otherwise | [0.5.1](Khaf).1
 Math.gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
 Math.gammaln | NUM1 function | Number | Returns a natural logarithm of [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
+
+#### Trigonometric and hyperbolic functions
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
+Math.sin | NUM1 function | Number | sine | [0.4.3](Tet)
+Math.cos | NUM1 function | Number | cosine | [0.4.3](Tet)
+Math.tan | NUM1 function | Number | tangent | [0.4.3](Tet)
+Math.cot | NUM1 function | Number | cotangent | [0.4.3](Tet)
+Math.sec | NUM1 function | Number | secant | [0.4.3](Tet)
+Math.csc | NUM1 function | Number | cosecant | [0.4.3](Tet)
+Math.arcsin | NUM1 function | Number | arcsine | [0.5.0](Yod)
+Math.arccos | NUM1 function | Number | arccosine | [0.5.0](Yod)
+Math.arctan | NUM1 function | Number | arctangent | [0.5.0](Yod)
+Math.arccot | NUM1 function | Number | arccotangent | [0.5.0](Yod)
+Math.arcsec | NUM1 function | Number | arcsecant | [0.5.2](Lamed)
+Math.arccsc | NUM1 function | Number | arccosecant | [0.5.0](Lamed)
+Math.sinh | NUM1 function | Number | hyperbolic sine | [0.5.0](Yod)
+Math.cosh | NUM1 function | Number | hyperbolic cosine | [0.5.0](Yod)
+Math.tanh | NUM1 function | Number | hyperbolic tangent | [0.5.0](Yod)
+Math.coth | NUM1 function | Number | hyperbolic cotangent | [0.5.0](Yod)
+Math.sech | NUM1 function | Number | hyperbolic secant | [0.5.0](Yod)
+Math.csch | NUM1 function | Number | hyperbolic cosecant | [0.5.0](Yod)
+Math.arsinh | NUM1 function | Number | hyperbolic area sine | [0.5.0](Yod)
+Math.arcosh | NUM1 function | Number | hyperbolic area cosine | [0.5.0](Yod)
+Math.artanh | NUM1 function | Number | hyperbolic area tangent | [0.5.0](Yod)
+Math.arcoth | NUM1 function | Number | hyperbolic area cotangent | [0.5.0](Yod)
+Math.arsech | NUM1 function | Number | hyperbolic area secant | [0.5.2](Lamed)
+Math.arcsch | NUM1 function | Number | hyperbolic area cosecant | [0.5.2](Lamed)
+Math.toDegrees | NUM1 function | Number | convert radians to degrees | [0.5.0](Yod)
+Math.toRadians | NUM1 function | Number | convert degrees to radians | [0.5.0](Yod)
+
+#### Statistics
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
 Math.distNormStd | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.4.3](Tet)
 Math.funcNormStd | NUM1 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
 Math.randomNormStd | (*no args*) function | Number | Generate a random number using standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
@@ -107,6 +126,10 @@ Math.distT | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wikipedia.
 Math.funcT | NUM1 NUM2 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
 Math.randomT | NUM1 function | Number | Generate a random number using Student's t-distribution (ν = NUM1) | [0.5.1](Khaf)
 Math.genT | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
+
+#### Number theory
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
 Math.genDivisors | NUM1 function | set of Number | Generate all divisors of NUM1 (including negative ones) | [0.5.1](Khaf).1
 Math.genNaturalDivisors | NUM1 function | set of Number | Generate all positive divisors of NUM1 | [0.5.1](Khaf).1
 Math.countNaturalDivisors | NUM1 function | Number | Return the count of N1's natural divisors | [0.5.1](Khaf).2
