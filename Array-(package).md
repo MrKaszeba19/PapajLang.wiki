@@ -53,6 +53,7 @@ Array.reducePowerMean | ARR1 NUM1 function | Number | N1-th power mean of the el
 Array.reduceMedian | ARR1 function | Number | median of the elements of A1 | [0.5.0](Yod)
 Array.reduceVariance | ARR1 function | Number | variance of the elements of A1 | [0.5.0](Yod)
 Array.reduceStddev | ARR1 function | Number | standard deviation of the elements of A1 | [0.5.0](Yod)
+Array.reduceStdDev | ARR1 function | Number | alias for `Array.reduceStddev` | [0.5.2](Lamed)
 Array.reduceMin | ARR1 function | Number | minimal value of the elements of A1 | [0.5.0](Yod)
 Array.reduceMax | ARR1 function | Number | maximal value of the elements of A1 | [0.5.0](Yod)
 Array.findMin | ARR1 function | Number | array index of A1's minimal element | [0.5.0](Yod)
@@ -78,6 +79,8 @@ Array.cutRight | ARR1 NUM1 function | Array | Return an array that has cut the l
 Array.cutBothSides | ARR1 NUM1 NUM2 function | Array | Return an array that has cut the first N1 and the last N2 elements of A1 array | [0.5.1](Khaf)
 Array.between | ARR1 NUM1 NUM2 function | Array | Return an array that has A1 value from indexes between N1 and N2 | [0.5.1](Khaf)
 Array.subarray | ARR1 NUM1 NUM2 function | Array | Return a array that has N2 of A1's values, starting from N1 index | [0.5.1](Khaf)
+Array.filter | ARR1 EXP1 function | Array | Return an array with ARR1's elements that meet the EXP1 condition | [0.5.1](Khaf)
+Array.cut | ARR1 EXP1 function | Array | Return an array with ARR1's elements that do not meet the EXP1 condition | [0.5.2](Lamed)
 
 ### Obsolete functions
 
