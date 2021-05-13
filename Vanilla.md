@@ -55,6 +55,8 @@ raiseException | ENT1 function | Exception | same as above, but it raises except
 | frac | NUM1 function | Number | extract the fractional part (since [0.5.1](Khaf).2)
 | random | NUM1 function | Number | Return a random integer from a range [0; N1-1]
 | rand | (*no args*) function | Number | Return a random real from a range [0; 1)
+| shl | NUM1 NUM2 function | Number | Binary shift left
+| shr | NUM1 NUM2 function | Number | Binary shift right
 
 ### Conditionals and loops
 
