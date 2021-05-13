@@ -24,10 +24,19 @@
 - Rebuild of console app core
 - Reintroduction of flags
 - for-each const loop
+- Vanilla functions: `shl`, `shr`
+- [Array](Array-(package)) package functions:
+    * `cut`
+    * `reduceStdDev`
 - [Math](Math) package functions:
     * `arcsec`, `arccsc`
     * `sgn`/`sign` – sign function
     * inverse hyperbolic functions – `arsinh`, `arcosh`, `artanh`, `arcoth`, `arsech`, `arcsch`
+- [String](String-(package)) package functions:
+    * `padChars`, `padCharsRight`, `padCharsLeft`
+    * `trimChars`, `trimCharsRight`, `trimCharsLeft`
+    * `quoted`, `apostrophed`, `enclosed`
+    * `map`
 
 
 ## List of planned changes
