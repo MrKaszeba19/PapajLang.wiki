@@ -11,6 +11,7 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
+String.apostrophed | STR1 function | String | Enclose the string with a single quote (`apostrophe`) like `'this'` | [0.5.2](Lamed) 
 String.between | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1 positioned between N1 and N2 | [0.4.3](Tet)
 String.bind | STR1 STR2 function | String | Concatenates two strings with a delimiter of a space char | [0.4.3](Tet)
 String.bindBy | STR1 STR2 STR3 function | String | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter | [0.4.3](Tet)
@@ -37,9 +38,13 @@ String.onespace | STR1 function | String | Eliminates combo space chars (e.g. "2
 String.pad | STR1 NUM1 function | String | Fills a S1 string with spaces to reach the length of N1, and the string is centered | [0.4.3](Tet)
 String.padLeft | STR1 NUM1 function | String | Fills a S1 string with spaces to reach the length of N1, and the string is right-justified | [0.4.3](Tet)
 String.padRight | STR1 NUM1 function | String | Fills a S1 string with spaces to reach the length of N1, and the string is left-justified | [0.4.3](Tet)
+String.padChars | STR1 CHR1 NUM1 function | String | Fills a STR1 string with copies of CHR1 to reach the length of NUM1, and the string is centered | [0.5.2](Lamed)
+String.padCharsRight | STR1 CHR1 NUM1 function | String | Fills a STR1 string with copies of CHR1 to reach the length of NUM1, and the string is right-justified | [0.5.2](Lamed)
+String.padCharsLeft | STR1 CHR1 NUM1 function | String | Fills a STR1 string with copies of CHR1 to reach the length of NUM1, and the string is left-justified | [0.5.2](Lamed)
 String.positionFirst | STR1 STR2 function | Number | Returns the position of the first occurence of a substring S2 in a string S1 | [0.4.3](Tet)
 String.positionFrom | STR1 STR2 NUM1 function | Number | Returns the position of the next occurence of a substring S2 in a string S1, starting from N1 position | [0.4.3](Tet)
 String.positionLast | STR1 STR2 function | Number | Returns the position of the last occurence of a substring S2 in a string S1 | [0.4.3](Tet)
+String.quoted | STR1 function | String | Enclose the string with a quote like `"this"` | [0.5.2](Lamed) 
 String.remove | STR1 STR2 function | String | Removes the first occurence a substring S2 from a string S1 | [0.4.3](Tet)
 String.remove | STR1 NUM1 NUM2 function | String | Removes a substring from a string S1, starting in N1 and being N2 chars long | [0.4.3](Tet)
 String.replace | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced | [0.4.3](Tet)
@@ -54,6 +59,9 @@ String.system | STR1 function | none | Execute a command being included in S1 | 
 String.trim | STR1 function | String | Eliminates whitespace on the both left and right sides | [0.4.3](Tet)
 String.trimLeft | STR1 function | String | Eliminates whitespace on the left side | [0.4.3](Tet)
 String.trimRight | STR1 function | String | Eliminates whitespace on the right side | [0.4.3](Tet)
+String.trimChars | STR1 CHR1 function | String | Removes all occurences of CHR1 char from the both sides of STR1 string | [0.5.2](Lamed) 
+String.trimCharsRight | STR1 CHR1 function | String | Removes all occurences of CHR1 char from the right side of STR1 string | [0.5.2](Lamed) 
+String.trimCharsLeft | STR1 CHR1 function | String | Removes all occurences of CHR1 char from the left side of STR1 string | [0.5.2](Lamed) 
 String.uplower | STR1 function | String | Converts all uppercase letters to lowercase and makes first char uppercase | [0.5.1](Khaf)
 String.upper | STR1 function | String | Converts all lowercase letters to uppercase | [0.5.1](Khaf)
 String.value | STR1 function | Number/String | Converts to a number (if possible) | [0.4.3](Tet)
