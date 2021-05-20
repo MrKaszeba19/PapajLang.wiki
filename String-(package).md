@@ -19,12 +19,15 @@ String.compare | STR1 STR2 function | Number | Returns 0 if S1=S2, -1 if S1<S2, 
 String.concat | STR1 STR2 function | String | Concatenates two strings | [0.4.3](Tet)
 String.crush | STR1 function | set of String | Splits a string S1 to single chars | [0.4.3](Tet)
 String.crushBy | STR1 NUM1 function | set of String | Splits a string S1 to the parts of the same length of N1 (except for the last part, if len(S1) is not divisible by N1) | [0.4.3](Tet)
+String.cut | STR EXP1 function | String | Return a string with all chars that do not meet the E1 condition | [0.5.2](Lamed) 
 String.cutBothSides | STR1 NUM1 NUM2 function | String | Return a string that has cut the first N1 and the last N2 chars of S1 string | [0.5.1](Khaf)
 String.cutLeft | STR1 NUM1 function | String | Return a string that has cut the first N1 chars of S1 string | [0.5.1](Khaf)
 String.cutRight | STR1 NUM1 function | String | Return a string that has cut the last N1 chars of S1 string | [0.5.1](Khaf)
 String.dechar | STR1 STR2 function | String | Removes all chars of S2 from a string S1 | [0.4.3](Tet)
 String.despace | STR1 function | String | Eliminates space chars | [0.4.3](Tet)
+String.enclosed | STR1 STR2 function | String | If S2 contains 1 char, then enclose a S1 string with S2's char. If S2 contains 2 chars, then enclose a S1 string with the S2's first char on the left and S2's second one on the right | [0.5.2](Lamed)
 String.eval | STR1 function | none &ast; | Runs a string like it was a PS script | [0.5.1](Khaf)
+String.filter | STR EXP1 function | String | Return a string with all chars that meet the E1 condition | [0.5.2](Lamed) 
 String.getAt | STR1 NUM1 function | Char = String(1) | Get the N1-th character of S1 | [0.5.1](Khaf)
 String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars. It is useful when having Pascal string mode on | [0.4.3](Tet)
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right | [0.4.3](Tet)
@@ -32,6 +35,7 @@ String.join | STR1 STR2 function | String | Concatenates two strings (`String.co
 String.left | STR1 NUM1 function | String | Extracts a substring from a string S1 of the first N1 letters | [0.4.3](Tet)
 String.length | STR1 function | Number | Gets string length | [0.4.3](Tet)
 String.lower | STR1 function | String | Converts all uppercase letters to lowercase | [0.5.1](Khaf)
+String.map | STR1 FUN1 function | String | Apply a F1 function to each char of a string | [0.5.2](Lamed)
 String.nthOccur | STR1 STR2 NUM1 function | Number | Returns an index of the N1-th occurence of a substring S2 in a string S1 | [0.4.3](Tet)
 String.occurs | STR1 STR2 function | Number | Returns a count of occurences of a substring S2 in a string S1 | [0.4.3](Tet)
 String.onespace | STR1 function | String | Eliminates combo space chars (e.g. "2   3" -> "2 3") | [0.4.3](Tet)
@@ -45,6 +49,12 @@ String.positionFirst | STR1 STR2 function | Number | Returns the position of the
 String.positionFrom | STR1 STR2 NUM1 function | Number | Returns the position of the next occurence of a substring S2 in a string S1, starting from N1 position | [0.4.3](Tet)
 String.positionLast | STR1 STR2 function | Number | Returns the position of the last occurence of a substring S2 in a string S1 | [0.4.3](Tet)
 String.quoted | STR1 function | String | Enclose the string with a quote like `"this"` | [0.5.2](Lamed) 
+String.reduce | STR1 FUN1 STR2 function | String | Reduce S1 left-to-right to single value using a binary function F1, starting with a S2 string as initial value of an accumulator | [0.5.2](Lamed) 
+String.reduceLeft | STR FUN1 STR2 function | String | Same as `String.reduceLeft` | [0.5.2](Lamed) 
+String.reduceRight | STR FUN1 STR2 function | String | Reduce S1 right-to-left to single value using a binary function F1, starting with a S2 string as initial value of an accumulator | [0.5.2](Lamed) 
+String.reduceFromFirst | STR1 FUN1 function | String | Reduce S1 left-to-right to single value using a binary function F1, starting with S1's first char as an initial value of an accumulator | [0.5.2](Lamed) 
+String.reduceLeftFromFirst | STR1 FUN1 function | String | Same as `String.reduceLeftFromFirst` | [0.5.2](Lamed) 
+String.reduceRightFromLast | STR1 FUN1 function | String | Reduce S1 right-to-left to single value using a binary function F1, starting with S1's last char as an initial value of an accumulator | [0.5.2](Lamed) 
 String.remove | STR1 STR2 function | String | Removes the first occurence a substring S2 from a string S1 | [0.4.3](Tet)
 String.remove | STR1 NUM1 NUM2 function | String | Removes a substring from a string S1, starting in N1 and being N2 chars long | [0.4.3](Tet)
 String.replace | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars be replaced | [0.4.3](Tet)
@@ -68,7 +78,7 @@ String.value | STR1 function | Number/String | Converts to a number (if possible
 
 &ast; – except for anything the script returns
 
-## Obsolete functions
+### Obsolete functions
 Package Function | Syntax | Output type | Purpose | Since | Latest supported version
 ---------------- | ------ | ----------- | ------- | ----- | ------------------------
 String.run | STR1 function | none &ast; | Runs a string like it was a PS script (*replaced by* `String.eval`) | [0.4.3](Tet) | [0.5.0](Yod)
@@ -83,4 +93,8 @@ String.split | STR1 function | set of String | Splits a string according to spac
 - `"hello" -> $abc` assigns `hello` string to a **abc** variable,  
 then `$abc 1 getAt println` prints `e` (a **abc**'s char of index 1)  
 and finally `$abc 1 "*" String.setAt -> $abc` creates a string with `*` inserted at the index 1 of **abc** (the string is `h*llo`), which is assigned to a variable **abc**
-
+- `"abcdef" "$" enclosed` returns `$abcdef$`
+- `"abcdef" "\'" enclosed` returns `'abcdef'`
+- `"abcdef" "{}" enclosed` returns `{abcdef}`
+- `"abcdef" fun{ getAscii 3 + makeChar } map` returns `defghi`
+- `"abcdef" ( getAscii 2 mod 1 = ) filter` returns `ace`
