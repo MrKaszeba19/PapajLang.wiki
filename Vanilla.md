@@ -30,15 +30,15 @@ toBoolean | ENT1 function | Boolean | convert to a logical value (TRUE or FALSE)
 toArray | ENT1 function | Array | build an array from N elements of the stack
 toException | ENT1 function | Exception | build an exception (if X is a string, then it creates an unraised exception with this string message)
 raiseException | ENT1 function | Exception | same as above, but it raises exception too
-isNumber | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is Number
-isBoolean | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is Boolean
-isString | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is String
-isArray | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is Array
-isNull | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is Null
-isException | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is Exception
-isLogicalExpression | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is LogicalExpression
-isFunction | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is Function
-isDateTime | ENT1 function | Boolean | return `TRUE` or `FALSE` if entity type is DateTime
+isNumber | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is Number or not
+isBoolean | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is Boolean or not
+isString | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is String or not
+isArray | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is Array or not
+isNull | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is Null or not
+isException | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is Exception or not
+isLogicalExpression | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is LogicalExpression or not
+isFunction | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is Function or not
+isDateTime | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity type is DateTime or not
 
 ### Mathematical functions
 
