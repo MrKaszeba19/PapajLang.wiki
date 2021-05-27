@@ -52,3 +52,9 @@ toArray | build an array from N elements of the stack
 toException | build an exception (if X is a string, then it creates an unraised exception with this string message)
 Date.toDateTime | builds a datetime either from a string or a real number (assuming it represents Unix epoch time)
 raiseException | same as above, but it raises exception too
+
+## Type checking
+
+Syntax: `X command`
+- `type` returns a string containing entity type, e.g. `"String"`
+- `isNumber`, `isBoolean`, `isString`, `isArray`, `isNull`, `isException`, `isLogicalExpression`, `isFunction`, `isDateTime` – return `TRUE` or `FALSE` relatively if an entity is of a type mentioned in the function
