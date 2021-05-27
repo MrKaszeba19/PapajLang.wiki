@@ -50,4 +50,5 @@ toNumber | convert to a number
 toBoolean | convert to a logical value `true` or `false`
 toArray | build an array from N elements of the stack
 toException | build an exception (if X is a string, then it creates an unraised exception with this string message)
+Date.toDateTime | builds a datetime either from a string or a real number (assuming it represents Unix epoch time)
 raiseException | same as above, but it raises exception too
