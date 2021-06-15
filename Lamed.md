@@ -25,9 +25,12 @@
 - Reintroduction of flags
 - for-each const loop
 - Vanilla functions: `shl`, `shr`
+- GUI Application:
+    * French language support
 - [Array](Array-(package)) package functions:
     * `cut`
     * `reduceStdDev`
+    * `first`, `last`
 - [Math](Math) package functions:
     * `arcsec`, `arccsc`
     * `sgn`/`sign` – sign function
@@ -37,7 +40,9 @@
     * `trimChars`, `trimCharsRight`, `trimCharsLeft`
     * `quoted`, `apostrophed`, `enclosed`
     * `map`
-
+    * `reduce`, `reduceLeft`, `reduceLeftFromFirst`, `reduceRight`, `reduceRightFromLast`
+    * `filter`, `cut`
+    * `first`, `last`
 
 ## List of planned changes
 - Runtime params rebuild
