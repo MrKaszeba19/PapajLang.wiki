@@ -81,6 +81,8 @@ Array.between | ARR1 NUM1 NUM2 function | Array | Return an array that has A1 va
 Array.subarray | ARR1 NUM1 NUM2 function | Array | Return a array that has N2 of A1's values, starting from N1 index | [0.5.1](Khaf)
 Array.filter | ARR1 EXP1 function | Array | Return an array with ARR1's elements that meet the EXP1 condition | [0.5.1](Khaf)
 Array.cut | ARR1 EXP1 function | Array | Return an array with ARR1's elements that do not meet the EXP1 condition | [0.5.2](Lamed)
+Array.first | ARR1 function | Entity | Return the first element of A1 | [0.5.2](Lamed)
+Array.last | ARR1 function | Entity | Return the last element of A1 | [0.5.2](Lamed)
 
 ### Obsolete functions
 
