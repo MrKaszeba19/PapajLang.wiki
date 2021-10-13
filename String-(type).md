@@ -10,6 +10,20 @@ String is the second entity type introduced in PS. Its debut was on April 26, 20
 - Using `sort` on a set of strings sorts them by their size – the `strsort` is found since [0.4.3](Tet).
 - Since October 1, 2020 (stable version [0.5.1](Khaf)) the strings are zero-based and evaluated in C-like style by default (it may be changed by using a directive `@stringstart`)
 
+## Arithmetics
+
+String types support following artithmetic operations:
+- `String String +` (an equivalent `String.join` or `String.concat`)
+- `String String -` (an equivalent of `String.delete`)
+- `String Number -` (an equivalent of `String.delete`)
+- `Number String *` (an equivalent of `String.copies`)
+- `String Number *` (an equivalent of `String.copies`)
+- `String Number /` (an equivalent of `String.divide`)
+- `String String /` (an equivalent of `String.divide`)
+
+**Note**: All arithmetical operations do not require any additional packages
+
+
 ## Examples
 - `"Hello world!"`
 - `"Shalom!"`
