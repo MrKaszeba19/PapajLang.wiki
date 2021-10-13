@@ -12,7 +12,7 @@ String is the second entity type introduced in PS. Its debut was on April 26, 20
 
 ## Arithmetics
 
-String types support following artithmetic operations:
+String type supports following artithmetic operations:
 - `String String +` (an equivalent `String.join` or `String.concat`)
 - `String String -` (an equivalent of `String.delete`)
 - `String Number -` (an equivalent of `String.delete`)
