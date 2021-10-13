@@ -24,7 +24,7 @@
 - Rebuild of console app core
 - Reintroduction of flags
 - for-each const loop
-- Vanilla functions: `shl`, `shr`
+- [Vanilla](Vanilla) functions: `shl`, `shr`
 - GUI Application:
     * French language support
 - [Array](Array-(package)) package functions:
@@ -48,7 +48,7 @@
 - [Console](Console) package functions:
     * `delay` (for Unix)
 - fix "." bug
-- `@fixprecision(X)`, `@maxprecision(X)`
+- Directives of `@fixprecision(X)`, `@maxprecision(X)`
 - Arithmetics on strings
 
 ## List of planned changes
