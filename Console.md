@@ -12,6 +12,7 @@ Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Console.clrscr | (*no args*) function | none | Clear the console screen | [0.5.0](Yod)
 Console.clearScreen | (*no args*) function | none | Clear the console screen | [0.5.0](Yod)
+Console.delay | NUM1 function | none | Delay the program for NUM1 milliseconds | [0.5.0](Yod)
 Console.gotoXY | NUM1 NUM2 function | none | Move the cursor to the coords of NUM1,NUM2 | [0.5.0](Yod)
 Console.textBackground | NUM1 function | none | Set the background color (using Pascal Crt color order) | [0.5.0](Yod)
 Console.textColor | NUM1 function | none | Set the foreground color (using Pascal Crt color order) | [0.5.0](Yod)
@@ -24,7 +25,6 @@ Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Console.whereX | (*no args*) function | Number | Get the X coords of the console cursor | [0.5.0](Yod)
 Console.whereY | (*no args*) function | Number | Get the Y coords of the console cursor | [0.5.0](Yod)
-Console.delay | NUM1 function | none | Delay the program for NUM1 milliseconds | [0.5.0](Yod)
 Console.startSound | NUM1 function | none | Start playing a sound at the frequency of NUM1 Hz | [0.5.0](Yod)
 Console.stopSound | (*no args*) function | none | Stop playing a sound | [0.5.0](Yod)
 
