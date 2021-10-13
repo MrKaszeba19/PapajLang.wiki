@@ -44,10 +44,10 @@ isDateTime | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity t
 
 | Package Function | Syntax | Output type | Purpose |
 | ---------------- | ------ | ----------- | ------- |
-| + | NUM1 NUM2 function | Number | add 
-| - | NUM1 NUM2 function | Number | substract
-| * | NUM1 NUM2 function | Number | multiply
-| / | NUM1 NUM2 function | Number | divide
+| + | ENT1 ENT2 function | Number | add 
+| - | ENT1 ENT2 function | Number | substract
+| * | ENT1 ENT2 function | Number | multiply
+| / | ENT1 ENT2 function | Number | divide
 | ^ | NUM1 NUM2 function | Number | power
 | pow | NUM1 NUM2 function | Number | power
 | root | NUM1 NUM2 function | Number | root
@@ -66,6 +66,12 @@ isDateTime | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity t
 | rand | (*no args*) function | Number | Return a random real from a range [0; 1)
 | shl | NUM1 NUM2 function | Number | Binary shift left
 | shr | NUM1 NUM2 function | Number | Binary shift right
+
+Available arithmetics:
+- `Number Number +`, `Number Number -`, `Number Number *`, `Number Number /`
+- `String String +`, `String String -`, `String String /`
+- `String Number -`, `String Number *`, `String Number /`
+- `Number String *`
 
 ### Conditionals and loops
 
@@ -215,6 +221,8 @@ newln | (*no args*) function | none | Start a new line
 | @unuse(PACKAGE)      | Stop using a package                                                                                    |
 | @stringstart(SSTART) | Determine if strings are zero-based or one-based                                                        |
 | @stringmode(SMODE)   | Determine if strings are interpreted a C-like way or Pascal way                                         |
+| @fixprecision(X)     | Set fixed decimal precision to X digits (X is a non-negative integer)                                   |
+| @maxprecision(X)     | Set max decimal precision to X digits (X is a non-negative integer)                                     |
 | //                   | One-line comment (only parsing text files)                                                              |
 
 *BOOL* – available values are `TRUE` or `FALSE` (or also `true`/`false`, for compatibility with older scripts)
