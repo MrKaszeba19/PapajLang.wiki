@@ -44,10 +44,10 @@ isDateTime | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity t
 
 | Package Function | Syntax | Output type | Purpose |
 | ---------------- | ------ | ----------- | ------- |
-| + | ENT1 ENT2 function | Number | add 
-| - | ENT1 ENT2 function | Number | substract
-| * | ENT1 ENT2 function | Number | multiply
-| / | ENT1 ENT2 function | Number | divide
+| + | ENT1 ENT2 function | Entity | add 
+| - | ENT1 ENT2 function | Entity | substract
+| * | ENT1 ENT2 function | Entity | multiply
+| / | ENT1 ENT2 function | Entity | divide
 | ^ | NUM1 NUM2 function | Number | power
 | pow | NUM1 NUM2 function | Number | power
 | root | NUM1 NUM2 function | Number | root
