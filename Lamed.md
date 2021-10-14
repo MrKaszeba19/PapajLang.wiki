@@ -26,7 +26,7 @@
 - for-each const loop
 - [Vanilla](Vanilla) functions: `shl`, `shr`
 - GUI Application:
-    * French language support
+    * Extended language support: French, Dutch, German
 - [Array](Array-(package)) package functions:
     * `cut`
     * `reduceStdDev`
