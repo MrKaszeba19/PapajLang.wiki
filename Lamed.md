@@ -29,9 +29,11 @@
     * Extended language support: French, Dutch, German
 - [Array](Array-(package)) package functions:
     * `cut`
+    * `cutZeros`, `cutEmptyStrings`, `cutNulls`
     * `reduceStdDev`
     * `first`, `last`
     * `crushBy`
+    * `reduceGCD`, `reduceLCM`
 - [Math](Math) package functions:
     * `arcsec`, `arccsc`
     * `sgn`/`sign` – sign function
@@ -44,7 +46,8 @@
     * `reduce`, `reduceLeft`, `reduceLeftFromFirst`, `reduceRight`, `reduceRightFromLast`
     * `filter`, `cut`
     * `first`, `last`
-    * `delete`, `copies`, `divide`, `removeMatching`
+    * `delete`, `copies`, `divide`, `removeMatching`, `translate`
+    * `compare`, `isEmpty`
 - [Console](Console) package functions:
     * `delay` (for Unix)
 - fix "." bug
