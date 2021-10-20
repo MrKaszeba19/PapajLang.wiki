@@ -27,6 +27,8 @@
 - [Vanilla](Vanilla) functions: `shl`, `shr`
 - GUI Application:
     * Extended language support: French, Dutch, German
+    * More advanced file management
+    * Source code window and output window are resizable
 - [Array](Array-(package)) package functions:
     * `cut`
     * `cutZeros`, `cutEmptyStrings`, `cutNulls`
