@@ -37,6 +37,7 @@ String.first | STR1 function | String | Return the first char of S1 | [0.5.2](La
 String.getAt | STR1 NUM1 function | Char = String(1) | Get the N1-th character of S1 | [0.5.1](Khaf)
 String.inC | STR1 String.inC | String | Get a C/C++/Java-like formatted string (with `\t`, `\n` etc.) and transform it by inserting respective ASCII chars. It is useful when having Pascal string mode on | [0.4.3](Tet)
 String.insert | STR1 STR2 NUM1 function | String | Inserts a string S2 into the string S1 in the position N1, making the following chars shift right | [0.4.3](Tet)
+String.isEmpty | STR1 function | String | Determine if the string is empty (has no chars) | [0.5.2](Lamed)
 String.join | STR1 STR2 function | String | Concatenates two strings (`String.concat` alias) | [0.5.1](Khaf)
 String.left | STR1 NUM1 function | String | Extracts a substring from a string S1 of the first N1 letters | [0.4.3](Tet)
 String.last | STR1 function | String | Return the last char of S1 | [0.5.2](Lamed)
@@ -79,6 +80,7 @@ String.strreduceLeftFromFirst | STR1 FUN1 function | String | Same as `String.st
 String.strreduceRightFromLast | STR1 FUN1 function | String | Reduce S1 right-to-left to single value using a binary function F1, starting with S1's last char as an initial value of an accumulator | [0.5.2](Lamed) 
 String.substring | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1, starting in N1 and being N2 chars long | [0.4.3](Tet)
 String.system | STR1 function | none | Execute a command being included in S1 | [0.4.3](Tet)
+String.translate | STR1 STR2 STR3 function | String | Translates the S1's chars using the map between the chars of S2 and the chars of S3. All S1's chars that match the N-th char of S2 will be translated to the N-th char of S3. Note that the lengths of S2 and S3 must be the same. | [0.5.2](Lamed) 
 String.trim | STR1 function | String | Eliminates whitespace on the both left and right sides | [0.4.3](Tet)
 String.trimLeft | STR1 function | String | Eliminates whitespace on the left side | [0.4.3](Tet)
 String.trimRight | STR1 function | String | Eliminates whitespace on the right side | [0.4.3](Tet)
@@ -111,3 +113,4 @@ and finally `$abc 1 "*" String.setAt -> $abc` creates a string with `*` inserted
 - `"abcdef" "{}" enclosed` returns `{abcdef}`
 - `"abcdef" fun{ getAscii 3 + makeChar } map` returns `defghi`
 - `"abcdef" ( getAscii 2 mod 1 = ) filter` returns `ace`
+- `"abcdefghijkl" "degf" "0123" String.translate` returns `abc0132hijkl`
