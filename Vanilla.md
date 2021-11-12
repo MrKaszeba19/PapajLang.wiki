@@ -23,7 +23,7 @@ NaN | Number | Not a Number (yep, it sounds weird)
 
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
-type | ENT1 function | String | | Check the type of the value being on the top of the stack
+type | ENT1 function | String | Check the type of the value being on the top of the stack
 toString | ENT1 function | String | convert to a string
 toNumber | ENT1 function | Number | convert to a number
 toBoolean | ENT1 function | Boolean | convert to a logical value (TRUE or FALSE)
