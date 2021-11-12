@@ -24,9 +24,9 @@
 - Rebuild of console app core
 - Reintroduction of flags
 - for-each const loop
-- [Vanilla](Vanilla) functions: `shl`, `shr`
+- [Vanilla](Vanilla) functions: `shl`, `shr`, `numsort`
 - GUI Application:
-    * Extended language support: French, Dutch, German
+    * Extended language support: French, Dutch, German, Afrikaans, Russian
     * More advanced file management
     * Source code window and output window are resizable
 - [Array](Array-(package)) package functions:
@@ -36,6 +36,11 @@
     * `first`, `last`
     * `crushBy`
     * `reduceGCD`, `reduceLCM`
+    * `pad`, `padRight`, `padLeft`, `padEntities`, `padEntitiesRight`, `padEntitiesLeft`, `padSpaces`, `padSpacesRight`, `padSpacesLeft`, `padNulls`, `padNullsRight`, `padNullsLeft`, `padZeros`, `padZerosRight`, `padZerosLeft`, `padEmptyStrings`, `padEmptyStringsRight`, `padEmptyStringsLeft`
+    * `trim`, `trimLeft`, `trimRight`, `trimNulls`, `trimNullsRight`, `trimNullsLeft`, `trimEntities`, `trimEntitiesRight`, `trimEntitiesLeft`
+    * `randomFrom`
+    * `distinctNumbers`, `distinctStrings`, `distinct`
+    * `sort`
 - [Math](Math) package functions:
     * `arcsec`, `arccsc`
     * `sgn`/`sign` – sign function
