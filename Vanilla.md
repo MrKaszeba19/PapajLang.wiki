@@ -140,7 +140,7 @@ clone | N1 function | set of Entity | Clone the last N1 values of the stack
 keep | N1 function | none | Keep the last N1 values of the stack
 copy | N1 function | set of Entity | Copy the last N1 values of the stack
 sort | N1 function | none | Sort the values of the last N1 values of the stack numerically
-numsort | N1 function | none | Sort the values of the last N1 values of the stack numerically
+numsort | N1 function | none | Sort the values of the last N1 values of the stack numerically (since [0.5.2](Lamed))
 strsort | N1 function | none | Sort the strings of the last N1 values of the stack alphabetically
 mcopy | N1 function | none | Copy the top n values on the stack and put them on the stack in reversed order
 rem | (*no args*) function | none | Remove a value from the top of the stack
