@@ -26,21 +26,21 @@
 - for-each const loop
 - [Vanilla](Vanilla) functions: `shl`, `shr`, `numsort`
 - GUI Application:
-    * Extended language support: French, Dutch, German, Afrikaans, Russian
+    * Extended language support: Afrikaans, French, Dutch, German, Macedonian, Norwegian, Russian, Swedish
     * More advanced file management
     * Source code window and output window are resizable
 - [Array](Array-(package)) package functions:
     * `cut`
     * `cutZeros`, `cutEmptyStrings`, `cutNulls`
+    * `distinctNumbers`, `distinctStrings`, `distinct`
     * `reduceStdDev`
     * `first`, `last`
     * `crushBy`
-    * `reduceGCD`, `reduceLCM`
     * `pad`, `padRight`, `padLeft`, `padEntities`, `padEntitiesRight`, `padEntitiesLeft`, `padSpaces`, `padSpacesRight`, `padSpacesLeft`, `padNulls`, `padNullsRight`, `padNullsLeft`, `padZeros`, `padZerosRight`, `padZerosLeft`, `padEmptyStrings`, `padEmptyStringsRight`, `padEmptyStringsLeft`
-    * `trim`, `trimLeft`, `trimRight`, `trimNulls`, `trimNullsRight`, `trimNullsLeft`, `trimEntities`, `trimEntitiesRight`, `trimEntitiesLeft`
     * `randomFrom`
-    * `distinctNumbers`, `distinctStrings`, `distinct`
+    * `reduceGCD`, `reduceLCM`, `reduceMoment`
     * `sort`
+    * `trim`, `trimLeft`, `trimRight`, `trimNulls`, `trimNullsRight`, `trimNullsLeft`, `trimEntities`, `trimEntitiesRight`, `trimEntitiesLeft`
 - [Math](Math) package functions:
     * `arcsec`, `arccsc`
     * `sgn`/`sign` – sign function
@@ -55,6 +55,13 @@
     * `first`, `last`
     * `delete`, `copies`, `divide`, `removeMatching`, `translate`
     * `compare`, `isEmpty`
+    * `factorize`, `primeDistribution`, `leastPrimeDivisor`
+    * `randomIntRange`, `randomRealRange`
+    * `euclidean`
+    * `erf`, `erfc`
+    * `fomega`, `fOmega` (and `countDistinctFactors', `countAllFactors` as aliases)
+    * `fLiouville` and `fLambda` as alias
+    * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
 - [Console](Console) package functions:
     * `delay` (for Unix)
 - fix "." bug
