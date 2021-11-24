@@ -64,13 +64,13 @@
     * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
 - [Console](Console) package functions:
     * `delay` (for Unix)
+- Directives of `@fixprecision(X)`, `@maxprecision(X)`
+- Arithmetics on strings
 - fix bugs and errors
     * "." bug
     * multidimensional arrays issue
     * arrays in arrays issue
     * T distribution bug
-- Directives of `@fixprecision(X)`, `@maxprecision(X)`
-- Arithmetics on strings
 
 ## List of planned changes
 - Runtime params rebuild
