@@ -96,6 +96,7 @@ Array.reduceMin | ARR1 function | Number | minimal value of the elements of A1 |
 Array.reduceMax | ARR1 function | Number | maximal value of the elements of A1 | [0.5.0](Yod)
 Array.reduceGCD | ARR1 function | Number | Greatest common divisor (GCD) of the elements of A1 | [0.5.2](Lamed)
 Array.reduceLCM | ARR1 function | Number | Least common multiple (LCM) of the elements of A1 | [0.5.2](Lamed)
+Array.reduceMoment | ARR1 NUM1 function | Number | N-th moment of the elements of A1 | [0.5.2](Lamed)
 Array.right | ARR1 NUM1 function | Array | Build an array of the last N1 elements | [0.5.1](Khaf)
 Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array and return the new array (preserving the previous state) | [0.5.1](Khaf)
 Array.setAt! | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array and return the new array (overwriting the previous state) | [0.5.1](Khaf)
