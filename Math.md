@@ -51,6 +51,10 @@ Math.isNatural | NUM1 function | Boolean | checks if a number is natural (non-ne
 Math.divides | NUM1 NUM2 function | Boolean | Returns TRUE if NUM1 divides NUM2 (i.e. `NUM1 mod NUM2 = 0`), and returns FALSE otherwise | [0.5.1](Khaf).1
 Math.gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
 Math.gammaln | NUM1 function | Number | Returns a natural logarithm of [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
+Math.erf | NUM1 function | Number | error function | [0.5.2](Lamed) 
+Math.erfc | NUM1 function | Number | complementary error function | [0.5.2](Lamed) 
+Math.randomIntRange | NUM1 NUM2 function | Number | Get a random integer from the range of [a, b] | [0.5.2](Lamed) 
+Math.randomRealRange | NUM1 NUM2 function | Number | Get a random real number from the range of [a, b) | [0.5.2](Lamed) 
 
 ### Trigonometric and hyperbolic functions
 Package Function | Syntax | Output type | Purpose | Since
@@ -125,6 +129,10 @@ Math.distT | NUM1 NUM2 function | Number | Returns a [CDF](https://en.wikipedia.
 Math.funcT | NUM1 NUM2 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
 Math.randomT | NUM1 function | Number | Generate a random number using Student's t-distribution (ν = NUM1) | [0.5.1](Khaf)
 Math.genT | NUM1 NUM2 function | set of Number | Generate N1 random numbers using Student's t-distribution (ν = NUM2) | [0.5.1](Khaf)
+Math.distBeta | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of the beta distribution (α = NUM2, β = NUM3) | [0.5.2](Lamed)
+Math.funcBeta | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of the beta distribution (α = NUM2, β = NUM3) | [0.5.2](Lamed)
+Math.randomBeta | NUM1 NUM2 function | Number | Generate a random number using the beta distribution (α = NUM1, β = NUM2) | [0.5.2](Lamed)
+Math.genBeta | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using the beta distribution (α = NUM2, β = NUM3) | [0.5.2](Lamed)
 
 ### Number theory
 Package Function | Syntax | Output type | Purpose | Since
@@ -133,13 +141,23 @@ Math.genDivisors | NUM1 function | set of Number | Generate all divisors of NUM1
 Math.genNaturalDivisors | NUM1 function | set of Number | Generate all positive divisors of NUM1 | [0.5.1](Khaf).1
 Math.countNaturalDivisors | NUM1 function | Number | Return the count of N1's natural divisors | [0.5.1](Khaf).2
 Math.sumNaturalDivisors | NUM1 function | Number | Return the sum of N1's natural divisors | [0.5.1](Khaf).2
-Math.fTau | NUM1 function | Number | Alias for `Math.countNaturalDivisors` | [0.5.1](Khaf).2
-Math.fSigma | NUM1 function | Number | Alias for `Math.sumNaturalDivisors` | [0.5.1](Khaf).2
+Math.factorize | NUM1 function | set(2) of Number | Divides N1 to 2 factors, one of which is prime | [0.5.2](Lamed) 
+Math.primeDistribution | NUM1 function | set of Number | Divides N1 to all prime factors | [0.5.2](Lamed) 
+Math.leastPrimeDivisor | NUM1 function | Number | Get the least prime divisor of N1 | [0.5.2](Lamed) 
+Math.euclidean | NUM1 NUM2 function | Number | Get the [Bezout coefficients](https://en.wikipedia.org/wiki/Bézout's_identity) of N1 and N2 using extended Euclidean algorithm | [0.5.2](Lamed) 
+Math.countDistinctFactors | NUM1 function | Number | Count all distinct prime factors of N1 | [0.5.2](Lamed) 
+Math.countAllFactors | NUM1 function | Number | Count all prime factors of N1 | [0.5.2](Lamed) 
+Math.fEuler | NUM1 function | Number |  Return the value of [Euler's totient function](https://en.wikipedia.org/wiki/Euler's_totient_function) for NUM1 number | [0.5.1](Khaf).2
+Math.fLiouville | NUM1 function | Number | [Liouville function](https://en.wikipedia.org/wiki/Liouville_function) | [0.5.2](Lamed)
+Math.fLambda | NUM1 function | Number | Same as `Math.fLiouville` | [0.5.2](Lamed) 
 Math.fMobius | NUM1 function | Number | Return the value of [Möbius function](https://en.wikipedia.org/wiki/Möbius_function) for NUM1 number | [0.5.1](Khaf).2
 Math.fMu | NUM1 function | Number | Alias for `Math.fMobius` | [0.5.1](Khaf).2
-Math.fEuler | NUM1 function | Number |  Return the value of [Euler's totient function](https://en.wikipedia.org/wiki/Euler's_totient_function) for NUM1 number | [0.5.1](Khaf).2
+Math.fomega | NUM1 function | Number | Same as `Math.countDistinctFactors` | [0.5.2](Lamed) 
+Math.fOmega | NUM1 function | Number | Same as `Math.countAllFactors` | [0.5.2](Lamed) 
 Math.fPhi | NUM1 function | Number | ALias for `Math.fEuler` | [0.5.1](Khaf).2
 Math.fPi | NUM1 function | Number | Return the value of [pi function](https://en.wikipedia.org/wiki/Prime-counting_function) for NUM1 number | [0.5.1](Khaf).2
+Math.fSigma | NUM1 function | Number | Alias for `Math.sumNaturalDivisors` | [0.5.1](Khaf).2
+Math.fTau | NUM1 function | Number | Alias for `Math.countNaturalDivisors` | [0.5.1](Khaf).2
 
 
 ## List of obsolete Math functions
@@ -151,3 +169,4 @@ Math.arcsinh | NUM1 function | Number | hyperbolic area sine | [0.5.0](Yod) | [0
 Math.arccosh | NUM1 function | Number | hyperbolic area cosine | [0.5.0](Yod) | [0.5.1](Khaf).2
 Math.arctanh | NUM1 function | Number | hyperbolic area tangent | [0.5.0](Yod) | [0.5.1](Khaf).2
 Math.arccoth | NUM1 function | Number | hyperbolic area cotangent | [0.5.0](Yod) | [0.5.1](Khaf).2
+
