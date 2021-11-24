@@ -64,7 +64,11 @@
     * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
 - [Console](Console) package functions:
     * `delay` (for Unix)
-- fix "." bug
+- fix bugs and errors
+    * "." bug
+    * multidimensional arrays issue
+    * arrays in arrays issue
+    * T distribution bug
 - Directives of `@fixprecision(X)`, `@maxprecision(X)`
 - Arithmetics on strings
 
