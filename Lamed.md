@@ -59,7 +59,7 @@
     * `randomIntRange`, `randomRealRange`
     * `euclidean`
     * `erf`, `erfc`
-    * `fomega`, `fOmega` (and `countDistinctFactors', `countAllFactors` as aliases)
+    * `fomega`, `fOmega` (and `countDistinctFactors`, `countAllFactors` as aliases)
     * `fLiouville` and `fLambda` as alias
     * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
 - [Console](Console) package functions:
