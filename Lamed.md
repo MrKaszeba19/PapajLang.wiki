@@ -38,13 +38,22 @@
     * `crushBy`
     * `pad`, `padRight`, `padLeft`, `padEntities`, `padEntitiesRight`, `padEntitiesLeft`, `padSpaces`, `padSpacesRight`, `padSpacesLeft`, `padNulls`, `padNullsRight`, `padNullsLeft`, `padZeros`, `padZerosRight`, `padZerosLeft`, `padEmptyStrings`, `padEmptyStringsRight`, `padEmptyStringsLeft`
     * `randomFrom`
-    * `reduceGCD`, `reduceLCM`, `reduceMoment`
+    * `reduceGCD`, `reduceLCM`
     * `sort`
     * `trim`, `trimLeft`, `trimRight`, `trimNulls`, `trimNullsRight`, `trimNullsLeft`, `trimEntities`, `trimEntitiesRight`, `trimEntitiesLeft`
 - [Math](Math) package functions:
     * `arcsec`, `arccsc`
     * `sgn`/`sign` – sign function
     * inverse hyperbolic functions – `arsinh`, `arcosh`, `artanh`, `arcoth`, `arsech`, `arcsch`
+    * `moment`, `quantile`
+    * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
+    * `factorize`, `primeDistribution`, `leastPrimeDivisor`
+    * `randomIntRange`, `randomRealRange`
+    * `euclidean` and its alias `bezoutCoefs`
+    * `erf`, `erfc`
+    * `fomega`, `fOmega` (and `countDistinctFactors`, `countAllFactors` as aliases)
+    * `fLiouville` and `fLambda` as alias
+    * `isSquareFree`
 - [String](String-(package)) package functions:
     * `padChars`, `padCharsRight`, `padCharsLeft`
     * `trimChars`, `trimCharsRight`, `trimCharsLeft`
@@ -55,13 +64,6 @@
     * `first`, `last`
     * `delete`, `copies`, `divide`, `removeMatching`, `translate`
     * `compare`, `isEmpty`
-    * `factorize`, `primeDistribution`, `leastPrimeDivisor`
-    * `randomIntRange`, `randomRealRange`
-    * `euclidean`
-    * `erf`, `erfc`
-    * `fomega`, `fOmega` (and `countDistinctFactors`, `countAllFactors` as aliases)
-    * `fLiouville` and `fLambda` as alias
-    * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
 - [Console](Console) package functions:
     * `delay` (for Unix)
 - Directives of `@fixprecision(X)`, `@maxprecision(X)`
