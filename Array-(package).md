@@ -96,7 +96,6 @@ Array.reduceMin | ARR1 function | Number | minimal value of the elements of A1 |
 Array.reduceMax | ARR1 function | Number | maximal value of the elements of A1 | [0.5.0](Yod)
 Array.reduceGCD | ARR1 function | Number | Greatest common divisor (GCD) of the elements of A1 | [0.5.2](Lamed)
 Array.reduceLCM | ARR1 function | Number | Least common multiple (LCM) of the elements of A1 | [0.5.2](Lamed)
-Array.reduceMoment | ARR1 NUM1 function | Number | N-th moment of the elements of A1 | [0.5.2](Lamed)
 Array.right | ARR1 NUM1 function | Array | Build an array of the last N1 elements | [0.5.1](Khaf)
 Array.setAt | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array and return the new array (preserving the previous state) | [0.5.1](Khaf)
 Array.setAt! | ARR1 NUM1 ENT1 function | Array | set E1 as N1-th element of A1 array and return the new array (overwriting the previous state) | [0.5.1](Khaf)
@@ -126,7 +125,7 @@ Array.weave | ARR1 ARR2 function | Array | Join two arrays, where odd indexes ha
 
 ### Obsolete functions
 
-So far the only obsolete function is `insertAt`, that was officially included in [Leviathan](Leviathan) for 2 days, between 11/2/2020 and 11/4/2020.
+So far the only obsolete function are `insertAt` and `reduceMoment`, that were officially included in [Leviathan](Leviathan) for 2 days (namely 11/2/2020–11/4/2020 and 11/24/2021–11/26/2021 respectively).
 The following functions still exist, but their purpose changed slightly.
 
 Package Function | Syntax | Output type | Purpose | Since | Last version supported
