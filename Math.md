@@ -86,7 +86,14 @@ Math.arcsch | NUM1 function | Number | hyperbolic area cosecant | [0.5.2](Lamed)
 Math.toDegrees | NUM1 function | Number | convert radians to degrees | [0.5.0](Yod)
 Math.toRadians | NUM1 function | Number | convert degrees to radians | [0.5.0](Yod)
 
-### Statistics
+### Statistics – general functions
+
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
+Math.moment | ARR1 NUM1 function | Number | N-th moment of the elements of A1 | [0.5.2](Lamed)
+Math.quantile | ARR1 NUM1 function | Number | a (1/N)-quantile of A1 (i.e. if `N1 = 0.25 = 1/4`, then the first 4-quantile, and if `N1 = 0.5 = 2/4` then the second 4-quantile etc.) | [0.5.2](Lamed)
+
+### Statistics – distribution functions
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.distNormStd | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.4.3](Tet)
@@ -145,6 +152,7 @@ Math.factorize | NUM1 function | set(2) of Number | Divides N1 to 2 factors, one
 Math.primeDistribution | NUM1 function | set of Number | Divides N1 to all prime factors | [0.5.2](Lamed) 
 Math.leastPrimeDivisor | NUM1 function | Number | Get the least prime divisor of N1 | [0.5.2](Lamed) 
 Math.euclidean | NUM1 NUM2 function | Number | Get the [Bezout coefficients](https://en.wikipedia.org/wiki/Bézout's_identity) of N1 and N2 using extended Euclidean algorithm | [0.5.2](Lamed) 
+Math.bezoutCoefs | NUM1 NUM2 function | Number | Same as `Math.euclidean` | [0.5.2](Lamed) 
 Math.countDistinctFactors | NUM1 function | Number | Count all distinct prime factors of N1 | [0.5.2](Lamed) 
 Math.countAllFactors | NUM1 function | Number | Count all prime factors of N1 | [0.5.2](Lamed) 
 Math.fEuler | NUM1 function | Number |  Return the value of [Euler's totient function](https://en.wikipedia.org/wiki/Euler's_totient_function) for NUM1 number | [0.5.1](Khaf).2
@@ -154,10 +162,11 @@ Math.fMobius | NUM1 function | Number | Return the value of [Möbius function](h
 Math.fMu | NUM1 function | Number | Alias for `Math.fMobius` | [0.5.1](Khaf).2
 Math.fomega | NUM1 function | Number | Same as `Math.countDistinctFactors` | [0.5.2](Lamed) 
 Math.fOmega | NUM1 function | Number | Same as `Math.countAllFactors` | [0.5.2](Lamed) 
-Math.fPhi | NUM1 function | Number | ALias for `Math.fEuler` | [0.5.1](Khaf).2
+Math.fPhi | NUM1 function | Number | Alias for `Math.fEuler` | [0.5.1](Khaf).2
 Math.fPi | NUM1 function | Number | Return the value of [pi function](https://en.wikipedia.org/wiki/Prime-counting_function) for NUM1 number | [0.5.1](Khaf).2
 Math.fSigma | NUM1 function | Number | Alias for `Math.sumNaturalDivisors` | [0.5.1](Khaf).2
 Math.fTau | NUM1 function | Number | Alias for `Math.countNaturalDivisors` | [0.5.1](Khaf).2
+Math.isSquareFree | NUM1 function | Boolean | Determine if a number is square-free | [0.5.2](Lamed)
 
 
 ## List of obsolete Math functions
