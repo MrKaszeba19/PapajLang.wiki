@@ -140,6 +140,10 @@ Math.distBeta | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wi
 Math.funcBeta | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of the beta distribution (α = NUM2, β = NUM3) | [0.5.2](Lamed)
 Math.randomBeta | NUM1 NUM2 function | Number | Generate a random number using the beta distribution (α = NUM1, β = NUM2) | [0.5.2](Lamed)
 Math.genBeta | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using the beta distribution (α = NUM2, β = NUM3) | [0.5.2](Lamed)
+Math.distF | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of Fisher-Snedecor (F) distribution (d1 = NUM2, d2 = NUM3) | [0.5.2](Lamed)
+Math.funcF | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of Fisher-Snedecor (F) distribution (d1 = NUM2, d2 = NUM3) | [0.5.2](Lamed)
+Math.randomF | NUM1 NUM2 function | Number | Generate a random number using Fisher-Snedecor (F) distribution (d1 = NUM1, d2 = NUM2) | [0.5.2](Lamed)
+Math.genF | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using Fisher-Snedecor (F) distribution (d1 = NUM2, d2 = NUM3) | [0.5.2](Lamed)
 
 ### Number theory
 Package Function | Syntax | Output type | Purpose | Since
