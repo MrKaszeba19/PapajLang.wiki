@@ -47,6 +47,7 @@
     * inverse hyperbolic functions – `arsinh`, `arcosh`, `artanh`, `arcoth`, `arsech`, `arcsch`
     * `moment`, `quantile`
     * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
+    * Fisher-Snedecor (F) distribution functions: `distF`, `funcF`, `randomF`, `genF`
     * `factorize`, `primeDistribution`, `leastPrimeDivisor`
     * `randomIntRange`, `randomRealRange`
     * `euclidean` and its alias `bezoutCoefs`
