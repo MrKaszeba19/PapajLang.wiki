@@ -24,11 +24,17 @@
 - Rebuild of console app core
 - Reintroduction of flags
 - for-each const loop
+- syntax rework – RPN does not require spaces between `()`, `[]` and `{}` – allow e.g. `if (true) {true}`
+    * Note that it does not apply between `}{`, `)(`, `][` – `if(true){true}` is not allowed
 - [Vanilla](Vanilla) functions: `shl`, `shr`, `numsort`
 - GUI Application:
-    * Extended language support: Afrikaans, French, Dutch, German, Macedonian, Norwegian, Russian, Swedish
+    * Extended language support: Afrikaans, Croatian, French, Dutch, German, Macedonian, Norwegian, Portuguese, Russian, Serbian, Slovene, Swedish
     * More advanced file management
     * Source code window and output window are resizable
+    * Switch that allows the output window be cleared after each run or not
+    * Ability to run script in an external terminal window
+- Allow `$t $f filter` with functions instead of logical expressions (for $t being either array or string)
+- Allow `$t $f cut` with functions instead of logical expressions (for $t being either array or string)
 - [Array](Array-(package)) package functions:
     * `cut`
     * `cutZeros`, `cutEmptyStrings`, `cutNulls`
@@ -46,6 +52,7 @@
     * `sgn`/`sign` – sign function
     * inverse hyperbolic functions – `arsinh`, `arcosh`, `artanh`, `arcoth`, `arsech`, `arcsch`
     * `moment`, `quantile`
+    * `tertile`, `quartile`, `octile`, `decile`, `hexadecile`, `percentile`
     * Beta distribution functions: `distBeta`, `funcBeta`, `randomBeta`, `genBeta`
     * Fisher-Snedecor (F) distribution functions: `distF`, `funcF`, `randomF`, `genF`
     * `factorize`, `primeDistribution`, `leastPrimeDivisor`
@@ -65,8 +72,14 @@
     * `first`, `last`
     * `delete`, `copies`, `divide`, `removeMatching`, `translate`
     * `compare`, `isEmpty`
+- Move `String.system` to `Console.system`
 - [Console](Console) package functions:
     * `delay` (for Unix)
+    * `UserName`, `UserHome`
+    * `HostName`
+    * `OSName`, `OSDistribution` (and its alias `OSDist`), `OSVersion`
+    * `CPUBits`, `CPUArchitecture` (and its alias `CPUArch`)
+    * `UserShell` (for Unix only)
 - Directives of `@fixprecision(X)`, `@maxprecision(X)`
 - Arithmetics on strings
 - fix bugs and errors
