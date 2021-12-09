@@ -88,6 +88,7 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 - [Yod](Yod) (v.0.5.0)
 - **[Khaf](Khaf) (v.0.5.1)**
 - *[Lamed](Lamed) (v.0.5.2)*
+- *[Mem](Mem) (v.0.5.3)*
 
 **Development version:**
 - [Leviathan](Leviathan)
