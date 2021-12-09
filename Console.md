@@ -18,6 +18,17 @@ Console.textBackground | NUM1 function | none | Set the background color (using 
 Console.textColor | NUM1 function | none | Set the foreground color (using Pascal Crt color order) | [0.5.0](Yod)
 Console.textColour | NUM1 function | none | British alias for `textColor` | [0.5.1](Khaf)
 Console.runCommand | STR1 function | String | Run a console command provided in STR1 | [0.5.0](Yod)
+Console.system | STR1 function | String | Execute a command being included in S1 | [0.5.2](Lamed)
+Console.UserName | (*no args*) function | String | Return a string containing the user name | [0.5.2](Lamed)
+Console.UserHome | (*no args*) function | String | Return a string containing the user's home directory | [0.5.2](Lamed) 
+Console.HostName | (*no args*) function | String | Return a string containing the computer name | [0.5.2](Lamed)
+Console.OSName | (*no args*) function | String | Return a string containing the name of the operating system (OS) | [0.5.2](Lamed)
+Console.OSDistribution | (*no args*) function | String | Return a string containing the nickname (distribution) of an OS | [0.5.2](Lamed)
+Console.OSDist | (*no args*) function | String | Alias for `Console.OSDistribution` | [0.5.2](Lamed)
+Console.OSVersion | (*no args*) function | String | Return a string containing the OS version | [0.5.2](Lamed)
+Console.CPUArchitecture | (*no args*) function | String | Return a string containing the CPU architecture name | [0.5.2](Lamed)
+Console.CPUArch | (*no args*) function | String | Alias for `Console.CPUArchitecture` | [0.5.2](Lamed)
+Console.CPUBits | (*no args*) function | Number | Return the amount of bits of CPU architecture | [0.5.2](Lamed)
 
 ## List of Console functions for Windows users
 
@@ -49,3 +60,4 @@ Console.textUnderlineOff | (*no args*) function | none | Turn underline text mod
 Console.textBlinkOff | (*no args*) function | none | Turn blinking text mode off | [0.5.0](Yod)
 Console.textFastBlinkOff | (*no args*) function | none | Turn fast blinking text mode off | [0.5.0](Yod)
 Console.textInverseOff | (*no args*) function | none | Turn inverse text mode off | [0.5.0](Yod)
+Console.UserShell | (*no args*) function | String | Return a string containing the user's Unix shell path | [0.5.2](Lamed)
