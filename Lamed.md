@@ -11,7 +11,7 @@
 - Lines of code: probably more than 13,000
 - Number of functions: probably more than 350 + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
-- Number of entity types: 9
+- Number of entity types: 9 (10 with quasitypes)
 - Number of packages: probably 7
 - About to be tested on: 
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu, Debian, Manjaro)
