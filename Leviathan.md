@@ -6,7 +6,7 @@
 - Version Type: development version
 - First release date: January 12, 2018 
 - Final release date: *a day after the heat death of the Universe* (lit. never)
-- Stable precedessor: *de facto* [Dalet](Dalet) (v.0.3.0), *de jure* the latest stable release ([Tet](Tet) (v.0.4.3) as of August 2020)
+- Stable precedessor: *de facto* [Dalet](Dalet) (v.0.3.0), *de jure* the latest stable release ([Khaf](Khaf) (v.0.5.1) as of November 30, 2021)
 - Stable successor: *none*
 - Language: FreePascal
 - Lines of code: 5000+ (as of August 2020)
