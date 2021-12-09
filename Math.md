@@ -105,7 +105,7 @@ Package Function | Syntax | Output type | Purpose | Since
 Math.distNormStd | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.4.3](Tet)
 Math.funcNormStd | NUM1 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
 Math.randomNormStd | (*no args*) function | Number | Generate a random number using standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
-Math.genNormStd | N1 function | set of Number | Generate N1 random numbers using standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
+Math.genNormStd | NUM1 function | set of Number | Generate N1 random numbers using standard normal distribution (μ = 0, σ = 1) | [0.5.0](Yod)
 Math.distNorm | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of normal distribution (μ = NUM2, σ = NUM3) | [0.4.3](Tet)
 Math.funcNorm | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of normal distribution (μ = NUM2, σ = NUM3) | [0.5.0](Yod)
 Math.randomNorm | NUM1 NUM2 function | Number | Generate a random number using normal distribution (μ = NUM1, σ = NUM2) | [0.5.0](Yod)
