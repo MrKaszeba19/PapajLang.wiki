@@ -22,8 +22,8 @@
 The first commit of Leviathan occured on January 12, 2018 right after the release of [0.3.0](Dalet) version. Leviathan is about to be an unstable build of RPN Calculator in order to keep the stable branches safe and unchanged – unless some severe vulnerabilities, which might be discovered in Leviathan, are found. This version is named after the Biblical monster – Leviathan (biblical לִוְיָתָן, modern לווייתן).
 
 
-![](https://i.ytimg.com/vi/vCaCyR4VBIk/maxresdefault.jpg)
-Art wallpaper of Leviathan monster ([link](https://i.ytimg.com/vi/vCaCyR4VBIk/maxresdefault.jpg) to the original)
+![](https://cdn3.lifepersona.com/GR3xNm/biblical-sea-monsters.jpg)
+Art wallpaper of Leviathan monster ([link](https://www.lifepersona.com/biblical-sea-monsters-10-curiosities-of-the-leviathan-and-the-behemoth) to the source page)
 
 ## Code
 
