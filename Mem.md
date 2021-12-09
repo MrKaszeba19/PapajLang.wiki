@@ -1,0 +1,18 @@
+**Mem** (v.0.5.3) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced. It is named after the thirteenth letter of Hebrew alphabet – mem (מ). 
+
+## Details and features
+- Name: **Mem**
+- Version Code: 0.5.2
+- Version Type: [Generation 3](RPN-Calculator#gen3) build
+- Release Date: *soon*
+- Stable precedessor: [Lamed](Lamed) (v.0.5.2)
+- Stable successor: *soon*
+- Language: FreePascal
+- Lines of code: probably more than 14,000
+- Number of functions: probably more than 350 + user-defined ones
+- Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
+- Number of entity types: probably 13
+- Number of packages: probably more than 8
+- About to be tested on: 
+    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian, Manjaro)
+    * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
