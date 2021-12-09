@@ -92,6 +92,12 @@ Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 Math.moment | ARR1 NUM1 function | Number | N-th moment of the elements of A1 | [0.5.2](Lamed)
 Math.quantile | ARR1 NUM1 function | Number | a (1/N)-quantile of A1 (i.e. if `N1 = 0.25 = 1/4`, then the first 4-quantile, and if `N1 = 0.5 = 2/4` then the second 4-quantile etc.) | [0.5.2](Lamed)
+Math.tertile | ARR1 NUM1 function | Number | the N1-th tertile (3-quantile) | [0.5.2](Lamed)
+Math.quartile | ARR1 NUM1 function | Number | the N1-th quartile (4-quantile) | [0.5.2](Lamed)
+Math.octile | ARR1 NUM1 function | Number | the N1-th octile (8-quantile) | [0.5.2](Lamed)
+Math.decile | ARR1 NUM1 function | Number | the N1-th decile (10-quantile) | [0.5.2](Lamed)
+Math.hexadecile | ARR1 NUM1 function | Number | the N1-th hexadecile (16-quantile) | [0.5.2](Lamed)
+Math.percentile | ARR1 NUM1 function | Number | the N1-th percentile (100-quantile) | [0.5.2](Lamed)
 
 ### Statistics – distribution functions
 Package Function | Syntax | Output type | Purpose | Since
