@@ -79,7 +79,6 @@ String.strreduceFromFirst | STR1 FUN1 function | String | Reduce S1 left-to-righ
 String.strreduceLeftFromFirst | STR1 FUN1 function | String | Same as `String.strreduceLeftFromFirst` | [0.5.2](Lamed) 
 String.strreduceRightFromLast | STR1 FUN1 function | String | Reduce S1 right-to-left to single value using a binary function F1, starting with S1's last char as an initial value of an accumulator | [0.5.2](Lamed) 
 String.substring | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1, starting in N1 and being N2 chars long | [0.4.3](Tet)
-String.system | STR1 function | none | Execute a command being included in S1 | [0.4.3](Tet)
 String.translate | STR1 STR2 STR3 function | String | Translates the S1's chars using the map between the chars of S2 and the chars of S3. All S1's chars that match the N-th char of S2 will be translated to the N-th char of S3. Note that the lengths of S2 and S3 must be the same. | [0.5.2](Lamed) 
 String.trim | STR1 function | String | Eliminates whitespace on the both left and right sides | [0.4.3](Tet)
 String.trimLeft | STR1 function | String | Eliminates whitespace on the left side | [0.4.3](Tet)
@@ -98,6 +97,7 @@ Package Function | Syntax | Output type | Purpose | Since | Latest supported ver
 ---------------- | ------ | ----------- | ------- | ----- | ------------------------
 String.run | STR1 function | none &ast; | Runs a string like it was a PS script (*replaced by* `String.eval`) | [0.4.3](Tet) | [0.5.0](Yod)
 String.split | STR1 function | set of String | Splits a string according to space chars (*replaced by* `String.splitBySpace`) | [0.4.3](Tet) | [0.5.0](Yod)
+String.system | STR1 function | String | Execute a command being included in S1 | [0.4.3](Tet) | [0.5.1](Khaf).2
 
 &ast; – except for anything the script returns
 
