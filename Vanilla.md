@@ -80,10 +80,15 @@ More about loops [here](Loop)
 
 Package Function | Syntax | Output type | Purpose
 ---------------- | ------ | ----------- | -------
-callIf | BOO1 FUN1 function | none | Calls a function FUN1 whether FOO1 = `TRUE`
+times | NUM1 function | none | Do the next thing N1 times
+callIf | BOO1 FUN1 function | none | Calls a function FUN1 whether BOO1 = `TRUE`
 callUnless | BOO1 FUN1 function | none | Calls a function FUN1 whether BOO1 = `FALSE`
 callTimes | FUN1 NUM1 function | none | Calls a function FUN1 NUM1 times
-times | NUM1 function | none | Do the next thing N1 times
+callWhile | EXP1 FUN1 function | none | Checks for a condition expression and repeats the procedure as long as the condition is true (equivalent of C-like `while` loop, since [0.5.2](Lamed))
+callWhile | FUN1 EXP1 function | none | Repeats the procedure as long as the condition contained in the expression is true (equivalent of C-like `do-while` loop, since [0.5.2](Lamed))
+callUntil | EXP1 FUN1 function | none | Checks for a condition expression and repeats the procedure as long as the condition is false (since [0.5.2](Lamed))
+callUntil | FUN1 EXP1 function | none | Repeats the procedure as long as the condition contained in the expression is false (since [0.5.2](Lamed))
+
 
 #### The old-style conditional
 **Syntax:** `B1 ? if: I1 else: I2`
@@ -147,6 +152,8 @@ rem | (*no args*) function | none | Remove a value from the top of the stack
 frontrem | (*no args*) function | none | Remove a value from the stack front
 qshift | (*no args*) function | Entity | Move a value from the stack front to the top
 clear | (*no args*) function | none | Clear entire stack
+swapAt | NUM1 function | none | Swap the N+1th stack entity with the previous one (`N >= 1`)
+swapAt2 | NUM1 NUM2 function | none | Swap the entities with indexes of N1 and N2 (zero-indexed)
 
 ### Stack generating functions
 Package Function | Syntax | Output type | Purpose
@@ -247,8 +254,10 @@ newln | (*no args*) function | none | Start a new line
 - `Array` with array functions (see more [here](Array-(package)))
 - `Console` with utilities for console-run scripts (see more [here](Console))
 - 'Date' with utilities for datetime management (see more [here](Date))
+- `Number` with numbers handling functions (*coming soon*)
+- `Assert` with assertion mechanisms (*coming soon*)
 - `File` with file I/O functions (*coming soon*) 
-- `System` with system functions (*coming soon*)
+- `System` with system functions (*coming soon maybe*)
 
 *SSTART* – available options:
 - `0` - zero-based strings (default)
