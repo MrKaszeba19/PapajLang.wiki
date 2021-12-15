@@ -27,8 +27,8 @@ Name | Syntax | Purpose | Since
 ---- | ------ | ------- | -----
 callWhile | EXP1 FUN1 function | Checks for a condition expression and repeats the procedure as long as the condition is true (equivalent of C-like `while` loop) | [0.5.2](Lamed)
 callWhile | FUN1 EXP1 function | none | Repeats the procedure as long as the condition contained in the expression is true (equivalent of C-like `do-while` loop) | [0.5.2](Lamed)
-callUntil | EXP1 FUN1 function | none | Checks for a condition expression and repeats the procedure as long as the condition is false | [0.5.2](Lamed)
-callUntil | FUN1 EXP1 function | none | Repeats the procedure as long as the condition contained in the expression is false | [0.5.2](Lamed)
+callUntil | EXP1 FUN1 function | Checks for a condition expression and repeats the procedure as long as the condition is false | [0.5.2](Lamed)
+callUntil | FUN1 EXP1 function | Repeats the procedure as long as the condition contained in the expression is false | [0.5.2](Lamed)
 
 **Notes**
 - A `for-each-loop` may overwrite array items' values when assigning
