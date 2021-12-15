@@ -26,7 +26,11 @@
 - for-each const loop
 - syntax rework – RPN does not require spaces between `()`, `[]` and `{}` – allow e.g. `if (true) {true}`
     * Note that it does not apply between `}{`, `)(`, `][` – `if(true){true}` is not allowed
-- [Vanilla](Vanilla) functions: `shl`, `shr`, `numsort`
+- [Vanilla](Vanilla) functions: 
+    * `shl`, `shr`
+    * `numsort`
+    * `callWhile`, `callUntil`
+    * `swapAt`, `swapAt2`
 - GUI Application:
     * Extended language support: Afrikaans, Croatian, French, Dutch, German, Macedonian, Norwegian, Portuguese, Russian, Serbian, Slovene, Swedish
     * More advanced file management
@@ -47,6 +51,9 @@
     * `reduceGCD`, `reduceLCM`
     * `sort`
     * `trim`, `trimLeft`, `trimRight`, `trimNulls`, `trimNullsRight`, `trimNullsLeft`, `trimEntities`, `trimEntitiesRight`, `trimEntitiesLeft`
+- [Date](Date) package functions:
+    * `isInRange`, `isDateInRange`, `isTimeInRange`
+    * `addWeek`
 - [Math](Math) package functions:
     * `arcsec`, `arccsc`
     * `sgn`/`sign` – sign function
@@ -82,6 +89,7 @@
     * `UserShell` (for Unix only)
 - Directives of `@fixprecision(X)`, `@maxprecision(X)`
 - Arithmetics on strings
+- rebuild fit for variables
 - fix bugs and errors
     * "." bug
     * multidimensional arrays issue
@@ -90,5 +98,3 @@
 
 ## List of planned changes
 - Runtime params rebuild
-
-soon
