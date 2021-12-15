@@ -10,7 +10,7 @@ times-loop | `N1 times I1` | Do I1 N1 times | [0.3.1](Hey) | *supported today*
 
 ## Currently supported loops
 
-### Syntaxes
+### Syntaxes of C-like loops
 
 Name | Syntax | Purpose | Since
 ---- | ------ | ------- | -----
@@ -20,6 +20,15 @@ do-while-loop | `do I1 while ( B1 ) ` | Repeat doing I1 while B1 is true | [0.5.
 do-until-loop | `do I1 until ( B1 ) ` | Repeat doing I1 until B1 is true | [0.5.0](Yod)
 for-loop | `for ( I1 ; B1 ; I2 ) I3` | Start a loop with I1 and while B1 is true, do I3 and then I2 | [0.5.0](Yod)
 for-each-loop | `for ( E1 : A1 ) I1` | For each element E1 from array A1 do I1 | [0.5.1](Khaf)
+
+### Syntaxes for postfix loops
+
+Name | Syntax | Purpose | Since
+---- | ------ | ------- | -----
+callWhile | EXP1 FUN1 function | Checks for a condition expression and repeats the procedure as long as the condition is true (equivalent of C-like `while` loop) | [0.5.2](Lamed)
+callWhile | FUN1 EXP1 function | none | Repeats the procedure as long as the condition contained in the expression is true (equivalent of C-like `do-while` loop) | [0.5.2](Lamed)
+callUntil | EXP1 FUN1 function | none | Checks for a condition expression and repeats the procedure as long as the condition is false | [0.5.2](Lamed)
+callUntil | FUN1 EXP1 function | none | Repeats the procedure as long as the condition contained in the expression is false | [0.5.2](Lamed)
 
 **Notes**
 - A `for-each-loop` may overwrite array items' values when assigning
