@@ -4,7 +4,7 @@
 - Name: **Lamed**
 - Version Code: 0.5.2
 - Version Type: [Generation 3](RPN-Calculator#gen3) build
-- Release Date: *soon* (no later than January 2022)
+- Release Date: December 18, 2021
 - Stable precedessor: [Khaf](Khaf) (v.0.5.1)
 - Stable successor: will be [Mem](Mem) (v.0.5.3)
 - Language: FreePascal
