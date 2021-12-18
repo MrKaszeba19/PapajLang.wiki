@@ -90,11 +90,10 @@
 - Directives of `@fixprecision(X)`, `@maxprecision(X)`
 - Arithmetics on strings
 - rebuild fit for variables
+- Runtime params rebuild
 - fix bugs and errors
     * "." bug
     * multidimensional arrays issue
     * arrays in arrays issue
     * T distribution bug
 
-## List of planned changes
-- Runtime params rebuild
