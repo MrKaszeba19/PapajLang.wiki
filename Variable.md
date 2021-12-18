@@ -15,8 +15,8 @@ Up to the version [0.5.0](Yod) of [RPN Calculator](RPN-Calculator) the variables
 - Calling `xyz` without any prefix or command does the following:
     * if `xyz` is a function, then call it (act like `@@xyz`)
     * otherwise (if `xyz` is not a function) put the variable on the stack (act like `$xyz`)
-- If you are running RPN Calculator [0.5.2](Lamed) (or newer) with runtime parameters, then all these params are stored in the [array](Array-(type)) variable called `Params`. Note that this variable is an array of [strings](String-(type)). 
 This feature is available since [0.5.0](Yod).
+- If you are running RPN Calculator [0.5.2](Lamed) (or newer) with runtime parameters, then all these params are stored in the [array](Array-(type)) variable called `Params`. Note that this variable is an array of [strings](String-(type)). 
 - The `->` arrow is available since [0.5.1](Khaf).
 - Global variables have `global.` prefix, e.g. `global.var`. They are available since [0.5.1](Khaf).
 - From [0.4.3](Tet) version quotes the variable names must be quoted, if using long syntax (`vset`, `vget`, `vexists`, `vdestroy` and `vcall`) functions. It does not apply to short syntax (`$var`, `>var`, `->var`, `?var`, `~var`, `@@var`, `var`).
