@@ -1,6 +1,6 @@
 **RPN Calculator** (Reverse Polish Notation Calculator) is a computational program and interpreter of [PapajScript](PapajScript).
 ## History
-The [first ever piece of code](Bereshit) was written in late March 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in April 18, 2016, as a part of the file manager. However, the [first standalone RPN Calculator](Aleph) was built on November 24, 2017. That 2017 program later became a base for further developments up to January 12, 2018, when the unstable development build ([Leviathan](Leviathan)) was made. Along with the console interpreter, the GUI application is also being developed. Since November 2018 ([v.0.4.1](Zain)), the console interpreter has its [REPL](RPN-REPL). The PapajStudio, i.e. IDE for PapajScript, is planned to be released alongside the version [0.5.1](Khaf) of RPN Calculator (or newer).
+The [first ever piece of code](Bereshit) was written in late March 2014 in C++ as a part of a project for Computer Science lessons. Then that project became rewritten to FreePascal in April 18, 2016, as a part of the file manager. However, the [first standalone RPN Calculator](Aleph) was built on November 24, 2017. That 2017 program later became a base for further developments up to January 12, 2018, when the unstable development build ([Leviathan](Leviathan)) was made. Along with the console interpreter, the GUI application is also being developed. Since November 2018 ([v.0.4.1](Zain)), the console interpreter has its [REPL](RPN-REPL). The PapajStudio, i.e. IDE for PapajScript, is planned to be released in the future. 
 
 ![icon256_1](https://user-images.githubusercontent.com/16317547/90069191-3eaddf00-dcf2-11ea-9b86-a0bfab3bb2e4.png)  
 Logo of RPN Calculator (since [v.0.5.0](Yod))
@@ -48,6 +48,7 @@ The Generation 3 (2020-) brings a new look to RPN Calculator and PapajScript lan
 - Have installed
     * **Lazarus IDE** (version 1.6 or higher recommended – I use Lazarus 2.0.4 as of now) 
     * or **FreePascal Compiler (FPC)** (3.0.4 recommended) – *alternative for Unix/Linux users only*
+    * **xterm** for the GUI app (*may be recommended for non-Debian-like Linux users*) 
 - There are three ways to build RPN Calculator
     * if you have Lazarus IDE and you use the GUI app,  
     then compile it by clicking "Run" or "Compile" on this app
@@ -61,10 +62,19 @@ The Generation 3 (2020-) brings a new look to RPN Calculator and PapajScript lan
 - Execute a command **rpn** with a quoted PS expression (e.g. `rpn do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `rpn expression` and `rpn functions`.
 - Remember that all values and functions must be delimited with at least 1 whitespace char (e.g. space bar).
 - If you need help, you can type `rpn help`.
-- If you want to run an PS script file, then execute `rpn FILENAME`. If you want to include some input parameters that would be laid on the stack when script begins, 
-then provide them after the FILENAME delimited by space, e.g. `rpn run FILENAME param1 param2 param3`. 
+- If you want to run an PS script file, then execute `rpn FILENAME` or `rpn run FILENAME`. 
+- If you want to include some input parameters, then provide them after the FILENAME delimited by space, e.g. `rpn run FILENAME param1 param2 param3`. All these params are treated as PS strings. For example `rpn run script.ppsc 2 3 4` executes *script.ppsc* with input parameters of `2 3 4` being strings wrapped into the array called `Params`. (for RPN Calculator [0.5.2](Lamed) or newer)
 All these params are treated as PS expressions. For example `rpn run script.ppsc 2 3 4` executes script.rpn with input parameters of `2 3 4` being laid on the stack.
 - If you want to run a [REPL](RPN-REPL) of PapajScript, then execute `rpn repl`.
+
+## How to use the RPN Calculator GUI App
+- Open an app executable.
+- In order to compute an PS expression, just type it in the upper text box and click the "Count it!"-button. The result appears in the result box below.
+- There is also a simple script running engine – just paste your PS script or load it from file and click "Run script" to see its result.
+- Remember that all values and operands must be delimited with at least 1 whitespace char (e.g. space bar).
+- There is a possibility of executing the PS script in an external terminal window (it is an experimental feature)
+    * Linux users are required to have `rpn` console app in the **$PATH** or the same directory as the GUI app. It is recommended to have `xterm` installed, if the external terminal window does not appear (unless you use a Debian-like system, or any other Linux that uses Xfce, GNOME or KDE desktop).
+    * Windows users are required to have `rpn` console app in the same directory as the GUI app
 
 ## Articles for releases
 **Precedessor**:
