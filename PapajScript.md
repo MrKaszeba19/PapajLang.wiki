@@ -28,7 +28,7 @@ The future enhancements of the language include an introduction of objects, data
 - [Basic functions](Vanilla)
 - [Examples of PS code](https://github.com/RooiGevaar19/RPNCalculator/tree/leviathan/scripts)
 
-## Examples of code of [Gen3](RPN-Calculator#gen3) standard (versions [0.5.1].1(Khaf)/[Leviathan](Leviathan))
+## Examples of code of [Gen3](RPN-Calculator#gen3) standard (versions [0.5.2](Lamed)/[Leviathan](Leviathan))
 1. Hello world
 
 ```javascript
