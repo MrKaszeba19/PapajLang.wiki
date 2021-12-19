@@ -8,7 +8,7 @@
 - Stable precedessor: [Khaf](Khaf) (v.0.5.1)
 - Stable successor: will be [Mem](Mem) (v.0.5.3)
 - Language: FreePascal
-- Lines of code: probably more than 13,000
+- Lines of code: 13720
 - Number of functions: probably more than 350 + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: 9 (10 with quasitypes)
