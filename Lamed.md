@@ -14,8 +14,12 @@
 - Number of entity types: 9 (10 with quasitypes)
 - Number of packages: probably 7
 - About to be tested on: 
-    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu, Debian, Manjaro)
+    * systems: Windows (2000, Vista, 7, 8.1, Win10), Linux (Ubuntu, Debian, Manjaro)
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
+
+## Code and binaries
+- You can download the binaries/executables of **Khaf** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v052-stable).
+- You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v052-lamed).
 
 ## List of confirmed changes
 
