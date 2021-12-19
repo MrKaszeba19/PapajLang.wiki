@@ -247,3 +247,25 @@ function {
 scan toNumber -> $n
 $f $g $n DirichletConvolve
 ```
+
+```javascript
+// computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
+// using array mapping and reducing
+// with 0.5.2 features
+@use(Math)
+@use(Array)
+
+function { inv } -> f
+function { sin } -> g
+
+function (f g k) {
+	[$k genNaturalDivisors] 
+		fun{ >i 
+                      $i f $k $i div g * 
+		} map
+		reduceSum
+} -> DirichletConvolve
+
+scan toNumber -> $n
+$f $g $n DirichletConvolve
+```
