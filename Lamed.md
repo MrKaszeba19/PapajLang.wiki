@@ -103,10 +103,10 @@
     * T distribution bug
 
 #### Update #1 of February 11, 2022
-- fix 'String.quoted' bug
+- fix `String.quoted` bug
 - fix quotes parsing bug
-- fix 'Array.getAt' and 'String.getAt' bug
+- fix `Array.getAt` and `String.getAt` bug
 - fix xdg-terminal bug
 - add mate-terminal support
-- add functions: 'String.quoted2', 'String.apostrophed2'
+- add functions: `String.quoted2`, `String.apostrophed2`
 
