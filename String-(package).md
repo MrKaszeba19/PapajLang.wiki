@@ -12,6 +12,7 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
 String.apostrophed | STR1 function | String | Enclose the string with a single quote (apostrophe) like `'this'` | [0.5.2](Lamed) 
+String.apostrophed2 | STR1 function | String | Enclose the string with a single quote (apostrophe) like `'this'`. Existing apostrophes would be double-apostrophed | [0.5.2](Lamed).1 
 String.between | STR1 NUM1 NUM2 function | String | Extracts a substring from a string S1 positioned between N1 and N2 | [0.4.3](Tet)
 String.bind | STR1 STR2 function | String | Concatenates two strings with a delimiter of a space char | [0.4.3](Tet)
 String.bindBy | STR1 STR2 STR3 function | String | Concatenates two strings S1 S2 with a delimiter of a S3 delimiter | [0.4.3](Tet)
@@ -57,6 +58,7 @@ String.positionFirst | STR1 STR2 function | Number | Returns the position of the
 String.positionFrom | STR1 STR2 NUM1 function | Number | Returns the position of the next occurence of a substring S2 in a string S1, starting from N1 position | [0.4.3](Tet)
 String.positionLast | STR1 STR2 function | Number | Returns the position of the last occurence of a substring S2 in a string S1 | [0.4.3](Tet)
 String.quoted | STR1 function | String | Enclose the string with a quote like `"this"` | [0.5.2](Lamed) 
+String.quoted2 | STR1 function | String | Enclose the string with a quote like `"this"`. Existing quote chars would be doubled. | [0.5.2](Lamed).1
 String.reduce | STR1 FUN1 ENT1 function | Entity | Reduce S1 left-to-right to single value using a binary function F1, starting with a E1 entity as initial value of an accumulator | [0.5.2](Lamed) 
 String.reduceLeft | STR1 FUN1 ENT1 function | Entity | Same as `String.reduce` | [0.5.2](Lamed) 
 String.reduceRight | STR1 FUN1 ENT1 function | Entity | Reduce S1 right-to-left to single value using a binary function F1, starting with a E2 entity as initial value of an accumulator | [0.5.2](Lamed) 
