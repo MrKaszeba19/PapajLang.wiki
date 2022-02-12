@@ -23,6 +23,7 @@
 
 ## List of confirmed changes
 
+#### First release
 - **all changes included in the updates of [0.5.1](Khaf)**
 - Packages now require `@use()` to be used.
 - Rebuild of console app core
@@ -100,4 +101,12 @@
     * multidimensional arrays issue
     * arrays in arrays issue
     * T distribution bug
+
+#### Update #1 of February 11, 2022
+- fix 'String.quoted' bug
+- fix quotes parsing bug
+- fix 'Array.getAt' and 'String.getAt' bug
+- fix xdg-terminal bug
+- add mate-terminal support
+- add functions: 'String.quoted2', 'String.apostrophed2'
 
