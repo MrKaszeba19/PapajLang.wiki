@@ -6,7 +6,7 @@ String is the second entity type introduced in PS. Its debut was on April 26, 20
 ## Features
 - All strings are quoted – `"This"` is String, `this` is not.
 - Since May 5, 2020 all functions operating on strings are wrapped to a [String](String-(package)) package.
-- The strings may be run as they were PS script. (See `String.run` in [String](String-(package)) package)
+- The strings may be run as they were PS script. See `String.eval` (or `String.run` in the pre-[0.5.1](Khaf) versions) in [String](String-(package)) package for more information.
 - Using `sort` on a set of strings sorts them by their size – the `strsort` is found since [0.4.3](Tet).
 - Since October 1, 2020 (stable version [0.5.1](Khaf)) the strings are zero-based and evaluated in C-like style by default (it may be changed by using a directive `@stringstart`)
 
