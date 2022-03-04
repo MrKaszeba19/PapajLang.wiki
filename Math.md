@@ -163,6 +163,7 @@ Math.primeDistribution | NUM1 function | set of Number | Divides N1 to all prime
 Math.leastPrimeDivisor | NUM1 function | Number | Get the least prime divisor of N1 | [0.5.2](Lamed) 
 Math.euclidean | NUM1 NUM2 function | Number | Get the [Bezout coefficients](https://en.wikipedia.org/wiki/Bézout's_identity) of N1 and N2 using extended Euclidean algorithm | [0.5.2](Lamed) 
 Math.bezoutCoefs | NUM1 NUM2 function | Number | Same as `Math.euclidean` | [0.5.2](Lamed) 
+Math.coprimes | NUM1 NUM2 function | Boolean | Checks if N1 and N2 are coprimes | [0.5.2](Lamed).2
 Math.countDistinctFactors | NUM1 function | Number | Count all distinct prime factors of N1 | [0.5.2](Lamed) 
 Math.countAllFactors | NUM1 function | Number | Count all prime factors of N1 | [0.5.2](Lamed) 
 Math.fEuler | NUM1 function | Number |  Return the value of [Euler's totient function](https://en.wikipedia.org/wiki/Euler's_totient_function) for NUM1 number | [0.5.1](Khaf).2
@@ -177,6 +178,13 @@ Math.fPi | NUM1 function | Number | Return the value of [pi function](https://en
 Math.fSigma | NUM1 function | Number | Alias for `Math.sumNaturalDivisors` | [0.5.1](Khaf).2
 Math.fTau | NUM1 function | Number | Alias for `Math.countNaturalDivisors` | [0.5.1](Khaf).2
 Math.isSquareFree | NUM1 function | Boolean | Determine if a number is square-free | [0.5.2](Lamed)
+Math.isCarmichael | NUM1 function | Boolean | Checks if N1 is a Carmichael number | [0.5.2](Lamed).2
+Math.modularPower | NUM1 NUM2 NUM3 function | Boolean | Raise N1 to the power of N2 modulo N3 (all numbers are integers) | [0.5.2](Lamed).2
+Math.modPower | NUM1 NUM2 NUM3 function | Boolean | Alias for `Math.modularPower` | [0.5.2](Lamed).2
+Math.modPow | NUM1 NUM2 NUM3 function | Boolean | Alias for `Math.modularPower` | [0.5.2](Lamed).2
+Math.modularInverse | NUM1 NUM2 function | Boolean | Find the smallest multiplicative inverse of N1 modulo N2 | [0.5.2](Lamed).2
+Math.modularMulInverse | NUM1 NUM2 function | Boolean | Alias for `Math.modularInverse` | [0.5.2](Lamed).2
+Math.modMulInv | NUM1 NUM2 function | Boolean | Alias for `Math.modularInverse` | [0.5.2](Lamed).2
 
 
 ## List of obsolete Math functions
