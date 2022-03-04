@@ -110,3 +110,9 @@
 - add mate-terminal support
 - add functions: `String.quoted2`, `String.apostrophed2`
 
+#### Update #2 of March 4, 2022
+- fix if-else bug with entities instead of instruction blocks
+- add functions: `Math.coprimes`, `Math.modularPower`, `Math.modPower`, `Math.modPow`, `Math.modularInverse`, `Math.modularMulInverse`, `Math.modMulInv`, `Math.isCarmichael`
+- add item index in for-each loop – `for ( index item : $T )` and `for ( const index item : $T )`
+- add Unix scripts support (shebangs)
+- add script that installs rpn to `/bin` for all users
