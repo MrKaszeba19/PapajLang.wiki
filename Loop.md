@@ -20,6 +20,7 @@ do-while-loop | `do I1 while ( B1 ) ` | Repeat doing I1 while B1 is true | [0.5.
 do-until-loop | `do I1 until ( B1 ) ` | Repeat doing I1 until B1 is true | [0.5.0](Yod)
 for-loop | `for ( I1 ; B1 ; I2 ) I3` | Start a loop with I1 and while B1 is true, do I3 and then I2 | [0.5.0](Yod)
 for-each-loop | `for ( E1 : A1 ) I1` | For each element E1 from array A1 do I1 | [0.5.1](Khaf)
+for-each-indexed-loop | `for ( J1 E1 : A1 ) I1` | For each element E1 with index J1 from array A1 do I1 | [0.5.2](Lamed).2
 
 ### Syntaxes for postfix loops
 
@@ -33,7 +34,7 @@ callUntil | FUN1 EXP1 function | Repeats the procedure as long as the condition 
 **Notes**
 - A `for-each-loop` may overwrite array items' values when assigning
 - As of [0.5.1](Khaf).1 version, `for-each-loop` must contain a pre-defined array, so `for ( $i : $T sortNumbers ) { } ` does not work. A kind of workaround is `$T sortNumbers -> $U  for ( $i : $U ) { } `
-- A `for-each-loop` is able to change array's values by default. Since April 17, 2021 (earliest stable version [0.5.2](Lamed)) it is possible to restrict the loop from editing the array by using `const` word, e.g. `for ( const $i : $T )`
+- A `for-each-loop` and `for-each-indexed-loop` is able to change array's values by default. Since April 17, 2021 (earliest stable version [0.5.2](Lamed)) it is possible to restrict the loop from editing the array by using `const` word, e.g. `for ( const $i : $T )` or `for ( const $index $item : $T )`
 
 ## Examples
 
@@ -72,4 +73,13 @@ for ( const $i : $T ) {
     $i $i * println
 } // print squares of numbers 1..5, i.e. 1, 4, 9, 16, 25
 $T println // prints [ 1 2 3 4 5 ]
+```
+
+```javascript
+[ "a" "b" "c" ] -> $T
+$T println // prints [ "a" "b" "c" ]
+for ( const $i $item : $T ) { 
+    $i " - " $item ", " + + + print
+} // print `0 - a, 1 - b, 2 - c`
+$T println // prints [ "a" "b" "c" ]
 ```
