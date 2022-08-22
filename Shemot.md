@@ -12,7 +12,7 @@ Shemot is a FreePascal unit that was used as a part of a file manager. Similarly
 - Lines of code: 476
 - Number of functions: 9
 - Maximum number of instructions: 255
-- Number of entity types: *de facto* 1 ([Number](Number), but there was no [Entities](Entity) prior to [v0.4.0](Vav))
+- Number of entity types: *de facto* 1 ([Number](Number-(type)), but there was no [Entities](Entity) prior to [v0.4.0](Vav))
 - Number of packages: *de facto* 1 ([Vanilla](Vanilla), but there was no Packages prior to [v0.4.3](Tet))
 - Works on: Windows, Linux (maybe)
 
