@@ -96,7 +96,7 @@ The question mark checks if an expression B1 is true or its numerical value is e
 The `if:` launches the next instruction only when the recent ?-check was successful.
 The `else:` launches the next instruction only when the recent ?-check was unsuccessful.
 
-*This style of conditionals is not made in a RPN philosophy, but it remains as an alternative. You can use the RPN-like functions of callIf and callUnless instead*
+*This style of conditionals is not supported since the [0.5.3](Lamed) version anymore*
 
 #### The C-like conditional
 The `if` checks the conditional expression and launches the next instruction only when the check is successful.
