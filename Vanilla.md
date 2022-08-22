@@ -98,6 +98,11 @@ The `else:` launches the next instruction only when the recent ?-check was unsuc
 
 *This style of conditionals is not supported since the [0.5.3](Lamed) version anymore*
 
+**Examples:**
+- `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
+- `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
+- `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
+
 #### The C-like conditional
 The `if` checks the conditional expression and launches the next instruction only when the check is successful.
 The `else` launches the next instruction only when the recent condition check was unsuccesful.
