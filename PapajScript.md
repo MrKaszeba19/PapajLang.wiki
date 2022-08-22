@@ -15,10 +15,12 @@ PS's interpreter is [RPN Calculator](RPN-Calculator), a computational program wr
 ## Packages of functions
 - [Vanilla](Vanilla) – **the main PS package**
 - [Array](Array-(package))
-- [Math](Math)
-- [String](String-(package))
 - [Console](Console)
 - [Date](Date)
+- [Math](Math)
+- [Number](Number-(package))
+- [String](String-(package))
+
 
 ## Future
 The future enhancements of the language include an introduction of objects, dataframes and better file management. The even further perspective would be a slight improvement of syntax, creation of a IDE and also an interpreter for different environments (e.g. JVM). The PapajStudio, i.e. IDE for PapajScript, is planned to be released as well.
