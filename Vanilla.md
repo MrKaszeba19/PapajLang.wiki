@@ -277,7 +277,7 @@ newln | (*no args*) function | none | Start a new line
 | getAscii | STR1 function | Number | Return an ASCII code number of a char S1 (it must be a single char)
 
 ## Examples and protips
-**Protips:**
+**Examples:**
 - `2 3 +` gives 5
 - `10 times rand` gives 10 random numbers of a range [0,1)
 - `5 times 2 sum` sums five 2's
@@ -296,9 +296,6 @@ newln | (*no args*) function | none | Start a new line
 - `5 4 3 2 1  2 mcopy` results in a stack of "5 4 3 2 1 1 2"
 - `5 4 3 2 1  2 all sort` results in a stack of "1 2 2 3 4 5"
 - `5 4 3 1 7 2  3 rev` results in a stack of "5 4 3 2 7 1"
-- `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
-- `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
-- `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
 - `if ( scan toNumber 2 mod ) { "This number is even." println } else { "This number is odd." println }`
 - `if ( scan toNumber 5 > ) { "This number is greater than 5" println }`
 - `if ( scan toNumber 5 <= not ) { "This number is greater than 5" println }`
@@ -331,5 +328,4 @@ newln | (*no args*) function | none | Start a new line
 - `@autoclear(TRUE) 2 3 +` prints a stack with "5" - as 2 and 3 were removed automatically after usage
 - `@autoclear(FALSE) 2 3 +` prints a stack with "2 3 5"
 - `@use(String)` allows using String commands with their shorter forms, e.g. `concat` instead of `String.concat`.
-
 
