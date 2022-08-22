@@ -9,7 +9,7 @@
 - `condition ? unless { block_if_condition_false }`
 - `condition ? if { block_if_condition_true } unless { block_if_condition_false }`
 
-This type of conditionals was introduced on August 3, 2018 (first stable [RPN Calculator](RPN-Calculator) version – [0.4.1](Zain)), prior to the introduction of [variables](Variable). The last version that supported these conditionals was [0.4.3](Tet), as this type of conditional became rebuild with a slightly different syntax.
+This type of conditionals was introduced on August 3, 2018 (first stable [RPN Calculator](RPN-Calculator) version – [0.4.1](Zain)), prior to the introduction of [variables](Variable). The last version that supported these conditionals was [0.4.3](Tet), as this type of conditional became rebuilt with a slightly different syntax.
 
 **Examples:**
 - `$x 0 >= ? if { "this number is non-negative" println } else { "this number is negative" println }`
