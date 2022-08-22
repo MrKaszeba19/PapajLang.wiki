@@ -21,33 +21,7 @@ Package Function | Syntax | Output type | Purpose | Since
 Math.choose | NUM1 NUM2 function | Number | Binomial coefficient; N1 = n, N2 = k | [0.4.3](Tet)
 Math.gcd | NUM1 NUM2 function | Number | Greatest Common Divisor | [0.4.3](Tet)
 Math.lcm | NUM1 NUM2 function | Number | Least Common Multiplier | [0.4.3](Tet)
-Math.sqr | NUM1 function | Number | Raise a number to the power of 2 | [0.5.1](Khaf)
-Math.cub | NUM1 function | Number | Raise a number to the power of 3 | [0.5.1](Khaf).2
-Math.inv | NUM1 function | Number | Return 1/x | [0.5.1](Khaf).2
-Math.cbrt | NUM1 function | Number | cubic root | [0.5.1](Khaf)
-Math.log | NUM1 NUM2 function | Number | Logarithm of N1 to base N2 | [0.4.3](Tet)
-Math.lbin | NUM1 function | Number | Binary logarithm of N1 | [0.4.3](Tet)
-Math.log2 | NUM1 function | Number | Binary logarithm of N1 | [0.5.1](Khaf)
-Math.ldec | NUM1 function | Number | Decimal logarithm of N1 (to base 10) | [0.5.1](Khaf)
-Math.log10 | NUM1 function | Number | Decimal logarithm of N1 (to base 10) | [0.5.1](Khaf)
-Math.lhex | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | [0.5.1](Khaf)
-Math.log16 | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | [0.5.1](Khaf)
-Math.exp | NUM1 function | Number | Euler's number raised to the power of N1 | [0.4.3](Tet)
-Math.abs | NUM1 function | Number | Absolute value | [0.4.3](Tet)
-Math.! | NUM1 function | Number | Factorial | [0.4.3](Tet)
-Math.factorial | NUM1 function | Number | Factorial | [0.4.3](Tet)
-Math.sign | NUM1 function | Number | Sign function (`-1` if N1 is negative, `1` if N is positive, `0` if N1 = 0) | [0.5.2](Lamed)
-Math.sgn | NUM1 function | Number | Alias for `Math.sign` | [0.5.2](Lamed)
-Math.ln | NUM1 function | Number | natural logarithm | [0.4.3](Tet)
 Math.fibonacci | NUM1 function | Number | Fibonacci number | [0.4.3](Tet)
-Math.round | NUM1 function | Number | round | [0.4.3](Tet)
-Math.floor | NUM1 function | Number | floor | [0.4.3](Tet)
-Math.ceiling | NUM1 function | Number | ceiling | [0.4.3](Tet)
-Math.isPrime | NUM1 function | Boolean | returns `TRUE` if a number is a prime, otherwise it returns `FALSE` | [0.4.3](Tet)
-Math.isEven | NUM1 function | Boolean | checks if a number is even | [0.4.3](Tet)
-Math.isOdd | NUM1 function | Boolean | checks if a number is odd | [0.4.3](Tet)
-Math.isInteger | NUM1 function | Boolean | checks if a number is integer | [0.4.3](Tet)
-Math.isNatural | NUM1 function | Boolean | checks if a number is natural (non-negative integer) | [0.5.1](Khaf)
 Math.divides | NUM1 NUM2 function | Boolean | Returns TRUE if NUM1 divides NUM2 (i.e. `NUM1 mod NUM2 = 0`), and returns FALSE otherwise | [0.5.1](Khaf).1
 Math.gamma | NUM1 function | Number | Returns a [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
 Math.gammaln | NUM1 function | Number | Returns a natural logarithm of [Gamma function](https://en.wikipedia.org/wiki/Gamma_function) value | [0.5.1](Khaf)
@@ -196,4 +170,29 @@ Math.arcsinh | NUM1 function | Number | hyperbolic area sine | [0.5.0](Yod) | [0
 Math.arccosh | NUM1 function | Number | hyperbolic area cosine | [0.5.0](Yod) | [0.5.1](Khaf).2
 Math.arctanh | NUM1 function | Number | hyperbolic area tangent | [0.5.0](Yod) | [0.5.1](Khaf).2
 Math.arccoth | NUM1 function | Number | hyperbolic area cotangent | [0.5.0](Yod) | [0.5.1](Khaf).2
-
+Math.sqr | NUM1 function | Number | Raise a number to the power of 2 | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.cub | NUM1 function | Number | Raise a number to the power of 3 | [0.5.1](Khaf).2 | [0.5.2](Lamed).2
+Math.inv | NUM1 function | Number | Return 1/x | [0.5.1](Khaf).2 | [0.5.2](Lamed).2
+Math.cbrt | NUM1 function | Number | cubic root | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.log | NUM1 NUM2 function | Number | Logarithm of N1 to base N2 | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.lbin | NUM1 function | Number | Binary logarithm of N1 | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.log2 | NUM1 function | Number | Binary logarithm of N1 | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.ldec | NUM1 function | Number | Decimal logarithm of N1 (to base 10) | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.log10 | NUM1 function | Number | Decimal logarithm of N1 (to base 10) | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.lhex | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.log16 | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.abs | NUM1 function | Number | Absolute value | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.factorial | NUM1 function | Number | Factorial | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.sign | NUM1 function | Number | Sign function (`-1` if N1 is negative, `1` if N is positive, `0` if N1 = 0) | [0.5.2](Lamed) | [0.5.2](Lamed).2
+Math.sgn | NUM1 function | Number | Alias for `Math.sign` | [0.5.2](Lamed) | [0.5.2](Lamed).2
+Math.round | NUM1 function | Number | round | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.floor | NUM1 function | Number | floor | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.ceiling | NUM1 function | Number | ceiling | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.isPrime | NUM1 function | Boolean | returns `TRUE` if a number is a prime, otherwise it returns `FALSE` | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.isEven | NUM1 function | Boolean | checks if a number is even | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.isOdd | NUM1 function | Boolean | checks if a number is odd | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.isInteger | NUM1 function | Boolean | checks if a number is integer | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.isNatural | NUM1 function | Boolean | checks if a number is natural (non-negative integer) | [0.5.1](Khaf) | [0.5.2](Lamed).2
+Math.! | NUM1 function | Number | Factorial | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.ln | NUM1 function | Number | natural logarithm | [0.4.3](Tet) | [0.5.2](Lamed).2
+Math.exp | NUM1 function | Number | Euler's number raised to the power of N1 | [0.4.3](Tet) | [0.5.2](Lamed).2
