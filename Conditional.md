@@ -73,7 +73,7 @@ if ( x 1 = ) {
 }
 ```
 
-**Old-style conditional**
+**Old-style conditional (versions 0.5.0.0 - 0.5.2.2)**
 
 ```javascript
 function {
