@@ -6,7 +6,7 @@
 **Development version**: [Leviathan](Leviathan)
 
 ### Packages of [RPN Calculator](RPN-Calculator):
-*[Vanilla](Vanilla)*, [Array](Array-(package)), [Console](Console), [Date](Date), [Math](Math), [String](String-(package))
+*[Vanilla](Vanilla)*, [Array](Array-(package)), [Console](Console), [Date](Date), [Math](Math), [Number](Number-(package)), [String](String-(package))
 
 ### Structures of [PapajScript](PapajScript):
 [Conditional](Conditional), [Entity](Entity), [Loop](Loop), [Variable](Variable)
