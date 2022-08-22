@@ -24,7 +24,12 @@ The question mark checks if an expression B1 is true or its numerical value is e
 The `if:` launches the next instruction only when the recent ?-check was successful.
 The `else:` launches the next instruction only when the recent ?-check was unsuccessful.
 
-*This style of conditionals is not made in a RPN philosophy, but it remains as an alternative. You can use the RPN-like functions of callIf and callUnless instead*
+Since August 22, 2022 this type of conditional has become obsolete. The last stable version that supported it was [0.5.2](Lamed).2.
+
+**Examples:**
+- `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
+- `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
+- `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
 
 ### The C-like conditional
 The `if` checks the conditional expression and launches the next instruction only when the check is successful.
