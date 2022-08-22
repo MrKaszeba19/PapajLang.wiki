@@ -5,7 +5,8 @@ Number is the first entity type introduced in PS. Its debut was on April 26, 201
 
 ## Features
 - In most cases the PS functions tell no difference between integers and non-integers – `Number` is a real number overall.
-- Since May 14, 2020 all advanced mathematical functions have been wrapped to a [Math](Math) package.
+- Since May 14, 2020, all advanced mathematical functions have been wrapped into the [Math](Math) package.
+- Since August 22, 2022, all basic mathematical functions have been wrapped into the [Number](Number-(package)) package.
 
 ## Examples
 - `5`
