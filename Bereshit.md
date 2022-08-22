@@ -12,7 +12,7 @@ The calculator was a project for Computer Science lessons in a high school. The 
 - Lines of code: 148
 - Number of functions: 4
 - Maximum number of instructions: 64
-- Number of entity types: *de facto* 1 ([Number](Number), but there was no [Entities](Entity) prior to [v0.4.0](Vav))
+- Number of entity types: *de facto* 1 ([Number](Number-(type)), but there was no [Entities](Entity) prior to [v0.4.0](Vav))
 - Number of packages: *de facto* 1 ([Vanilla](Vanilla), but there was no Packages prior to [v0.4.3](Tet))
 - Works on: Windows, Linux (maybe)
 
