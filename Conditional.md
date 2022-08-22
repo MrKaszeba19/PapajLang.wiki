@@ -1,35 +1,8 @@
 **Conditional** is a syntax structure of [PapajScript](PapajScript), that allows executing various options depending on a condition. The first conditionals were introduced on August 3, 2018 and the first stable version of [RPN Calculator](RPN-Calculator) that had contidionals was [0.4.1](Zain).
 
-## First conditionals
-
-**Syntaxes:** 
-- `condition ? if { block_if_condition_true }`
-- `condition ? else { block_if_condition_false }`
-- `condition ? if { block_if_condition_true } else { block_if_condition_false }`
-- `condition ? unless { block_if_condition_false }`
-- `condition ? if { block_if_condition_true } unless { block_if_condition_false }`
-
-This type of conditionals was introduced on August 3, 2018 (first stable [RPN Calculator](RPN-Calculator) version – [0.4.1](Zain)), prior to the introduction of [variables](Variable). The last version that supported these conditionals was [0.4.3](Tet), as this type of conditional became rebuilt with a slightly different syntax.
-
-**Examples:**
-- `$x 0 >= ? if { "this number is non-negative" println } else { "this number is negative" println }`
-
-## Current conditionals
+## Currently supported conditionals
 
 This paragraph includes current conditionals' syntaxes, that were introduced along with the premiere of [RPN Calculator](RPN-Calculator) [0.5.0](Yod)
-
-### The old-style conditional
-**Syntax:** `B1 ? if: I1 else: I2`
-The question mark checks if an expression B1 is true or its numerical value is equal to 0.
-The `if:` launches the next instruction only when the recent ?-check was successful.
-The `else:` launches the next instruction only when the recent ?-check was unsuccessful.
-
-Since August 22, 2022 this type of conditional has become obsolete. The last stable version that supported it was [0.5.2](Lamed).2.
-
-**Examples:**
-- `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
-- `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
-- `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
 
 ### The C-like conditional
 The `if` checks the conditional expression and launches the next instruction only when the check is successful.
@@ -47,17 +20,42 @@ The `elif` checks the conditional expression (just like `if`) if a check of the 
 ### Post-fix conditionals
 
 **Syntaxes:**
-- `condition { block_of instructions } callIf`
-- `condition { block_of instructions } callUnless`
-- `{ block_of instructions } condition callIf`
-- `{ block_of instructions } condition callUnless`
+- `condition function callIf`
+- `condition function callUnless`
+- `function condition callIf`
+- `function condition callUnless`
 
+## Obsolete types of conditionals
 
-## Examples
+### First conditionals (versions 0.4.1-0.4.3)
 
+**Syntaxes:** 
+- `condition ? if { block_if_condition_true }`
+- `condition ? else { block_if_condition_false }`
+- `condition ? if { block_if_condition_true } else { block_if_condition_false }`
+- `condition ? unless { block_if_condition_false }`
+- `condition ? if { block_if_condition_true } unless { block_if_condition_false }`
+
+This type of conditionals was introduced on August 3, 2018 (first stable [RPN Calculator](RPN-Calculator) version – [0.4.1](Zain)), prior to the introduction of [variables](Variable). The last version that supported these conditionals was [0.4.3](Tet), as this type of conditional became rebuilt with a slightly different syntax.
+
+**Examples:**
+- `$x 0 >= ? if { "this number is non-negative" println } else { "this number is negative" println }`
+
+### Syntax change of the first conditionals (versions 0.5.0.0 - 0.5.2.2)
+**Syntax:** `B1 ? if: I1 else: I2`
+The question mark checks if an expression B1 is true or its numerical value is equal to 0.
+The `if:` launches the next instruction only when the recent ?-check was successful.
+The `else:` launches the next instruction only when the recent ?-check was unsuccessful.
+
+Since August 22, 2022 this type of conditional has become obsolete. The last stable version that supported it was [0.5.2](Lamed).2.
+
+**Examples:**
 - `scan toNumber 2 mod ? if: { "This number is even." println } else: { "This number is odd." println }`
 - `scan toNumber 5 > ? if: { "This number is greater than 5" println }`
 - `scan toNumber 5 <= ? else: { "This number is greater than 5" println }`
+
+## Examples of code
+
 - `if ( scan toNumber 2 mod ) { "This number is even." println } else { "This number is odd." println }`
 - `if ( scan toNumber 5 > ) { "This number is greater than 5" println }`
 - `if ( scan toNumber 5 <= not ) { "This number is greater than 5" println }`
