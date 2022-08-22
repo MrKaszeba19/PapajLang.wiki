@@ -8,7 +8,7 @@
 - Stable precedessor: [Lamed](Lamed) (v.0.5.2)
 - Stable successor: *soon*
 - Language: FreePascal
-- Lines of code: probably more than 14,000
+- Lines of code: probably more than 16,000
 - Number of functions: probably more than 350 + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: probably 9 (10 with quasitypes)
