@@ -16,3 +16,25 @@
 - About to be tested on: 
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian, Manjaro)
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
+
+## List of confirmed changes
+
+- **all changes included in the updates of [0.5.2](Lamed)**
+- brand new optimized PS Environment (the code execution speed improved by about 60%)
+- fix the bug about odd roots of negative numbers
+- optimized computation of integer powers
+- allowed `for ( i : $T $f map )`
+- removed features
+    * `Math.!`
+    * old `cond ? if: else :` expression
+- [Number](Number-(package)) package 
+- [Math](Math) package functions moved to [Number](Number-(package)) package 
+    *  `cub`, `inv`, `sqr`, `cbrt`
+    *  `round`, `floor`, `ceiling`
+    *  `isPrime`, `isEven`, `isOdd`, `isInteger`, `isNatural`
+    *  `abs`
+    *  `log10`, `log2`, `log16`
+    *  `lbin`, `lhex`, `ldec`
+    *  `log`
+    *  `sign`, `sgn`
+    *  `factorial`
