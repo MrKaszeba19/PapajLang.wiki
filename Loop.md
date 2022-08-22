@@ -33,7 +33,7 @@ callUntil | FUN1 EXP1 function | Repeats the procedure as long as the condition 
 
 **Notes**
 - A `for-each-loop` may overwrite array items' values when assigning
-- As of [0.5.1](Khaf).1 version, `for-each-loop` must contain a pre-defined array, so `for ( $i : $T sortNumbers ) { } ` does not work. A kind of workaround is `$T sortNumbers -> $U  for ( $i : $U ) { } `
+- Prior to the [0.5.3](Lamed) version, `for-each-loop` had to contain a pre-defined array, so `for ( $i : $T sortNumbers ) { } ` did not work. A kind of workaround was `$T sortNumbers -> $U  for ( $i : $U ) { } `
 - A `for-each-loop` and `for-each-indexed-loop` is able to change array's values by default. Since April 17, 2021 (earliest stable version [0.5.2](Lamed)) it is possible to restrict the loop from editing the array by using `const` word, e.g. `for ( const $i : $T )` or `for ( const $index $item : $T )`
 
 ## Examples
