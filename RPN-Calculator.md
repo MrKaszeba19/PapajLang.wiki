@@ -45,6 +45,8 @@ Gen2 was the generation where the first edition of [PapajScript](PapajScript) wa
 #### Gen3
 The Generation 3 (2020-) brings a new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
 
+*The generations have been abolished on August 31, 2022*, as it were considered unnecessary for the app development.
+
 ## Requirements and installation of RPN Calculator console application
 - Have installed
     * **Lazarus IDE** (version 1.6 or higher recommended – I use Lazarus 2.0.4 as of now) 
