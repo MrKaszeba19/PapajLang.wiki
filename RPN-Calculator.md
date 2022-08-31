@@ -45,7 +45,8 @@ Gen2 was the generation where the first edition of [PapajScript](PapajScript) wa
 #### Gen3
 The Generation 3 (2020-2022) brings a new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
 
-*The generations have been abolished on August 31, 2022*, as it were considered unnecessary for the app development.
+#### Post-gen
+The generations have been abolished on August 31, 2022, as it were considered unnecessary for the app development. 
 
 ## Requirements and installation of RPN Calculator console application
 - Have installed
@@ -101,6 +102,8 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 - [Yod](Yod) (v.0.5.0)
 - **[Khaf](Khaf) (v.0.5.1)**
 - *[Lamed](Lamed) (v.0.5.2)*
+
+**Post-gen builds**:
 - *[Mem](Mem) (v.0.5.3)*
 
 **Development version:**
