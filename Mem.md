@@ -1,4 +1,4 @@
-**Mem** (v.0.5.3) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced. It is named after the thirteenth letter of Hebrew alphabet – mem (מ). 
+**Mem** (v.0.5.3) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced. It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the optimization of PS Environment – the code execution speed improved by about 60%. Mem is the first version since the [generations](RPN-Calculator#Releases-generations) have been abolished on August 31, 2022.
 
 ## Details and features
 - Name: **Mem**
@@ -19,7 +19,7 @@
 ## List of confirmed changes
 
 - **all changes included in the updates of [0.5.2](Lamed)**
-- brand new optimized PS Environment (the code execution speed improved by about 60%)
+- brand new optimized PS Environment (improved by about 60%)
 - fix the bug about odd roots of negative numbers
 - fix GUI output decimal comma bug – from now all decimal output contains dot 
 - optimized computation of integer powers
