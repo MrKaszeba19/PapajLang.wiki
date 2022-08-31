@@ -3,6 +3,7 @@
 ## Details and features
 - Name: **Mem**
 - Version Code: 0.5.2
+- Version Type: stable version
 - Release Date: *soon*
 - Stable precedessor: [Lamed](Lamed) (v.0.5.2)
 - Stable successor: *soon*
