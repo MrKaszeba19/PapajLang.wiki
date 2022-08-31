@@ -43,7 +43,7 @@ Gen2 introduced plenty of new structures to RPN Calculator – conditionals, [en
 Gen2 was the generation where the first edition of [PapajScript](PapajScript) was ever developed.
 
 #### Gen3
-The Generation 3 (2020-) brings a new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
+The Generation 3 (2020-2022) brings a new look to RPN Calculator and PapajScript language, bringing more types of loops, conditionals, entities and more object-oriented programming. File management and improvement of mathematical functionalities are about to be made as well. The rebuild of RPN Environment core is planned – this time it will be made to preserve backward compatibility within the other Gen3 versions.
 
 *The generations have been abolished on August 31, 2022*, as it were considered unnecessary for the app development.
 
