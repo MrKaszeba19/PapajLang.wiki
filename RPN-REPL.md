@@ -19,7 +19,7 @@ Since November 2018 (version [v.0.4.1](Zain)) [RPN Calculator](RPN-Calculator) h
 - Type `\display:N` to set the max stack display (0 - unbounded)
 - Type `\export:` to export your history to a file `./export.ppsc`
 - Type `\export:FILE` to export your history to a file (relative or absolute path)
-- Type `\history` to display what you did.
+- Type `\history` to display what commands you've executed.
 - Type `\hclear` to clear all history
 - Type `\hclear:N` to clear the N-th command of history (N >= 1)
 - Type `\import` to import PS code from a file `./export.ppsc` to REPL
