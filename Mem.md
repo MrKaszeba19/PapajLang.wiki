@@ -20,7 +20,7 @@
 ## List of confirmed changes
 
 - **all changes included in the updates of [0.5.2](Lamed)**
-- brand new optimized PS Environment (improved by about 60%)
+- brand new optimized PS Environment (improved by about 60-75%)
 - fix the bug about odd roots of negative numbers
 - fix GUI output decimal comma bug – from now all decimal output contains dot 
 - optimized computation of integer powers
