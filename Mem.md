@@ -54,7 +54,7 @@
 - [Date](Date) package functions:
     * `YMDtoDateTime`, `MDYtoDateTime`, `DMYtoDateTime`
 - [Math](Math) package functions:
-    * `skewness`, `kurtosis`
+    * `skewness`, `kurtosis`, `kurtosis3`, `excessKurtosis`
     * Arcsine distribution functions: `funcArcsine`, `distArcsine`, `randomArcsine`, `genArcsine`
 - [String](String-(package)) package functions:
     * `splitByExpression`
