@@ -72,6 +72,11 @@ Math.octile | ARR1 NUM1 function | Number | the N1-th octile (8-quantile) | [0.5
 Math.decile | ARR1 NUM1 function | Number | the N1-th decile (10-quantile) | [0.5.2](Lamed)
 Math.hexadecile | ARR1 NUM1 function | Number | the N1-th hexadecile (16-quantile) | [0.5.2](Lamed)
 Math.percentile | ARR1 NUM1 function | Number | the N1-th percentile (100-quantile) | [0.5.2](Lamed)
+Math.skewness | ARR1 function | Number | skewness coefficient of A1 | [0.5.3](Mem)
+Math.kurtosis | ARR1 function | Number | kurtosis coefficient of A1 | [0.5.3](Mem)
+Math.kurtosis3 | ARR1 function | Number | excess kurtosis coefficient of A1 (kurtosis - 3) | [0.5.3](Mem)
+Math.excessKurtosis | ARR1 function | Number | same as `Math.kurtosis3` | [0.5.3](Mem)
+
 
 ### Statistics – distribution functions
 Package Function | Syntax | Output type | Purpose | Since
@@ -124,6 +129,11 @@ Math.distF | NUM1 NUM2 NUM3 function | Number | Returns a [CDF](https://en.wikip
 Math.funcF | NUM1 NUM2 NUM3 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of Fisher-Snedecor (F) distribution (d1 = NUM2, d2 = NUM3) | [0.5.2](Lamed)
 Math.randomF | NUM1 NUM2 function | Number | Generate a random number using Fisher-Snedecor (F) distribution (d1 = NUM1, d2 = NUM2) | [0.5.2](Lamed)
 Math.genF | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using Fisher-Snedecor (F) distribution (d1 = NUM2, d2 = NUM3) | [0.5.2](Lamed)
+Math.distArcsine | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of the arcsine distribution | [0.5.3](Mem)
+Math.funcArcsine | NUM1 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of the arcsine distribution | [0.5.3](Mem)
+Math.randomArcsine | *no args* function | Number | Generate a random number using the arcsine distribution | [0.5.3](Mem)
+Math.genArcsine | NUM1 function | set of Number | Generate N1 random numbers using the arcsine distribution | [0.5.3](Mem)
+
 
 ### Number theory
 Package Function | Syntax | Output type | Purpose | Since
