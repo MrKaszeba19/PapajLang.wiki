@@ -12,7 +12,10 @@ The earliest known stable [RPN Calculator](RPN-Calculator) version to work with 
 
 Package Function | Syntax | Output type | Purpose | Since
 ---------------- | ------ | ----------- | ------- | -----
-Date.toDateTime | ENT1 function | DateTime | convert a string or number to DateTime | [0.5.1](Khaf)
+Date.toDateTime | ENT1 function | DateTime | convert a string or number containing [Unix epoch time](https://en.wikipedia.org/wiki/Unix_time) to DateTime | [0.5.1](Khaf)
+Date.YMDtoDateTime | STR1 function | DateTime | convert S1 string of `yyyy-mm-dd` format to DateTime | [0.5.3](Mem)
+Date.MDYtoDateTime | STR1 function | DateTime | convert S1 string of `mm/dd/yyyy` format to DateTime | [0.5.3](Mem)
+Date.DMYtoDateTime | STR1 function | DateTime | convert S1 string of `dd.mm.yyyy` format to DateTime | [0.5.3](Mem)
 Date.toTimestamp | DAT1 function | Number | convert a DateTime to [Unix epoch time](https://en.wikipedia.org/wiki/Unix_time) | [0.5.1](Khaf)
 Date.now | (*no args*) function | DateTime | get a datetime of current moment | [0.5.1](Khaf)
 Date.today | (*no args*) function | DateTime | get a date of current day | [0.5.1](Khaf)
