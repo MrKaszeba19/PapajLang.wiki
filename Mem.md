@@ -1,20 +1,20 @@
-**Mem** (v.0.5.3) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced. It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the optimization of PS Environment – the code execution speed improved by about 60%. Mem is the first version since the [generations](RPN-Calculator#Releases-generations) have been abolished on August 31, 2022.
+**Mem** (v.0.5.3) is the latest stable version of [RPN Calculator](RPN-Calculator), which was released on April 8, 2023. It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the optimization of PS Environment – the code execution speed improved by about 60%. Mem is the first version since the [generations](RPN-Calculator#Releases-generations) have been abolished on August 31, 2022.
 
 ## Details and features
 - Name: **Mem**
-- Version Code: 0.5.2
+- Version Code: 0.5.3
 - Version Type: stable version
-- Release Date: Spring 2023
+- Release Date: April 8, 2023
 - Stable precedessor: [Lamed](Lamed) (v.0.5.2)
-- Stable successor: *soon*
+- Stable successor: will be [Nun](Nun) (v.0.5.4)
 - Language: FreePascal
-- Lines of code: probably more than 16,000
+- Lines of code: about 16,000
 - Number of functions: probably more than 350 + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: probably 9 (10 with quasitypes)
 - Number of packages: probably 7
 - About to be tested on: 
-    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian, Manjaro)
+    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 11, Mint 21, Manjaro)
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## List of confirmed changes
