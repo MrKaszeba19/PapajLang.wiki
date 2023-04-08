@@ -23,12 +23,22 @@ Console.UserName | (*no args*) function | String | Return a string containing th
 Console.UserHome | (*no args*) function | String | Return a string containing the user's home directory | [0.5.2](Lamed) 
 Console.HostName | (*no args*) function | String | Return a string containing the computer name | [0.5.2](Lamed)
 Console.OSName | (*no args*) function | String | Return a string containing the name of the operating system (OS) | [0.5.2](Lamed)
-Console.OSDistribution | (*no args*) function | String | Return a string containing the nickname (distribution) of an OS | [0.5.2](Lamed)
+Console.OSDistribution | (*no args*) function | String | Return a string containing the nickname (distribution) of OS | [0.5.2](Lamed)
 Console.OSDist | (*no args*) function | String | Alias for `Console.OSDistribution` | [0.5.2](Lamed)
 Console.OSVersion | (*no args*) function | String | Return a string containing the OS version | [0.5.2](Lamed)
 Console.CPUArchitecture | (*no args*) function | String | Return a string containing the CPU architecture name | [0.5.2](Lamed)
 Console.CPUArch | (*no args*) function | String | Alias for `Console.CPUArchitecture` | [0.5.2](Lamed)
 Console.CPUBits | (*no args*) function | Number | Return the amount of bits of CPU architecture | [0.5.2](Lamed)
+Console.OSDistFull | (*no args*) function | String | Return a string containing the full name of OS | [0.5.3](Mem)
+Console.OSDistributionFull | (*no args*) function | String | Return a string containing the full name of OS | [0.5.3](Mem)
+Console.getShell | (*no args*) function | String | Return a string containing the PS interpreter shell | [0.5.3](Mem)
+Console.setShell | STR1 function | none | Set the PS interpreter shell | [0.5.3](Mem)
+Console.CPUNames | (*no args*) function | set of String | Return the names of each CPU core | [0.5.3](Mem)
+Console.CPUBaseFreqs | (*no args*) function | set of String | Return the base frequencies (kHz) of each CPU core | [0.5.3](Mem)
+Console.CPUThreads | (*no args*) function | Number | Return the count of CPU cores | [0.5.3](Mem)
+Console.isUnix | (*no args*) function | Boolean | Check whether the OS is Unix | [0.5.3](Mem)
+Console.isLinux | (*no args*) function | Boolean | Check whether the OS is Linux | [0.5.3](Mem)
+Console.isWindows | (*no args*) function | Boolean | Check whether the OS is Windows | [0.5.3](Mem)
 
 ## List of Console functions for Windows users
 
@@ -61,3 +71,25 @@ Console.textBlinkOff | (*no args*) function | none | Turn blinking text mode off
 Console.textFastBlinkOff | (*no args*) function | none | Turn fast blinking text mode off | [0.5.0](Yod)
 Console.textInverseOff | (*no args*) function | none | Turn inverse text mode off | [0.5.0](Yod)
 Console.UserShell | (*no args*) function | String | Return a string containing the user's Unix shell path | [0.5.2](Lamed)
+
+## List of Console functions for Linux users
+
+Package Function | Syntax | Output type | Purpose | Since
+---------------- | ------ | ----------- | ------- | -----
+Console.CPUUptime | (*no args*) function | Number | Return the CPU uptime in seconds | [0.5.3](Mem)
+Console.CPUMaxFreqs | (*no args*) function | set of Number | Return the max frequencies (kHz) of each CPU core | [0.5.3](Mem)
+Console.CPUMinFreqs | (*no args*) function | set of Number | Return the min frequencies (kHz) of each CPU core | [0.5.3](Mem)
+Console.CPUCurrentFreqs | (*no args*) function | set of Number | Return the current frequencies (kHz) of each CPU core | [0.5.3](Mem)
+Console.CPUUsages | (*no args*) function | set of Number | Return the relative usage of each CPU core (value is between 0 and 1, where 0 is 0% and 1 is 100%) | [0.5.3](Mem)
+Console.CPUAllUsage | (*no args*) function | Number | Return the overall relative usage of CPU (value is between 0 and 1, where 0 is 0% and 1 is 100%) | [0.5.3](Mem)
+Console.RAMTotal | (*no args*) function | Number | Return the total RAM amount in kilobytes | [0.5.3](Mem)
+Console.RAMUsage | (*no args*) function | Number | Return the used RAM amount in kilobytes | [0.5.3](Mem) 
+Console.RAMFree | (*no args*) function | Number | Return the free RAM amount in kilobytes | [0.5.3](Mem)
+Console.RAMAvailable | (*no args*) function | Number | Return the available RAM amount in kilobytes | [0.5.3](Mem)
+Console.SwapTotal | (*no args*) function | Number | Return the total swap memory amount in kilobytes | [0.5.3](Mem)
+Console.SwapUsage | (*no args*) function | Number | Return the used swap memory amount in kilobytes | [0.5.3](Mem) 
+Console.SwapFree | (*no args*) function | Number | Return the free swap memory amount in kilobytes | [0.5.3](Mem)
+Console.ScreenResolution | (*no args*) function | String | Return the screen width and height as a string, e.g. `1920x1080` | [0.5.3](Mem) 
+Console.ScreenWidth | (*no args*) function | Number | Return the screen width | [0.5.3](Mem)
+Console.ScreenHeight | (*no args*) function | Number | Return the screen height | [0.5.3](Mem)
+
