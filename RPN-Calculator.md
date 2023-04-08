@@ -100,11 +100,12 @@ All these params are treated as PS expressions. For example `rpn run script.ppsc
 
 **Gen3 builds**:
 - [Yod](Yod) (v.0.5.0)
-- **[Khaf](Khaf) (v.0.5.1)**
-- *[Lamed](Lamed) (v.0.5.2)*
+- [Khaf](Khaf) (v.0.5.1)
+- [Lamed](Lamed) (v.0.5.2)
 
 **Post-gen builds**:
-- *[Mem](Mem) (v.0.5.3)*
+- **[Mem](Mem) (v.0.5.3)**
+- *[Nun](Nun) (v.0.5.4)*
 
 **Development version:**
 - [Leviathan](Leviathan)
