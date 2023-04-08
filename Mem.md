@@ -4,7 +4,7 @@
 - Name: **Mem**
 - Version Code: 0.5.2
 - Version Type: stable version
-- Release Date: April 2023
+- Release Date: Spring 2023
 - Stable precedessor: [Lamed](Lamed) (v.0.5.2)
 - Stable successor: *soon*
 - Language: FreePascal
