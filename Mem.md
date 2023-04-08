@@ -4,7 +4,7 @@
 - Name: **Mem**
 - Version Code: 0.5.2
 - Version Type: stable version
-- Release Date: *soon*
+- Release Date: April 2023
 - Stable precedessor: [Lamed](Lamed) (v.0.5.2)
 - Stable successor: *soon*
 - Language: FreePascal
@@ -28,7 +28,9 @@
 - removed features
     * `Math.!`
     * old `cond ? if: else :` expression
-- [Number](Number-(package)) package 
+- [Number](Number-(package)) package with functions:
+    * `toUSNumber`, `toUSNumber2`, `toUSNumber3`
+    * `toEUNumber`, `toEUNumber2`, `toEUNumber3`, `toEUNumber4`
 - [Math](Math) package functions moved to [Number](Number-(package)) package 
     *  `cub`, `inv`, `sqr`, `cbrt`
     *  `round`, `floor`, `ceiling`
@@ -39,3 +41,21 @@
     *  `log`
     *  `sign`, `sgn`
     *  `factorial`
+- [Console](Console) package functions:
+    * `isUnix`, `isLinux`, `isWindows`
+    * `OSDistFull`, `OSDistributionFull`
+    * `getShell`, `setShell`
+    * `CPUNames`, `CPUThreads`, `CPUBaseFreqs`
+    * `CPUUptime` (Linux only)
+    * `CPUMaxFreqs`, `CPUMinFreqs`, `CPUCurrentFreqs`, `CPUUsages`, `CPUAllUsage` (Linux only)
+    * `RAMTotal`, `RAMUsage`, `RAMFree`, `RAMAvailable` (Linux only)
+    * `SwapTotal`, `SwapUsage`, `SwapFree` (Linux only)
+    * `ScreenResolution`, `ScreenWidth`, `ScreenHeight` (Linux only)
+- [Date](Date) package functions:
+    * `YMDtoDateTime`, `MDYtoDateTime`, `DMYtoDateTime`
+- [Math](Math) package functions:
+    * `skewness`, `kurtosis`
+    * Arcsine distribution functions: `funcArcsine`, `distArcsine`, `randomArcsine`, `genArcsine`
+- [String](String-(package)) package functions:
+    * `splitByExpression`
+- add flags that set up RPN REPL and RPN GUI App to Applications Menu (Linux only)
