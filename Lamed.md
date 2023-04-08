@@ -1,4 +1,4 @@
-**Lamed** (v.0.5.2) is an upcoming version of [RPN Calculator](RPN-Calculator). Its release date is yet to be announced. It is named after the twelfth letter of Hebrew alphabet – lamed (ל). 
+**Lamed** (v.0.5.2) is an upcoming version of [RPN Calculator](RPN-Calculator), which was released on December 18, 2021. It is named after the twelfth letter of Hebrew alphabet – lamed (ל). 
 
 ## Details and features
 - Name: **Lamed**
@@ -6,7 +6,7 @@
 - Version Type: [Generation 3](RPN-Calculator#gen3) build
 - Release Date: December 18, 2021
 - Stable precedessor: [Khaf](Khaf) (v.0.5.1)
-- Stable successor: will be [Mem](Mem) (v.0.5.3)
+- Stable successor: [Mem](Mem) (v.0.5.3)
 - Language: FreePascal
 - Lines of code: 13720
 - Number of functions: 530 + user-defined ones
