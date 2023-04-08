@@ -131,7 +131,7 @@ Math.randomF | NUM1 NUM2 function | Number | Generate a random number using Fish
 Math.genF | NUM1 NUM2 NUM3 function | set of Number | Generate N1 random numbers using Fisher-Snedecor (F) distribution (d1 = NUM2, d2 = NUM3) | [0.5.2](Lamed)
 Math.distArcsine | NUM1 function | Number | Returns a [CDF](https://en.wikipedia.org/wiki/Cumulative_distribution_function) (i.e. P(X ≤ NUM1)) of the arcsine distribution | [0.5.3](Mem)
 Math.funcArcsine | NUM1 function | Number | Returns a [PDF](https://en.wikipedia.org/wiki/Probability_density_function) (i.e. f(NUM1)) of the arcsine distribution | [0.5.3](Mem)
-Math.randomArcsine | *no args* function | Number | Generate a random number using the arcsine distribution | [0.5.3](Mem)
+Math.randomArcsine | (no args) function | Number | Generate a random number using the arcsine distribution | [0.5.3](Mem)
 Math.genArcsine | NUM1 function | set of Number | Generate N1 random numbers using the arcsine distribution | [0.5.3](Mem)
 
 
