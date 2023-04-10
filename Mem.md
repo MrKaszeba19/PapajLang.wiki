@@ -17,6 +17,10 @@
     * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 11, Mint 21, Manjaro)
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
+## Code and binaries
+- You can download the binaries/executables of **Mem** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v053).
+- You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v053-mem).
+
 ## List of confirmed changes
 
 - **all changes included in the updates of [0.5.2](Lamed)**
