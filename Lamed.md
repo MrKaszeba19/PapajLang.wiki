@@ -153,28 +153,6 @@ scan toNumber factorial
 ```
 
 3. Fibonacci sequence (different methods)
-```javascript
-// using whole stack
-function {
-    >n
-    if ( n 0 = ) {
-        0
-    } elif ( n 1 = ) {
-        1
-    } else {
-        @autoclear(false) 
-        0 1
-        n -- times {
-            +
-            2 keep
-        }
-        @autoclear(true)
-	1 keep
-    }
-} >fib
-
-scan toNumber fib
-```
 
 ```javascript
 // using times-loop
