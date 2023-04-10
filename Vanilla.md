@@ -225,7 +225,7 @@ newln | (*no args*) function | none | Start a new line
 | @scientific1         | Output is in a scientific notation (fixed precision of 15 digits, e.g. 2,137 -> 2.1370000000000000E+03) |
 | @money               | Output is a decimal with fixed precision of 2 digits                                                    |
 | @amoney              | Output is a decimal with thousands separator and a fixed precision of 2 digits                          |
-| @autoclear(BOOL)     | Stack is wisely cleared after every operation (BOOL=true by default)                                    |
+| @autoclear(BOOL)     | Stack is wisely cleared after every operation (BOOL=true by default, obsolete since [0.5.3](Mem))       |
 | @infmode(BOOL)       | Allow infinity, NaN and division by zero                                                                |
 | @sorttype(STYPE)     | Set a type of sorting a stack                                                                           |
 | @casesensitive(BOOL) | Whether it does matter if you type a command like THIS, or this, or tHiS                                |
@@ -330,7 +330,5 @@ newln | (*no args*) function | none | Start a new line
 - `@int 14.89 trunc` prints stack with "14"
 - `@silent @int 14.89 trunc` doesn't print the stack
 - `2 3 +` prints a stack with "5"
-- `@autoclear(TRUE) 2 3 +` prints a stack with "5" - as 2 and 3 were removed automatically after usage
-- `@autoclear(FALSE) 2 3 +` prints a stack with "2 3 5"
 - `@use(String)` allows using String commands with their shorter forms, e.g. `concat` instead of `String.concat`.
 
