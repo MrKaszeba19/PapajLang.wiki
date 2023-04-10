@@ -41,8 +41,7 @@ The future enhancements of the language include an introduction of objects, data
 
 ```javascript
 // using recursive function
-function {
-    >n
+function (n) {
     if ( n 0 = ) {
         1
     } else { 
