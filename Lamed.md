@@ -116,3 +116,246 @@
 - add item index in for-each loop – `for ( index item : $T )` and `for ( const index item : $T )`
 - add Unix scripts support (shebangs)
 - add script that installs rpn to `/bin` for all users
+
+## Examples of code of version [0.5.2](Lamed)
+1. Hello world
+
+```javascript
+"Hello world!" println
+```
+
+2. Factorial (different methods)
+
+```javascript
+// using recursive function
+function {
+    >n
+    if ( n 0 = ) {
+        1
+    } else { 
+        n n -- factorial * 
+    }
+} >factorial
+
+scan toNumber factorial
+```
+
+```javascript
+// using stack-aggregating function "seq"
+scan toNumber 1 1 seq
+all product
+```
+
+```javascript
+// using Math package
+@uses(Math)
+scan toNumber factorial
+```
+
+3. Fibonacci sequence (different methods)
+```javascript
+// using whole stack
+function {
+    >n
+    if ( n 0 = ) {
+        0
+    } elif ( n 1 = ) {
+        1
+    } else {
+        @autoclear(false) 
+        0 1
+        n -- times {
+            +
+            2 keep
+        }
+        @autoclear(true)
+	1 keep
+    }
+} >fib
+
+scan toNumber fib
+```
+
+```javascript
+// using times-loop
+function {
+    >n
+    if ( n 0 = ) { 
+        0
+    } elif ( n 1 = ) {
+        1
+    } else {
+        // put 2 initial values we will add up
+        0 1
+        n -- times {
+            // duplicate the values and create a sum
+            2 copy +
+            // remove the LHS value: reverse 3 elements, remove the last one and order them back
+            3 rev rem swap
+            // so now we have a RHS value and the added one as the new values to sum
+            // and so on n-2 more times
+        } 
+        swap rem
+    }
+} >fib
+
+scan toNumber fib
+```
+
+```javascript
+// using classical for-loop
+function {
+    >n
+    if ( n 0 = ) { 
+        0
+    } elif ( n 1 = ) {
+        1
+    } else {
+        // put 2 initial values we will add up
+        0 1
+        for ( 2 -> i ; i n <= ; i ++ -> i ) {
+            // duplicate the values and create a sum
+            2 copy +
+            // remove the LHS value: reverse 3 elements, remove the last one and order them back
+            3 rev rem swap
+            // so now we have a RHS value and the added one as the new values to sum
+            // and so on up to i <= n
+        } 
+        swap rem
+    }
+} >fib
+
+scan toNumber fib
+```
+
+```javascript
+// using Math package
+@use(Math)
+scan toNumber fibonacci
+```
+
+4. Checking if there is a person more stupid than Forrest Gump in a group of N people using normal distribution
+```javascript
+@silent
+@use(Math)
+@use(String)
+@use(Array)
+
+"Enter the population size: " print
+scan toNumber -> n
+
+[ $n 100 15 genNorm ] reduceMin -> m1
+
+
+"Sample's Lowest IQ: " $m1 toString concat println
+"Forrest Gump's IQ:  70" println
+```
+
+5. Sorting an array 
+```javascript
+// sorting an array with 10 random integers from a range [0..99]
+@use(Array)
+[ 10 times { 100 random } ] sortNumbers println
+```
+
+```javascript
+// sorting a user-defined array
+// without double exclamation at push, making it return the new array that is later assigned to a variable
+@use(Array)
+@use(String)
+"Set array length: " print
+scan toNumber -> n
+[] -> T
+1 -> i
+n times {
+	"Push the " i toString ". element: " 2 times concat print
+	T scan toNumber push -> T
+	i ++ -> i
+}
+T sortNumbers println
+```
+
+```javascript
+// sorting a user-defined array
+// with double exclamation at push, making it act like a procedure
+@use(Array)
+@use(String)
+"Set array length: " print
+scan toNumber -> n
+[] -> T
+1 -> i
+n times {
+	"Push the " i toString ". element: " 2 times concat print
+	T scan toNumber push!!
+	i ++ -> i
+}
+T sortNumbers println
+```
+
+6. Dirichlet Convolution
+
+```javascript
+// computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
+// using basic sum through array elements
+@use(Math)
+
+function { -1 ^ } -> f
+function { sin } -> g
+
+function {
+	>k >g >f
+	0 -> sum
+	for ( $i : [ $k genNaturalDivisors ] ) {
+		$i f $k $i div g * $sum + -> $sum
+	}
+	$sum
+} -> DirichletConvolve
+
+scan toNumber -> $n
+$f $g $n DirichletConvolve
+```
+
+```javascript
+// computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
+// using array mapping and reducing
+@use(Math)
+@use(Array)
+
+function { -1 ^ } -> f
+function { sin } -> g
+
+function {
+	>k >g >f
+	[ $k genNaturalDivisors ] 
+		fun{ >i 
+                      $i f $k $i div g * 
+		} map
+		reduceSum
+} -> DirichletConvolve
+
+scan toNumber -> $n
+$f $g $n DirichletConvolve
+```
+
+```javascript
+// computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
+// using array mapping and reducing
+// with 0.5.2 features
+@use(Math)
+@use(Array)
+
+function { inv } -> f
+function { sin } -> g
+
+function (f g k) {
+	[$k genNaturalDivisors] 
+		fun{ >i 
+                      $i f $k $i div g * 
+		} map
+		reduceSum
+} -> DirichletConvolve
+
+scan toNumber -> $n
+$f $g $n DirichletConvolve
+```
+
