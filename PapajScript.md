@@ -67,32 +67,25 @@ scan toNumber factorial
 
 3. Fibonacci sequence (different methods)
 ```javascript
-// using whole stack
-function {
-    >n
+// using non-linear recursion
+function (n) {
     if ( n 0 = ) {
         0
     } elif ( n 1 = ) {
         1
     } else {
-        @autoclear(false) 
-        0 1
-        n -- times {
-            +
-            2 keep
-        }
-        @autoclear(true)
-	1 keep
+        n -- fib
+        n -- -- fib
+        +
     }
-} >fib
+} -> fib
 
 scan toNumber fib
 ```
 
 ```javascript
 // using times-loop
-function {
-    >n
+function (n) {
     if ( n 0 = ) { 
         0
     } elif ( n 1 = ) {
@@ -117,8 +110,7 @@ scan toNumber fib
 
 ```javascript
 // using classical for-loop
-function {
-    >n
+function (n) {
     if ( n 0 = ) { 
         0
     } elif ( n 1 = ) {
@@ -136,7 +128,7 @@ function {
         } 
         swap rem
     }
-} >fib
+} -> fib
 
 scan toNumber fib
 ```
@@ -215,8 +207,7 @@ T sortNumbers println
 function { -1 ^ } -> f
 function { sin } -> g
 
-function {
-	>k >g >f
+function (f g k) {
 	0 -> sum
 	for ( $i : [ $k genNaturalDivisors ] ) {
 		$i f $k $i div g * $sum + -> $sum
@@ -230,39 +221,15 @@ $f $g $n DirichletConvolve
 
 ```javascript
 // computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
-// using array mapping and reducing
 @use(Math)
 @use(Array)
 
 function { -1 ^ } -> f
 function { sin } -> g
 
-function {
-	>k >g >f
-	[ $k genNaturalDivisors ] 
-		fun{ >i 
-                      $i f $k $i div g * 
-		} map
-		reduceSum
-} -> DirichletConvolve
-
-scan toNumber -> $n
-$f $g $n DirichletConvolve
-```
-
-```javascript
-// computing Dirichlet's convolution of 1/n and sin(n) in a point defined by user
-// using array mapping and reducing
-// with 0.5.2 features
-@use(Math)
-@use(Array)
-
-function { inv } -> f
-function { sin } -> g
-
 function (f g k) {
 	[$k genNaturalDivisors] 
-		fun{ >i 
+		fun (i) {
                       $i f $k $i div g * 
 		} map
 		reduceSum
