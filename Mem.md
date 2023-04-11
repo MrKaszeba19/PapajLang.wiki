@@ -1,5 +1,7 @@
 **Mem** (v.0.5.3) is the latest stable version of [RPN Calculator](RPN-Calculator), which was released on April 8, 2023. It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the optimization of PS Environment – the code execution speed improved by about 60%. Mem is the first version since the [generations](RPN-Calculator#Releases-generations) have been abolished on August 31, 2022.
 
+On April 11, 2023 the first update was released. That update fixed some bugs related to parsing empty strings.
+
 ## Details and features
 - Name: **Mem**
 - Version Code: 0.5.3
@@ -63,3 +65,10 @@
 - [String](String-(package)) package functions:
     * `splitByExpression`
 - add flags that set up RPN REPL and RPN GUI App to Applications Menu (Linux only)
+
+## Changes of Update #1
+
+- fix access violation bug casued by putting a function at the end of code
+- allow `function ()` (with empty parentheses)
+- fix parsing empty string bug
+- remove some stray outputs 
