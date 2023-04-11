@@ -25,6 +25,8 @@ On April 11, 2023 the first update was released. That update fixed some bugs rel
 
 ## List of confirmed changes
 
+
+#### Initial release
 - **all changes included in the updates of [0.5.2](Lamed)**
 - brand new optimized PS Environment (improved by about 60-75%)
 - fix the bug about odd roots of negative numbers
@@ -66,8 +68,7 @@ On April 11, 2023 the first update was released. That update fixed some bugs rel
     * `splitByExpression`
 - add flags that set up RPN REPL and RPN GUI App to Applications Menu (Linux only)
 
-## Changes of Update #1
-
+#### Update #1
 - fix access violation bug casued by putting a function at the end of code
 - allow `function ()` (with empty parentheses)
 - fix parsing empty string bug
