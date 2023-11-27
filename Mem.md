@@ -73,3 +73,10 @@ On April 11, 2023 the first update was released. That update fixed some bugs rel
 - allow `function ()` (with empty parentheses)
 - fix parsing empty string bug
 - remove some stray outputs 
+
+#### Update #2 of 2023-11-26
+- check bugs of REPL (fix memory leaks)
+- add freebsd 64 bit support
+- fix break and continue
+- fix while loop condition access violation bug
+- fix console/date libraries bug
