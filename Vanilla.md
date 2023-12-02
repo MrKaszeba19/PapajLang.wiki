@@ -18,6 +18,8 @@ INF | Number | Positive Infinity
 -INF | Number | Negative Infinity
 +INF | Number | Positive Infinity
 NaN | Number | Not a Number (yep, it sounds weird)
++i | Number | Imaginary unit (since [0.5.4](Nun), must be written with + char)
+-i | Number | Negative imaginary unit (must be written with - char)
 
 ### Type casting
 
@@ -51,6 +53,8 @@ isDateTime | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity t
 | ^ | NUM1 NUM2 function | Number | power
 | pow | NUM1 NUM2 function | Number | power
 | root | NUM1 NUM2 function | Number | root
+| realroot | NUM1 NUM2 function | Number | real root of a real number (since [0.5.4](Nun))
+| complexroot | NUM1 NUM2 function | Number | primary complex root of any number (since [0.5.4](Nun))
 | div | NUM1 NUM2 function | Number | integer division (`-5 3 div` returns `-1`)
 | mod | NUM1 NUM2 function | Number | modulo (`-5 3 mod` returns `-2`)
 | ++ | NUM1 function | Number | increment
@@ -66,6 +70,10 @@ isDateTime | ENT1 function | Boolean | return `TRUE` or `FALSE` whether entity t
 | rand | (*no args*) function | Number | Return a random real from a range [0; 1)
 | shl | NUM1 NUM2 function | Number | Binary shift left
 | shr | NUM1 NUM2 function | Number | Binary shift right
+| abs | NUM1 function | Number | Absolute value
+| re | NUM1 function | Number | Real part of complex number (since [0.5.4](Nun))
+| im | NUM1 function | Number | Imaginary part of complex number (since [0.5.4](Nun))
+| arg | NUM1 function | Number | Argument of complex number (since [0.5.4](Nun))
 
 Available arithmetics:
 - `Number Number +`, `Number Number -`, `Number Number *`, `Number Number /`
@@ -322,6 +330,7 @@ newln | (*no args*) function | none | Start a new line
 - `fun{ 3 + } >x  5 @@x` puts `8` as the returned value of `x` function
 - `fun{ 3 + } >x  5 $x` puts `5` and `x` function
 - `fun{ 3 + } >x  5 x` puts `8` as the returned value of `x` function
+- `2+3i -5-4i +` gives -3-1i
 
 **Protips:**
 - `size copy` (or `all copy`) replicates the stack (e.g. `1 2 3 4 size copy` results in "1 2 3 4 1 2 3 4"), and `size 2 / keep` halves the stack and lets the new one stay, e.g. after you don't need a replication anymore. If you want to keep the "old stack", just use `reverse size 2 / keep reverse` - assuming the sizes of "old stack" and the "new stack" are the same.
