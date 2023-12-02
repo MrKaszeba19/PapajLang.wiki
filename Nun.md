@@ -21,9 +21,9 @@
 - support of complex numbers
 - New vanilla functions:
   * `re`, `im`, `arg`
-  * `isReal`, `isComplex`
   * `realroot`, `complexroot`
 - New functions for Number package:
   * `minusOneTo`, `minusImagTo`, `plusImagTo, `Number.imagTo`
+  * `isReal`, `isComplex`
 - New functions for Console package:
   * `CPUCurFreqs` (alias for `CPUCurrentFreqs`)
