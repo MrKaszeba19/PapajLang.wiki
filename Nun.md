@@ -18,7 +18,6 @@
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## List of confirmed changes
-
 - support of complex numbers
 - New vanilla functions:
   * `re`, `im`, `arg`
