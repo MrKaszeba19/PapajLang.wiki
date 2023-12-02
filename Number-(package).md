@@ -18,7 +18,6 @@ Number.ldec | NUM1 function | Number | Decimal logarithm of N1 (to base 10) | [0
 Number.log10 | NUM1 function | Number | Decimal logarithm of N1 (to base 10) | [0.5.3](Mem)
 Number.lhex | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | [0.5.3](Mem)
 Number.log16 | NUM1 function | Number | Hexadecimal logarithm of N1 (to base 16) | [0.5.3](Mem)
-Number.abs | NUM1 function | Number | Absolute value | [0.5.3](Mem)
 Number.factorial | NUM1 function | Number | Factorial | [0.5.3](Mem)
 Number.sign | NUM1 function | Number | Sign function (`-1` if N1 is negative, `1` if N is positive, `0` if N1 = 0) | [0.5.3](Mem)
 Number.sgn | NUM1 function | Number | Alias for `Number.sign` | [0.5.3](Mem)
@@ -55,3 +54,9 @@ Number.valueCommaNumber | STR1 function | Number | extract a number value from S
 Number.valueDotNumber | STR1 function | Number | extract a number value from S1 string containing a number with dot as decimal separator | [0.5.3](Mem)
 Number.valueEUNumber | STR1 function | Number | same as `Number.valueCommaNumber` | [0.5.3](Mem)
 Number.valueUSNumber | STR1 function | Number | same as `Number.valueDotNumber` | [0.5.3](Mem)
+
+## List of obsolete functions
+
+Package Function | Syntax | Output type | Purpose | Since | Latest version supported
+---------------- | ------ | ----------- | ------- | ----- | ------------------------
+Number.abs | NUM1 function | Number | Absolute value (moved to Vanilla) | [0.5.3](Mem) | [0.5.3](Mem).2
