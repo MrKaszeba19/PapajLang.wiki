@@ -1,9 +1,9 @@
-**Lamed** (v.0.5.2) is an upcoming version of [RPN Calculator](RPN-Calculator), which was released on December 18, 2021. It is named after the twelfth letter of Hebrew alphabet – lamed (ל). 
+**Lamed** (v.0.5.2) is an upcoming version of RPN Calculator (now [Papaj](Papaj)), which was released on December 18, 2021. It is named after the twelfth letter of Hebrew alphabet – lamed (ל). 
 
 ## Details and features
 - Name: **Lamed**
 - Version Code: 0.5.2
-- Version Type: [Generation 3](RPN-Calculator#gen3) build
+- Version Type: [Generation 3](Papaj#gen3) build
 - Release Date: December 18, 2021
 - Stable precedessor: [Khaf](Khaf) (v.0.5.1)
 - Stable successor: [Mem](Mem) (v.0.5.3)
@@ -18,8 +18,8 @@
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Lamed** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v052-stable).
-- You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v052-lamed).
+- You can download the binaries/executables of **Lamed** [here](https://github.com/RooiGevaar19/PapajLang/releases/tag/v052-stable).
+- You can find its source code [here](https://github.com/RooiGevaar19/PapajLang/tree/v052-lamed).
 
 ## List of confirmed changes
 
