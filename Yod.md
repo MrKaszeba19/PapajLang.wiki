@@ -1,9 +1,9 @@
-**Yod** (v.0.5.0) is a stable version of [RPN Calculator](RPN-Calculator). Its release date is August 14, 2020. It is named after the tenth letter of Hebrew alphabet – yod (י). It is the first Gen3 build of RPN Calculator. Since August 25 some features were updated and minor bugs were fixed.
+**Yod** (v.0.5.0) is a stable version of RPN Calculator (now [Papaj](Papaj)). Its release date is August 14, 2020. It is named after the tenth letter of Hebrew alphabet – yod (י). It is the first Gen3 build of RPN Calculator. Since August 25 some features were updated and minor bugs were fixed.
 
 ## Details and features
 - Name: **Yod**
 - Version Code: 0.5.0
-- Version Type: [Generation 3](RPN-Calculator#gen3) build
+- Version Type: [Generation 3](Papaj#gen3) build
 - Release Date: August 14, 2020
 - Stable precedessor: [Tet](Tet) (v.0.4.3)
 - Stable successor: [Khaf](Khaf) (v.0.5.1)
@@ -18,8 +18,8 @@
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Yod** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v050-update4).
-- You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v050-yod).
+- You can download the binaries/executables of **Yod** [here](https://github.com/RooiGevaar19/Papaj/releases/tag/v050-update4).
+- You can find its source code [here](https://github.com/RooiGevaar19/Papaj/tree/v050-yod).
 
 ## List of changes
 ### Base – version 0.5.0.0
