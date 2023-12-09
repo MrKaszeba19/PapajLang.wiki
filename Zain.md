@@ -17,4 +17,4 @@
 
 ## Code
 
-You can check the Zain's code [here](https://github.com/RooiGevaar19/Papaj/tree/v041). 
+You can check the Zain's code [here](https://github.com/RooiGevaar19/PapajLang/tree/v041). 
