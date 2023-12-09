@@ -1,4 +1,4 @@
-**RPN REPL** is a [read–eval–print loop](https://en.wikipedia.org/wiki/Read–eval–print_loop) environment of [PapajScript](PapajScript), which is a built-in component of [Papaj](Papaj) (previously RPN Calculator).
+**Papaj REPL** is a [read–eval–print loop](https://en.wikipedia.org/wiki/Read–eval–print_loop) environment of [PapajScript](PapajScript), which is a built-in component of [Papaj](Papaj) (previously RPN Calculator).
 
 ## History
 Since November 2018 (version [v.0.4.1](Zain)) [Papaj](Papaj) (previously RPN Calculator) has its REPL. Since [v.0.5.0](Yod) REPL is a separate subsystem within Papaj. Its goal is to be a console environment that allows writing PS commands on-the-spot and run the PS scripts.
