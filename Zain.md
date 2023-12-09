@@ -1,9 +1,9 @@
-**Zain** (v.0.4.1) is a version of [RPN Calculator](RPN-Calculator). It was released on November 8, 2018. The changes included code reconstruction and optimization, RPN logo, creating own [functions](Function), [REPL](RPN-REPL), [variables](Variable), [conditionals](Conditional) and more string functions. It is named after the seventh letter of Hebrew alphabet – zayin (ז). It is the first release of RPN Calculator that uses the name of [PapajScript](PapajScript) as the name of the language it interpretes.
+**Zain** (v.0.4.1) is a version of RPN Calculator (now [Papaj](Papaj)). It was released on November 8, 2018. The changes included code reconstruction and optimization, RPN logo, creating own [functions](Function), [REPL](RPN-REPL), [variables](Variable), [conditionals](Conditional) and more string functions. It is named after the seventh letter of Hebrew alphabet – zayin (ז). It is the first release of RPN Calculator that uses the name of [PapajScript](PapajScript) as the name of the language it interpretes.
 
 ## Details and features
 - Name: **Zain**
 - Version Code: 0.4.1
-- Version Type: [Generation 2 build](RPN-Calculator#gen2)
+- Version Type: [Generation 2 build](Papaj#gen2)
 - Release Date: November 8, 2018
 - Stable precedessor: [Vav](Vav) (v.0.4.0)
 - Stable successor: [Chet](Chet) (v.0.4.2)
@@ -17,4 +17,4 @@
 
 ## Code
 
-You can check the Zain's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v041). 
+You can check the Zain's code [here](https://github.com/RooiGevaar19/Papaj/tree/v041). 
