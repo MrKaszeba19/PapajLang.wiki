@@ -28,4 +28,4 @@
 
 ## Code
 
-You can find the code of this version [here](https://github.com/RooiGevaar19/Papaj/tree/v042).
+You can find the code of this version [here](https://github.com/RooiGevaar19/PapajLang/tree/v042).
