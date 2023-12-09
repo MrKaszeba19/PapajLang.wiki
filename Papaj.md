@@ -67,7 +67,7 @@ The current development goals are: introduction of object-oriented programming, 
 - You can make a Desktop shortcut to a Papaj REPL by running `installREPL.sh` (Unix/Linux) or `installREPL.bat` (Windows)
 
 ## How to use the RPN Calculator console application
-- Execute a command **papaj** with a quoted PS expression (e.g. `papaj do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `papaj expression` and `papaj functions`.
+- Execute a command **papaj** with a quoted PS expression (e.g. `papaj do "2 3 + 4 *"`, since version [0.5.4](Nun), or previously `rpn do "2 3 + 4 *"`, since version [0.4.3](Tet)). More info about expressions in `papaj expression` and `papaj functions`.
 - Remember that all values and operands must be delimited with at least 1 whitespace char (e.g. space bar).
 - If you need help, you can type `papaj help`, `rpn -h` or `papaj --help`.
 - If you want to run an PS script file, then execute `papaj FILENAME` or `papaj run FILENAME`. 
