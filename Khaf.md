@@ -1,9 +1,9 @@
-**Khaf** (v.0.5.1) is a stable version of [RPN Calculator](RPN-Calculator). Its release date is March 21, 2021. It is named after the eleventh letter of Hebrew alphabet – khaf (כ). 
+**Khaf** (v.0.5.1) is a stable version of RPN Calculator (now [Papaj](Papaj)). Its release date is March 21, 2021. It is named after the eleventh letter of Hebrew alphabet – khaf (כ). 
 
 ## Details and features
 - Name: **Khaf**
 - Version Code: 0.5.1
-- Version Type: [Generation 3](RPN-Calculator#gen3) build
+- Version Type: [Generation 3](Papaj#gen3) build
 - Release Date: March 21, 2021
 - Stable precedessor: [Yod](Yod) (v.0.5.0)
 - Stable successor: [Lamed](Lamed) (v.0.5.2)
@@ -18,8 +18,8 @@
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Khaf** [here](https://github.com/RooiGevaar19/RPNCalculator/releases/tag/v051-update2).
-- You can find its source code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v051-khaf).
+- You can download the binaries/executables of **Khaf** [here](https://github.com/RooiGevaar19/PapajLang/releases/tag/v051-update2).
+- You can find its source code [here](https://github.com/RooiGevaar19/PapajLang/tree/v051-khaf).
 
 ## List of changes
 
