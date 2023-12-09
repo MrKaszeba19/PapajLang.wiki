@@ -14,7 +14,7 @@
 - Number of entity types: TBA
 - Number of packages: TBA
 - About to be tested on: 
-    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 11, Mint 21, Manjaro)
+    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 11, Mint 21, Manjaro), FreeBSD
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## List of confirmed changes
