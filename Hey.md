@@ -1,9 +1,9 @@
-**Hey** (v.0.3.1) is a version of [RPN Calculator](RPN-Calculator). It was released on January 24, 2018. The changes included more operands (e.g. GCD, LCM, more stack operations) and Danish language for GUI application. It is the first Gen2 stable version – i.e. built from the development [Leviathan](Leviathan) version. Hey is named after the fifth letter of Hebrew alphabet – he (ה).
+**Hey** (v.0.3.1) is a version of RPN Calculator (now [Papaj](Papaj)). It was released on January 24, 2018. The changes included more operands (e.g. GCD, LCM, more stack operations) and Danish language for GUI application. It is the first Gen2 stable version – i.e. built from the development [Leviathan](Leviathan) version. Hey is named after the fifth letter of Hebrew alphabet – he (ה).
 
 ## Details and features
 - Name: **Hey**
 - Version Code: 0.3.1
-- Version Type: [Generation 2 build](RPN-Calculator#gen2)
+- Version Type: [Generation 2 build](Papaj#gen2)
 - Release Date: January 24, 2018
 - Stable precedessor: [Dalet](Dalet) (v.0.3.0)
 - Stable successor: [Vav](Vav) (v.0.4.0)
@@ -17,4 +17,4 @@
 
 ## Code
 
-You can check the Hey's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v031). 
+You can check the Hey's code [here](https://github.com/RooiGevaar19/PapajLang/tree/v031). 
