@@ -18,8 +18,8 @@
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Yod** [here](https://github.com/RooiGevaar19/Papaj/releases/tag/v050-update4).
-- You can find its source code [here](https://github.com/RooiGevaar19/Papaj/tree/v050-yod).
+- You can download the binaries/executables of **Yod** [here](https://github.com/RooiGevaar19/PapajLang/releases/tag/v050-update4).
+- You can find its source code [here](https://github.com/RooiGevaar19/PapajLang/tree/v050-yod).
 
 ## List of changes
 ### Base – version 0.5.0.0
