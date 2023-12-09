@@ -1,9 +1,9 @@
-**Aleph** (v.0.1.0) is a nickname of the first standalone FreePascal version of [RPN Calculator](RPN-Calculator) code. It was made by [Paul Lipkowski](https://github.com/RooiGevaar19) on November 24, 2017. It is named after the first letter of Hebrew alphabet – aleph (א).
+**Aleph** (v.0.1.0) is a nickname of the first standalone FreePascal version of RPN Calculator (now [Papaj](Papaj)) code. It was made by [Paul Lipkowski](https://github.com/RooiGevaar19) on November 24, 2017. It is named after the first letter of Hebrew alphabet – aleph (א).
 
 ## Details and features
 - Name: **Aleph**
 - Version Code: 0.1.0
-- Version Type: [Generation 1 build](RPN-Calculator#gen1)
+- Version Type: [Generation 1 build](Papaj#gen1)
 - Release Date: November 24, 2017
 - Precedessor: *de facto* [Bereshit](Bereshit)
 - Successor: [Bet](Bet) (v.0.2.0)
@@ -17,4 +17,4 @@
 
 ## Code
 
-You can check the Aleph's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v010). 
+You can check the Aleph's code [here](https://github.com/RooiGevaar19/PapajLang/tree/v010). 
