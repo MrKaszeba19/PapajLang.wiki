@@ -1,4 +1,4 @@
-**Nun** (v.0.5.4) is the upcoming version of [RPN Calculator](RPN-Calculator). It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the optimization of PS Environment – the code execution speed improved by about 60%. Mem is the first version since the [generations](RPN-Calculator#Releases-generations) have been abolished on August 31, 2022.
+**Nun** (v.0.5.4) is the upcoming version of [Papaj](Papaj). It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the optimization of PS Environment – the code execution speed improved by about 60%. Nun is the first version of the project with its current name of Papaj.
 
 ## Details and features
 - Name: **Mem**
