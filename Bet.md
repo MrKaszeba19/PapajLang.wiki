@@ -1,9 +1,9 @@
-**Bet** (v.0.2.0) is a version of [RPN Calculator](RPN-Calculator). It was released on November 12, 2017. This version improved computing power of integer values and fixed some bugs from the [base](Aleph) version. This version is named after the second letter of Hebrew alphabet – bet (ב).
+**Bet** (v.0.2.0) is a version of RPN Calculator (now [Papaj](Papaj)). It was released on November 12, 2017. This version improved computing power of integer values and fixed some bugs from the [base](Aleph) version. This version is named after the second letter of Hebrew alphabet – bet (ב).
 
 ## Details and features
 - Name: **Bet**
 - Version Code: 0.2.0
-- Version Type: [Generation 1 build](RPN-Calculator#gen1)
+- Version Type: [Generation 1 build](Papaj#gen1)
 - Release Date: November 27, 2017
 - Precedessor: [Aleph](Aleph) (v.0.1.0)
 - Successor: [Gimel](Gimel) (v.0.2.1)
@@ -17,4 +17,4 @@
 
 ## Code
 
-You can check the Bet's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v020). 
+You can check the Bet's code [here](https://github.com/RooiGevaar19/PapajLang/tree/v020). 
