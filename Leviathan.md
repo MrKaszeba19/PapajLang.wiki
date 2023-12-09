@@ -15,11 +15,11 @@
 - Number of entity types: 9 (as of August 2020)
 - Number of packages: 5 (as of August 2020)
 - Tested on: 
-    * systems: Windows (Win2000, Win7, Win8.1, Win10), Linux (Ubuntu 18-20, Debian 8-9)
+    * systems: Windows, Linux, FreeBSD
     * architectures: x86 (32 bit), amd64/x64 (64 bit)
 
 ## History
-The first commit of Leviathan occured on January 12, 2018 right after the release of [0.3.0](Dalet) version. Leviathan is about to be an unstable build of RPN Calculator in order to keep the stable branches safe and unchanged – unless some severe vulnerabilities, which might be discovered in Leviathan, are found. This version is named after the Biblical monster – Leviathan (biblical לִוְיָתָן, modern לווייתן).
+The first commit of Leviathan occured on January 12, 2018 right after the release of [0.3.0](Dalet) version. Leviathan is about to be an unstable build of [Papaj](Papaj) in order to keep the stable branches safe and unchanged – unless some severe vulnerabilities, which might be discovered in Leviathan, are found. This version is named after the Biblical monster – Leviathan (biblical לִוְיָתָן, modern לווייתן).
 
 
 ![](https://cdn3.lifepersona.com/GR3xNm/biblical-sea-monsters.jpg)  
