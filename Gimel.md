@@ -1,9 +1,9 @@
-**Gimel** (v.0.2.1) is a version of [RPN Calculator](RPN-Calculator). It was released on December 1, 2017. The changes included introduction of unary operations and scanning values. This version is named after the third letter of Hebrew alphabet – gimel (ג).
+**Gimel** (v.0.2.1) is a version of RPN Calculator (now [Papaj](Papaj)). It was released on December 1, 2017. The changes included introduction of unary operations and scanning values. This version is named after the third letter of Hebrew alphabet – gimel (ג).
 
 ## Details and features
 - Name: **Gimel**
 - Version Code: 0.2.1
-- Version Type: [Generation 1 build](RPN-Calculator#gen1)
+- Version Type: [Generation 1 build](Papaj#gen1)
 - Release Date: December 1, 2017
 - Precedessor: [Bet](Bet) (v.0.2.0)
 - Successor: [Dalet](Dalet) (v.0.3.0)
@@ -17,4 +17,4 @@
 
 ## Code
 
-You can check the Gimel's code [here](https://github.com/RooiGevaar19/RPNCalculator/tree/v021). 
+You can check the Gimel's code [here](https://github.com/RooiGevaar19/PapajLang/tree/v021). 
