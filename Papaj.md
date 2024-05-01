@@ -26,7 +26,8 @@ Version | Version Name | Date of Release | Improvements | Generation | Lines of 
 0.5.1 | [Khaf](Khaf) | 2021-03-21 | Array mapping and reducing, Date/time namagement, Mathematical utilities, eliminating bugs | [Gen3](#gen3) | 9880 (+2980)
 0.5.2 | [Lamed](Lamed) | 2021-12-18 | Rebuild of PS Environment, more GUI languages, runtime arguments, Mathematical and Console utilities, fix bugs | [Gen3](#gen3) | 13720 (+3840)
 **0.5.3** | **[Mem](Mem)** | 2023-04-08 | Locales, number systems, environment optimization | - | 15870 (+2150)
-*0.5.4* | *[Nun](Nun)* | *a few moments later* | Dataframes, files management, memory management, polynomials, new name | - | TBA
+*0.5.4* | *[Nun](Nun)* | *2024* | Memory management, complex numbers, polynomials, MacOS and FreeBSD support, new name | - | TBA
+*0.5.5* | *Samech* | *a few moments later* | Matrices, dataframes, files management | - | TBA
 X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | none | who cares
 
 ### History
