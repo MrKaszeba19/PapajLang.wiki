@@ -1,4 +1,4 @@
-**Nun** (v.0.5.4) is the upcoming version of [Papaj](Papaj). It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the introduction of garbage collection. Nun is the first version of the project with its current name of Papaj.
+**Nun** (v.0.5.4) is the upcoming version of [Papaj](Papaj). It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the introduction of garbage collection, complex numbers and polynomials. Nun is the first version of the project with its current name of Papaj.
 
 ## Details and features
 - Name: **Mem**
@@ -30,5 +30,5 @@
   * `CPUCurFreqs` (alias for `CPUCurrentFreqs`)
 
 ## List of upcoming changes
-- intruduction of polynomials
-- Memory management : garbage collection
+- introduction of polynomials
+- Memory management - garbage collection
