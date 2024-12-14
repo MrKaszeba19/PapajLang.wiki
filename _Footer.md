@@ -1,8 +1,8 @@
 ### Versions of [Papaj](Papaj):
-**Pre-gen**: [Bereshit](Bereshit) (v.0.0.1), [Shemot](Shemot) (v.0.0.2)    
-**Gen1 builds**: [Aleph](Aleph) (v.0.1.0), [Bet](Bet) (v.0.2.0), [Gimel](Gimel) (v.0.2.1), [Dalet](Dalet) (v.0.3.0)  
-**Gen2 builds**: [Hey](Hey) (v.0.3.1), [Vav](Vav) (v.0.4.0), [Zain](Zain) (v.0.4.1), [Chet](Chet) (v.0.4.2), [Tet](Tet) (v.0.4.3)  
-**Gen3 builds and newer**: [Yod](Yod) (v.0.5.0), [Khaf](Khaf) (v.0.5.1), [Lamed](Lamed) (v.0.5.2), **[Mem](Mem)** (v.0.5.3), [Nun](Nun) (v.0.5.4)   
+**Pre-builds**: __[Bereshit](Bereshit)__ (v.0.0.1), __[Shemot](Shemot)__ (v.0.0.2)    
+[Aleph](Aleph) (v.0.1.0), [Bet](Bet) (v.0.2.0), [Gimel](Gimel) (v.0.2.1), [Dalet](Dalet) (v.0.3.0)  
+[Hey](Hey) (v.0.3.1), [Vav](Vav) (v.0.4.0), [Zain](Zain) (v.0.4.1), [Chet](Chet) (v.0.4.2), [Tet](Tet) (v.0.4.3)   
+[Yod](Yod) (v.0.5.0), [Khaf](Khaf) (v.0.5.1), [Lamed](Lamed) (v.0.5.2), [Mem](Mem) (v.0.5.3), **[Nun](Nun)** (v.0.5.4), [Samech](Samech) (v.0.5.5)   
 **Development version**: [Leviathan](Leviathan)
 
 ### Packages of [Papaj](Papaj):
