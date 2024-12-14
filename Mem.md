@@ -8,7 +8,7 @@ On April 11, 2023 the first update was released. That update fixed some bugs rel
 - Version Type: stable version
 - Release Date: April 8, 2023
 - Stable precedessor: [Lamed](Lamed) (v.0.5.2)
-- Stable successor: will be [Nun](Nun) (v.0.5.4)
+- Stable successor: [Nun](Nun) (v.0.5.4)
 - Language: FreePascal
 - Lines of code: 15,870
 - Number of functions: 576 + user-defined ones
@@ -20,8 +20,8 @@ On April 11, 2023 the first update was released. That update fixed some bugs rel
     * architectures: i386/x86 (32 bit), amd64/x64 (64 bit)
 
 ## Code and binaries
-- You can download the binaries/executables of **Mem** [here](https://github.com/RooiGevaar19/PapajLang/releases/tag/v053).
-- You can find its source code [here](https://github.com/RooiGevaar19/PapajLang/tree/v053-mem).
+- You can download the binaries/executables of **Mem** [here](https://github.com/MrKaszeba19/PapajLang/releases/tag/v053).
+- You can find its source code [here](https://github.com/MrKaszeba19/PapajLang/tree/v053-mem).
 
 ## List of confirmed changes
 
