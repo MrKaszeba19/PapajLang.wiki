@@ -9,26 +9,26 @@ Logo of RPN Calculator (since [v.0.5.0](Yod))
 
 ### Releases history
 
-Version | Version Name | Date of Release | Improvements | Generation | Lines of code
-------- | ------------ |:---------------:| ------------ | ---------- | -------------
-0.0.1 | [Bereshit](Bereshit) | 2014-04-04 | First working RPN calculator (written in C++) | - | 148
+Version | Version Name | Date of Release | Improvements | Lines of code
+------- | ------------ |:---------------:| ------------ | -------------
+0.0.1 | [Bereshit](Bereshit) | 2014-04-04 | First working RPN calculator (written in C++) | 148
 0.0.2 | [Shemot](Shemot) | 2016-05-05 | First working FreePascal unit | - | 476
-0.1.0 | [Aleph](Aleph) | 2017-11-24 | Basic version – the first standalone FreePascal-written program | [Gen1](#gen1) | 287
-0.2.0 | [Bet](Bet) | 2017-11-27 | Improved computing power of integer values | [Gen1](#gen1) | 317 (+30)
-0.2.1 | [Gimel](Gimel) | 2017-12-10 | Unary operands | [Gen1](#gen1) | 460 (+143)
-0.3.0 | [Dalet](Dalet) | 2018-01-12 | Detect system language (GUI, Linux), fix of some bugs, first [loops](Loop) and stack operations | [Gen1](#gen1) | 582 (+122)
-0.3.1 | [Hey](Hey) | 2018-01-24 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | [Gen2](#gen2) | 880 (+298)
-0.4.0 | [Vav](Vav) | 2018-04-26 | Core improvements for console app, blocks of instructions, parsing script files, [string](String-(type)) and [numbers](Number-(type)) management, more stack commands and other various abilities *and more* | [Gen2](#gen2) | 2526 (+1646)
-0.4.1 | [Zain](Zain) | 2018-11-08 | Reconstruction and optimization, RPN logo, [conditionals](Conditional), creating own [functions](Function), [REPL](RPN-REPL), [variables](Variable), more string functions | [Gen2](#gen2) | 3532 (+1006)
-0.4.2 | [Chet](Chet) | 2019-05-16 | postfix calls, further code reconstruction | [Gen2](#gen2) | 3943 (+411)
-0.4.3 | [Tet](Tet) | 2020-05-15 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages and more | [Gen2](#gen2) | 4811 (+868)
-0.5.0 | [Yod](Yod) | 2020-08-14 | More packages, new Gen3 upgraded syntax, fix of some bugs and more | [Gen3](#gen3) | 6900 (+2089)
-0.5.1 | [Khaf](Khaf) | 2021-03-21 | Array mapping and reducing, Date/time namagement, Mathematical utilities, eliminating bugs | [Gen3](#gen3) | 9880 (+2980)
-0.5.2 | [Lamed](Lamed) | 2021-12-18 | Rebuild of PS Environment, more GUI languages, runtime arguments, Mathematical and Console utilities, fix bugs | [Gen3](#gen3) | 13720 (+3840)
-**0.5.3** | **[Mem](Mem)** | 2023-04-08 | Locales, number systems, environment optimization | - | 15870 (+2150)
-*0.5.4* | *[Nun](Nun)* | *2024* | Memory management, complex numbers, polynomials, MacOS and FreeBSD support, new name | - | TBA
-*0.5.5* | *Samech* | *a few moments later* | Matrices, dataframes, files management | - | TBA
-X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | none | who cares
+0.1.0 | [Aleph](Aleph) | 2017-11-24 | Basic version – the first standalone FreePascal-written program | 287
+0.2.0 | [Bet](Bet) | 2017-11-27 | Improved computing power of integer values | 317 (+30)
+0.2.1 | [Gimel](Gimel) | 2017-12-10 | Unary operands | 460 (+143)
+0.3.0 | [Dalet](Dalet) | 2018-01-12 | Detect system language (GUI, Linux), fix of some bugs, first [loops](Loop) and stack operations | 582 (+122)
+0.3.1 | [Hey](Hey) | 2018-01-24 | More operands (e.g. GCD, LCM, more stack operations), Danish language for GUI | 880 (+298)
+0.4.0 | [Vav](Vav) | 2018-04-26 | Core improvements for console app, blocks of instructions, parsing script files, [string](String-(type)) and [numbers](Number-(type)) management, more stack commands and other various abilities | 2526 (+1646)
+0.4.1 | [Zain](Zain) | 2018-11-08 | Reconstruction and optimization, RPN logo, [conditionals](Conditional), creating own [functions](Function), [REPL](RPN-REPL), [variables](Variable), more string functions | 3532 (+1006)
+0.4.2 | [Chet](Chet) | 2019-05-16 | postfix calls, further code reconstruction | 3943 (+411)
+0.4.3 | [Tet](Tet) | 2020-05-15 | Hebrew language for GUI, syntax changes, [Arrays](Array-(type)), Packages | 4811 (+868)
+0.5.0 | [Yod](Yod) | 2020-08-14 | More packages, new Gen3 upgraded syntax, fix of some bugs and more | 6900 (+2089)
+0.5.1 | [Khaf](Khaf) | 2021-03-21 | Array mapping and reducing, Date/time namagement, Mathematical utilities, eliminating bugs | 9880 (+2980)
+0.5.2 | [Lamed](Lamed) | 2021-12-18 | Rebuild of PS Environment, more GUI languages, runtime arguments, Mathematical and Console utilities, fix bugs | 13720 (+3840)
+0.5.3 | [Mem](Mem) | 2023-04-08 | Locales, number systems, environment optimization | 15870 (+2150)
+**0.5.4** | **[Nun](Nun)** | 2024-12-24 | Complex numbers, polynomials, MacOS and FreeBSD support, new name | 20900 (+5030)
+*0.5.5* | *[Samech](Samech)* | *a few moments later* | Matrices, dataframes, files and memory management | TBA
+X.X.X | [Leviathan](Leviathan) | one eternity later| Development Edition, may be sometimes pretty unstable | who cares
 
 ### History
 
