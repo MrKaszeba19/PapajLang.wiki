@@ -1,7 +1,7 @@
 **Samech** (v.0.5.5) is the upcoming version of [Papaj](Papaj). It is named after the fifteenth letter of Hebrew alphabet – mem (ס). Its main improvement is about to be the introduction of garbage collection.
 
 ## Details and features
-- Name: **Mem**
+- Name: **Samech**
 - Version Code: 0.5.5
 - Version Type: stable version
 - Release Date: soon
