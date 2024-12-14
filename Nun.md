@@ -1,14 +1,14 @@
-**Nun** (v.0.5.4) is the upcoming version of [Papaj](Papaj). It is named after the thirteenth letter of Hebrew alphabet – mem (מ). Its main improvement is the introduction of garbage collection, complex numbers and polynomials. Nun is the first version of the project with its current name of Papaj.
+**Nun** (v.0.5.4) is the stable version of [Papaj](Papaj). It is named after the fourteenth letter of Hebrew alphabet – nun (נ). Its main improvement is the introduction of complex numbers and polynomials. Nun is the first version of the project with its current name of Papaj.
 
 ## Details and features
 - Name: **Mem**
 - Version Code: 0.5.4
 - Version Type: stable version
-- Release Date: soon
+- Release Date: December 14, 2024
 - Stable precedessor: [Mem](Mem) (v.0.5.3)
-- Stable successor: soon
+- Stable successor: will be [Samech](Samech) (v.0.5.5)
 - Language: FreePascal
-- Lines of code: TBA
+- Lines of code: 20900
 - Number of functions: TBA + user-defined ones
 - Maximum number of instructions: *de facto* no limit (depends how many of them you can put in AnsiString, which has limit of either 2,147,483,647 (32 bit) or 9,223,372,036,854,775,807 chars (64 bit))
 - Number of entity types: TBA
@@ -28,7 +28,4 @@
   * `isReal`, `isComplex`
 - New functions for Console package:
   * `CPUCurFreqs` (alias for `CPUCurrentFreqs`)
-
-## List of upcoming changes
 - introduction of polynomials
-- Memory management - garbage collection
