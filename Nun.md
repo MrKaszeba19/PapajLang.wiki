@@ -1,7 +1,7 @@
 **Nun** (v.0.5.4) is the stable version of [Papaj](Papaj). It is named after the fourteenth letter of Hebrew alphabet – nun (נ). Its main improvement is the introduction of complex numbers and polynomials. Nun is the first version of the project with its current name of Papaj.
 
 ## Details and features
-- Name: **Mem**
+- Name: **Nun**
 - Version Code: 0.5.4
 - Version Type: stable version
 - Release Date: December 14, 2024
