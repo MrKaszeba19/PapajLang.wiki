@@ -24,6 +24,9 @@ More explanation [here](LogicalExpression).
 - `DateTime`, e.g. `"2005-04-02 21:37:00" Date.toDateTime`
 More explanation [here](DateTime).  
 See the functions for arrays in the [Date](Date) package.
+- `Polynomial`, e.g. `Poly{-3 -2 1}`  
+More explanation [here](Polynomial-(type)).  
+See the functions for polynomials in the [Polynomial](Polynomial-(package)) package.
 
 **Quasi-types:**
 - `InstructionBlock`, e.g. `{ x 2 ^ 2 / }`
