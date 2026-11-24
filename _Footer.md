@@ -12,7 +12,7 @@
 [Conditional](Conditional), [Entity](Entity), [Loop](Loop), [Variable](Variable)
 
 ### [Entities](Entity) of [Papaj](Papaj):
-[Array](Array-(type)), [Boolean](Boolean), [DateTime](DateTime), [Exception](Exception), [LogicalExpression](LogicalExpression), [Function](Function), [Number](Number-(type)), [Null](Null), [String](String-(type))
+[Array](Array-(type)), [Boolean](Boolean), [DateTime](DateTime), [Exception](Exception), [LogicalExpression](LogicalExpression), [Function](Function), [Number](Number-(type)), [Null](Null), [Polynomial](Polynomial-(type)), [String](String-(type))
 
 ### Other pages
 **[Home](Home)**, [PapajScript](PapajScript), [Papaj](Papaj) (interpreter), [Papaj REPL](Papaj-REPL)
