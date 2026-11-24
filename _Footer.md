@@ -6,7 +6,7 @@
 **Development version**: [Leviathan](Leviathan)
 
 ### Packages of [Papaj](Papaj):
-*[Vanilla](Vanilla)*, [Array](Array-(package)), [Console](Console), [Date](Date), [Math](Math), [Number](Number-(package)), [String](String-(package))
+*[Vanilla](Vanilla)*, [Array](Array-(package)), [Console](Console), [Date](Date), [Math](Math), [Number](Number-(package)), [Polynomial](Polynomial-(package)), [String](String-(package))
 
 ### Structures of [Papaj](Papaj):
 [Conditional](Conditional), [Entity](Entity), [Loop](Loop), [Variable](Variable)
