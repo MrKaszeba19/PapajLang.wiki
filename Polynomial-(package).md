@@ -1,6 +1,6 @@
 **Number** is a package of functions for [PapajScript](PapajScript). This package contains basic mathematical functions for polynomials. It was released on December 14, 2024. 
 
-## List of current Number functions
+## List of current functions
 
 **Notes**: 
 - If you do not want to type `Polynomial.` every time, just type `@use(Number)` before. However, if you want to stop using the package, type `@unuse(Polynomial)`.
