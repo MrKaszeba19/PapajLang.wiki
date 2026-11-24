@@ -22,4 +22,5 @@
 
 ## List of upcoming changes
 - Dataframes
+- Matrices
 - Bug fixes
