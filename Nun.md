@@ -28,4 +28,4 @@
   * `isReal`, `isComplex`
 - New functions for Console package:
   * `CPUCurFreqs` (alias for `CPUCurrentFreqs`)
-- introduction of polynomials
+- introduction of [polynomials](Polynomial-(type) along with their [package](Polynomial-(package))
