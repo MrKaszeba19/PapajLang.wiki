@@ -18,6 +18,8 @@
     * architectures: i386/x86 (32 bit), amd64/x64/arm64 (64 bit)
 
 ## List of confirmed changes
+- Memory management - garbage collection
 
 ## List of upcoming changes
-- Memory management - garbage collection
+- Dataframes
+- Bug fixes
