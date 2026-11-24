@@ -7,6 +7,16 @@ Its debut was on December 14, 2024 along with release of the [0.5.4](Vav) versio
 - The order of coefficient of Polynomials is ascending, so `Poly{a b c}` represents `cx^2 + bx + a`.
 - The polynomials react to arithmetical operations: `+`, `-`, `*`, `div`, `mod`
 
+## Arithmetics
+
+String type supports following artithmetic operations:
+- `Polynomial Polynomial +` 
+- `Polynomial Polynomial -` 
+- `Number Polynomial *`
+- `Polynomial Polynomial *` 
+- `Polynomial Polynomial div` 
+- `Polynomial Polynomial mod`
+
 ## Examples
 - `Poly{}` represents `P(x) = 0`
 - `Poly{5}` represents `P(x) = 5`
